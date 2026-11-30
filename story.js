@@ -152,9 +152,37 @@ function renderSheep(){applyCharacter()}
 // V60: read-only mood report. Never changes stored diary records.
 let reportMode='month',reportAnchor=new Date();
 const reportPos=['행복해요','기뻐요','평온해요','만족해요','설레요','좋음','편안함'];
-function reportRange(){const d=new Date(reportAnchor),y=d.getFullYear(),m=d.getMonth();let start,end,label;if(reportMode==='year'){start=new Date(y,0,1);end=new Date(y+1,0,1);label=y+'년'}else if(reportMode==='week'){const wd=(d.getDay()+6)%7;start=new Date(y,m,d.getDate()-wd);end=new Date(start);end.setDate(end.getDate()+7);label=fmt(start)+' ~ '+fmt(new Date(end-86400000))}else{start=new Date(y,m,1);end=new Date(y,m+1,1);label=y+'년 '+(m+1)+'월'}return {start:fmt(start),end:fmt(end),label}}
+function reportRange(){const d=new Date(reportAnchor),y=d.getFullYear(),m=d.getMonth();let start,end,label;if(reportMode==='year'){start=new Date(y,0,1);end=new Date(y+1,0,1);label=y+'년'}else if(reportMode==='week'){const wd=d.getDay();start=new Date(y,m,d.getDate()-wd);end=new Date(start);end.setDate(end.getDate()+7);label=fmt(start)+' ~ '+fmt(new Date(end-86400000))}else{start=new Date(y,m,1);end=new Date(y,m+1,1);label=y+'년 '+(m+1)+'월'}return {start:fmt(start),end:fmt(end),label}}
 function reportRecords(){const {start,end}=reportRange();return (state().records||[]).filter(r=>r.category==='mood'&&r.date>=start&&r.date<end)}
-function reportRender(){const root=$('storyReportDialog');if(!root)return;const {label}=reportRange(),rs=reportRecords(),counts=new Map(),days=new Set(),hours=[0,0,0,0],positives=[0,0,0,0];rs.forEach(r=>{const name=String(r.memo||'기분 미기록');counts.set(name,(counts.get(name)||0)+1);days.add(r.date);if(/^\d\d:\d\d$/.test(r.moodTime||'')){const h=Number(r.moodTime.slice(0,2)),i=h<6?0:h<12?1:h<18?2:3;hours[i]++;if(reportPos.includes(name))positives[i]++}});const rank=[...counts].sort((a,b)=>b[1]-a[1]),top=rank[0],max=top?.[1]||1,known=hours.reduce((a,b)=>a+b,0),char=CHARACTERS[currentCharacter()];$('storyReportPeriod').textContent=label;$('storyReportCharacter').textContent=char.emoji+' '+char.name+'와 함께 돌아보는 나의 마음';$('storyReportStats').innerHTML=`<div><small>가장 많이 느낀 감정</small><strong>${top?esc(top[0]):'아직 기록 없음'}</strong><small>${top?top[1]+'회 · '+Math.round(top[1]/rs.length*100)+'%':'기분을 기록해 보세요'}</small></div><div><small>감정 기록</small><strong>${rs.length}회</strong><small>선택한 기간</small></div><div><small>기록한 날</small><strong>${days.size}일</strong><small>기록한 날짜 기준</small></div>`;$('storyReportBars').innerHTML=rank.length?rank.map(([n,c])=>`<div class="st-report-bar"><span>${esc(MOODS.find(x=>x[1]===n)?.[0]||'💛')} ${esc(n)}</span><div><i style="width:${Math.max(3,c/max*100)}%"></i></div><b>${c}회</b></div>`).join(''):'<p class="st-report-empty">이 기간에는 아직 기분 기록이 없어요.</p>';$('storyReportTimes').innerHTML=['새벽 00~06시','오전 06~12시','오후 12~18시','저녁 18~24시'].map((name,i)=>`<div class="st-report-time"><span>${name}</span><strong>${hours[i]}회</strong><small>${hours[i]?`긍정 감정 ${positives[i]}회`:'기록 없음'}</small></div>`).join('');$('storyReportNote').textContent=rs.length?`이 기간에는 '${top[0]}' 감정을 가장 많이 기록했어요. 하루의 다양한 감정 모두 소중한 기록이에요. 😊`:'기분 기록이 쌓이면 나만의 마음 이야기를 볼 수 있어요. 💛';const cal=$('storyReportCalendar');
+// V60.3: messages reflect the most frequently recorded mood; no stored data is modified.
+const reportMoodMessages={
+ '행복해요':['행복한 순간이 많이 쌓였네요! 마음에 남은 좋은 기억을 오래 간직해 보세요. 💛','웃을 일이 많았던 시간이었네요. 그 소중한 순간들을 기억해 주세요. 🌷'],
+ '기뻐요':['기쁜 일이 많았던 기간이네요! 작은 기쁨도 오래 기억해 두면 좋겠어요. 🎈'],
+ '평온해요':['편안한 순간이 많았네요. 일상 속 여유가 오래 이어지길 바라요. 🍃'],
+ '만족해요':['뿌듯하고 만족스러운 순간이 많았군요. 스스로에게 칭찬 한마디 건네 보세요. ✨'],
+ '보통이에요':['특별하지 않은 하루도 소중한 기록이에요. 평범한 순간 속 작은 즐거움을 찾아보세요. 🌼'],
+ '걱정돼요':['걱정이 머물렀던 순간이 많았네요. 마음을 가볍게 할 작은 쉼을 챙겨보세요. 🌿'],
+ '지쳐요':['지친 순간이 많았나 봐요. 잠깐 멈춰 쉬어가는 시간도 중요해요. 🌙'],
+ '슬퍼요':['슬픈 마음이 기록된 날들이 있었네요. 그 감정도 소중하게 보듬어 주세요. 💙'],
+ '화나요':['속상하거나 화가 났던 순간이 많았네요. 마음을 편하게 해 주는 시간을 가져보세요. 🍀'],
+ '불안해요':['불안한 순간이 많았군요. 모든 걸 한 번에 해결하지 않아도 괜찮아요. 🌷'],
+ '설레요':['두근거리는 순간이 많았네요! 기대했던 일들이 좋은 추억으로 이어지길 바라요. ✨'],
+ '졸려요':['졸음이 찾아온 순간이 많았네요. 바쁜 일상 속에서도 충분한 휴식을 챙겨보세요. 😴'],
+ '좋음':['기분 좋은 순간이 많이 기록됐네요! 그 기억들이 오래 남기를 바라요. 💛'],
+ '편안함':['편안한 순간이 많았네요. 그 여유가 일상에 오래 머물기를 바라요. 🍃'],
+ '뭉클함':['마음이 뭉클해지는 순간이 많았네요. 그때의 따뜻함을 오래 간직해 보세요. 🥹'],
+ '피곤함':['피곤함을 자주 느꼈군요. 몸과 마음이 쉴 수 있는 시간을 마련해 보세요. ☕'],
+ '속상함':['속상한 순간이 많았나 봐요. 마음을 달래는 작은 위로가 함께하길 바라요. 💙']
+};
+function reportMessage(top,rs,label){
+ if(!top)return '기분 기록이 쌓이면 나만의 마음 이야기를 볼 수 있어요. 💛';
+ const name=top[0],messages=reportMoodMessages[name];
+ // Same period and mood always selects the same variant, even after reopening.
+ const seed=[...label+name].reduce((a,ch)=>a+ch.charCodeAt(0),0);
+ const message=messages?messages[seed%messages.length]:`'${name}'이라는 마음이 가장 자주 찾아왔네요. 그때의 생각과 느낌도 함께 돌아보세요. 💛`;
+ return `이 기간에는 '${name}' 감정을 가장 많이 기록했어요. ${message}`;
+}
+function reportRender(){const root=$('storyReportDialog');if(!root)return;const {label}=reportRange(),rs=reportRecords(),counts=new Map(),days=new Set(),hours=[0,0,0,0],positives=[0,0,0,0];rs.forEach(r=>{const name=String(r.memo||'기분 미기록');counts.set(name,(counts.get(name)||0)+1);days.add(r.date);if(/^\d\d:\d\d$/.test(r.moodTime||'')){const h=Number(r.moodTime.slice(0,2)),i=h<6?0:h<12?1:h<18?2:3;hours[i]++;if(reportPos.includes(name))positives[i]++}});const rank=[...counts].sort((a,b)=>b[1]-a[1]),top=rank[0],max=top?.[1]||1,known=hours.reduce((a,b)=>a+b,0),char=CHARACTERS[currentCharacter()];$('storyReportPeriod').textContent=label;$('storyReportCharacter').textContent=char.emoji+' '+char.name+'와 함께 돌아보는 나의 마음';$('storyReportStats').innerHTML=`<div><small>가장 많이 느낀 감정</small><strong>${top?esc(top[0]):'아직 기록 없음'}</strong><small>${top?top[1]+'회 · '+Math.round(top[1]/rs.length*100)+'%':'기분을 기록해 보세요'}</small></div><div><small>감정 기록</small><strong>${rs.length}회</strong><small>선택한 기간</small></div><div><small>기록한 날</small><strong>${days.size}일</strong><small>기록한 날짜 기준</small></div>`;$('storyReportBars').innerHTML=rank.length?rank.map(([n,c])=>`<div class="st-report-bar"><span>${esc(MOODS.find(x=>x[1]===n)?.[0]||'💛')} ${esc(n)}</span><div><i style="width:${Math.max(3,c/max*100)}%"></i></div><b>${c}회</b></div>`).join(''):'<p class="st-report-empty">이 기간에는 아직 기분 기록이 없어요.</p>';$('storyReportTimes').innerHTML=['새벽 00~06시','오전 06~12시','오후 12~18시','저녁 18~24시'].map((name,i)=>`<div class="st-report-time"><span>${name}</span><strong>${hours[i]}회</strong><small>${hours[i]?`긍정 감정 ${positives[i]}회`:'기록 없음'}</small></div>`).join('');$('storyReportNote').textContent=reportMessage(top,rs,label);const cal=$('storyReportCalendar');
 const {start,end}=reportRange();
 const perDay={};rs.forEach(r=>(perDay[r.date]??=[]).push(r));
 const representative=entries=>{if(!entries.length)return null;const grouped=new Map();entries.forEach((r,i)=>{const name=String(r.memo||'기분 미기록'),prev=grouped.get(name)||{count:0,last:-1,record:r};prev.count++;prev.last=i;prev.record=r;grouped.set(name,prev)});return [...grouped.values()].sort((a,b)=>b.count-a.count||b.last-a.last)[0].record};
@@ -167,7 +195,7 @@ if(reportMode==='year'){
 }else{
   cal.classList.remove('st-report-calendar-year');
   const dates=[];
-  if(reportMode==='week'){for(let d=new Date(start);d<new Date(end);d.setDate(d.getDate()+1))dates.push(new Date(d))}
+  if(reportMode==='week'){const [sy,sm,sd]=start.split('-').map(Number);for(let i=0;i<7;i++)dates.push(new Date(sy,sm-1,sd+i))}
   else{const y=reportAnchor.getFullYear(),m=reportAnchor.getMonth(),n=new Date(y,m+1,0).getDate();for(let i=1;i<=n;i++)dates.push(new Date(y,m,i))}
   const offset=reportMode==='month'?dates[0].getDay():0;
   cal.innerHTML=weekDays.map(x=>`<span class="st-report-weekday">${x}</span>`).join('')+Array.from({length:offset},()=>'<span></span>').join('')+dates.map(d=>{const key=fmt(d),entries=perDay[key]||[],top=representative(entries);return `<div class="st-report-day" title="${esc(key)} · ${entries.length}회"><small>${d.getDate()}</small><span>${esc(moodIcon(top))}</span></div>`}).join('');
