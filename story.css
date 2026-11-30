@@ -673,3 +673,9 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 #storyApp .st-diary-date-caret{font-size:11px}
 #storyApp #storyDiaryDateInput{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;box-sizing:border-box}
 #storyApp .st-diary-date-hint{font-size:11px;text-align:center;opacity:.78;margin:9px 0 0}
+
+/* V56: read-only memory detail stays within the memory calendar. */
+#storyMemoryDetail{scroll-margin-top:16px}
+#storyMemoryDetail .st-one-page{max-width:100%;box-sizing:border-box}
+#storyMemoryDetail .st-page-writing p{white-space:pre-wrap;overflow-wrap:anywhere}
+#storyMemoryDetail .st-page-meal-item img{max-width:100%;height:auto}
