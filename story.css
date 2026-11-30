@@ -702,3 +702,37 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 
 /* V58: time-stamped, editable mood diary */
 #storyApp .st-mood-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}#storyApp .st-mood-heading h2{margin:0}#storyApp .st-mood-timeline{display:grid;gap:9px;margin-top:12px}#storyApp .st-mood-entry{border:1px solid rgba(121,205,247,.6);background:rgba(5,34,67,.62);color:#fff;border-radius:14px;padding:12px;display:flex;align-items:center;justify-content:space-between;gap:8px}#storyApp .st-mood-entry-main{display:flex;align-items:center;gap:10px;min-width:0}#storyApp .st-mood-entry-emoji{font-size:29px}#storyApp .st-mood-entry strong{display:block;color:#fff}#storyApp .st-mood-entry small{display:block;color:#d8eaf9;white-space:pre-wrap;overflow-wrap:anywhere;margin-top:4px}#storyApp .st-mood-actions{display:flex;gap:5px}#storyApp .st-mood-actions button{padding:7px;border:1px solid #8dc7e8;border-radius:9px;background:#10345c;color:#fff}#storyApp .st-mood-saved{color:#b5f8cb;font-weight:700;min-height:1em}#storyApp .st-mood-dialog{color:#fff;background:#0c2c51;border:1px solid #86cfff;max-width:min(94vw,520px);width:100%;box-sizing:border-box;max-height:88vh;overflow:auto;border-radius:20px;padding:20px}#storyApp .st-mood-dialog::backdrop{background:rgba(0,10,24,.8)}#storyApp .st-mood-dialog h2,#storyApp .st-mood-dialog h3,#storyApp .st-mood-dialog label{color:#fff}#storyApp .st-mood-dialog label{display:block;margin:14px 0 7px;font-weight:700}#storyApp .st-mood-dialog input,#storyApp .st-mood-dialog textarea{width:100%;box-sizing:border-box;border:1px solid #8db7d3;border-radius:12px;padding:12px;background:#fff;color:#152b42;font:inherit}#storyApp .st-mood-dialog textarea{min-height:85px}#storyApp .st-mood-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#storyApp .st-mood-choices button{background:#123c68;color:#fff;border:1px solid #80bde6;border-radius:12px;min-height:74px;padding:8px 3px}#storyApp .st-mood-choices button span{display:block;font-size:27px}#storyApp .st-mood-choices button small{display:block;margin-top:4px;font-size:12px}#storyApp .st-mood-choices button.active{border:2px solid #ffe39a;background:#23598c;box-shadow:0 0 0 2px rgba(255,227,154,.25)}#storyApp .st-mood-history-line{color:inherit;line-height:1.6}#storyApp .st-mood-history-line span{margin-left:8px}#storyApp .st-mood-history-line small{display:block;margin-left:22px;white-space:pre-wrap}
+
+/* V60 mood report: independent, read-only view */
+#storyApp .st-report-open{display:block;width:100%;margin-top:15px;border:1px solid #8ad5ff;border-radius:14px;padding:13px;background:#103b67;color:#fff4d6;font-weight:800;text-align:center}
+#storyApp .st-report-dialog{width:min(96vw,740px);max-width:740px;max-height:90dvh;overflow:auto;border:1px solid #75d8ff;border-radius:22px;padding:19px;background:linear-gradient(155deg,#071b36,#10365e);color:#f9f6ec;box-shadow:0 12px 50px #0009}
+#storyApp .st-report-dialog::backdrop{background:#000b20bd}
+#storyApp .st-report-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#storyApp .st-report-head h2{font-size:24px;color:#fff6dc;margin:0}
+#storyApp .st-report-head button,#storyApp .st-report-period button{background:#153f6a;border:1px solid #8ad5ff;color:#fff;border-radius:12px;padding:9px 13px}
+#storyApp .st-report-character{color:#c8e8ff;font-size:13px;margin:13px 0}
+#storyApp .st-report-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:15px 0}
+#storyApp .st-report-modes button{background:#0d2c4d;color:#e8f7ff;border:1px solid #5aaed5;border-radius:12px;padding:10px}
+#storyApp .st-report-modes button.active{background:#ffebae;color:#102c4d;font-weight:800;border-color:#ffebae}
+#storyApp .st-report-period{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:15px 0;text-align:center}
+#storyApp .st-report-period strong{font-size:17px;color:#fff}
+#storyApp .st-report-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#storyApp .st-report-stats>div,#storyApp .st-report-section{background:#0c2e53;border:1px solid #69c8ef;border-radius:16px;padding:14px}
+#storyApp .st-report-stats small{display:block;color:#c6e6f9;font-size:11px;line-height:1.6}
+#storyApp .st-report-stats strong{display:block;color:#fff3bb;font-size:18px;margin:5px 0;overflow-wrap:anywhere}
+#storyApp .st-report-section{margin:13px 0}
+#storyApp .st-report-section h3{color:#fff4cf;font-size:17px;margin:0 0 12px}
+#storyApp .st-report-section p{color:#e3f1fb;line-height:1.7}
+#storyApp .st-report-bar{display:grid;grid-template-columns:minmax(90px,1.3fr) minmax(60px,2fr) auto;align-items:center;gap:8px;margin:11px 0;font-size:13px}
+#storyApp .st-report-bar>div{background:#173f68;border-radius:12px;height:15px;overflow:hidden}
+#storyApp .st-report-bar i{display:block;background:linear-gradient(90deg,#86c9ff,#ffe48c);height:100%;border-radius:12px}
+#storyApp .st-report-time{display:flex;gap:8px;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff25;padding:10px 0}
+#storyApp .st-report-time strong{color:#fff2b0}
+#storyApp .st-report-time small,#storyApp .st-report-help{font-size:11px;color:#c7dff0}
+#storyApp .st-report-calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
+#storyApp .st-report-weekday{font-size:11px;color:#b5dff6}
+#storyApp .st-report-day{min-height:48px;background:#123a61;border:1px solid #367ca5;border-radius:9px;padding:5px 1px}
+#storyApp .st-report-day small{display:block;color:#fff;font-size:11px}
+#storyApp .st-report-day span{display:block;font-size:21px}
+#storyApp .st-report-empty{color:#d8e8f7;font-size:13px}
+@media(max-width:400px){#storyApp .st-report-dialog{padding:12px}#storyApp .st-report-stats>div{padding:8px}#storyApp .st-report-stats strong{font-size:14px}#storyApp .st-report-bar{grid-template-columns:88px minmax(35px,1fr) auto;font-size:11px}}
