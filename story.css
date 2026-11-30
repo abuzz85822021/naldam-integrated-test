@@ -679,3 +679,23 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 #storyMemoryDetail .st-one-page{max-width:100%;box-sizing:border-box}
 #storyMemoryDetail .st-page-writing p{white-space:pre-wrap;overflow-wrap:anywhere}
 #storyMemoryDetail .st-page-meal-item img{max-width:100%;height:auto}
+
+/* V57 — memory detail only: high-contrast night theme; diary remains unchanged */
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-one-page{background:linear-gradient(155deg,#092747,#061a32)!important;border:1px solid #70c9f0!important;color:#f6f8ff!important;box-shadow:0 8px 28px #0003;padding:18px 14px}
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-page-kicker{color:#bdd6ed!important;font-size:11px}
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-page-kicker span{color:#ffe4a4!important}
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-one-page h3{color:#fff3d8!important;font-size:20px;font-weight:800}
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-page-subtitle{color:#d5e4f3!important;font-size:13px}
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-page-divider{color:#ffe0a0!important;font-size:13px}
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-page-meals{gap:10px;align-items:start}
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-page-meal{background:linear-gradient(160deg,#103455,#09233e)!important;border:1px solid #64bfe8!important;color:#f5f9ff!important;min-height:0;padding:12px;border-radius:16px}
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-page-meal-title{color:#fff!important;font-size:15px}
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-page-meal-item p{color:#e5effb!important;font-size:13px}
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-page-meal-item img{height:auto;max-height:260px;object-fit:contain;background:#061a32;border:1px solid #547b9e}
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-page-blank{color:#c3d2e4!important;font-size:13px;line-height:1.6}
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-page-section{background:linear-gradient(150deg,#103455,#09233e)!important;border:1px solid #64bfe8!important;border-radius:15px;padding:13px 14px;margin-top:12px;color:#f6f8ff!important}
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-page-section h4{color:#fff!important;font-size:16px}
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-page-section p{color:#e5effb!important;font-size:14px;line-height:1.7}
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-page-writing{background:linear-gradient(150deg,#103455,#09233e)!important}
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-page-footer{color:#c8d8e8!important;font-size:12px}
+@media(max-width:380px){#storyApp[data-page="calendar"] #storyMemoryDetail .st-page-meal{padding:9px}#storyApp[data-page="calendar"] #storyMemoryDetail .st-one-page{padding:14px 10px}}
