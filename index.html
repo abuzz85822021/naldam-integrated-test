@@ -780,7 +780,7 @@ function todayKey(){const d=new Date();return [d.getFullYear(),String(d.getMonth
 function validDate(v){if(!/^\d{4}-\d{2}-\d{2}$/.test(v||''))return false;const d=new Date(v+'T12:00:00');return !Number.isNaN(d.getTime())&&todayKeyFor(d)===v}
 function todayKeyFor(d){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
 function show(category,date=todayKey(),recordId=null){
- if(!validDate(date)){alert('올바른 기록 날짜를 선택해 주세요.');return}
+ if(!validDate(date)||date>todayKey()){alert('오늘 또는 과거 날짜만 선택해 주세요.');return}
  const s=JSON.parse(localStorage.getItem('myliferpg_v03')||localStorage.getItem('myliferpg_v02')||'{}')||{};
  const existing=recordId?(s.records||[]).find(r=>r.id===recordId&&r.date===date):null;
  if(recordId&&!existing){alert('수정할 기록을 찾지 못했어요.');return}
@@ -813,7 +813,7 @@ function openDb(){return new Promise((resolve,reject)=>{const req=indexedDB.open
 async function savePhoto(id,blob){const db=await openDb();return new Promise((resolve,reject)=>{const tx=db.transaction('photos','readwrite');tx.objectStore('photos').put(blob,id);tx.oncomplete=()=>{db.close();resolve()};tx.onerror=()=>{db.close();reject(tx.error)}})}
 $('meal25Save').onclick=async()=>{const list=names.map(s=>s.trim()).filter(Boolean);if(!list.length){setStatus('음식 이름을 하나 이상 입력해 주세요.');return}const btn=$('meal25Save');btn.disabled=true;try{
  const key='myliferpg_v03';const s=JSON.parse(localStorage.getItem(key)||localStorage.getItem('myliferpg_v02')||'{}')||{};
- const date=selectedDate||todayKey();if(!validDate(date)){setStatus('날짜를 확인해 주세요.');return}
+ const date=selectedDate||todayKey();if(!validDate(date)||date>todayKey()){setStatus('오늘 또는 과거 날짜만 기록할 수 있어요.');return}
  const id=editingId||('meal25-'+Date.now()+'-'+Math.random().toString(36).slice(2,8));const note=$('meal25Note').value.trim();const memo=list.join(', ')+(note?' · '+note:'');
  if(photoBlob){try{await savePhoto(id,photoBlob)}catch(e){setStatus('사진을 기기에 저장하지 못했어요. 저장 공간을 확인해 주세요.');return}}
  s.records=Array.isArray(s.records)?s.records:[];
