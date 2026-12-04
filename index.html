@@ -403,7 +403,29 @@ html.naldam-auth-allowed #v47Logout:not([hidden]){display:block!important}
 }
 #storyApp[data-page="home"] #todayAtlas #taSun{white-space:pre-line!important}
 </style>
-</head><body class="home-naldam"><button id="v47Logout" type="button" hidden>로그아웃</button><section id="v46AuthGate" aria-label="날담 카카오 로그인">
+<style id="v64-redrawn-banner-only">
+/* V64: only the home hero image and its layout; cards and navigation unchanged. */
+@media(max-width:650px){
+ #storyApp[data-page="home"] #todayAtlas .ta-hero{
+   height:clamp(158px,42vw,210px)!important;min-height:0!important;
+   background-image:url('./assets/home-banner-sheep-v64.webp')!important;
+   background-size:100% 100%!important;background-position:center!important;
+   border-radius:17px!important;
+ }
+ #storyApp[data-page="home"] #todayAtlas .ta-hero:after{
+   background:linear-gradient(90deg,rgba(8,17,39,.28),rgba(8,17,39,0) 65%)!important;
+ }
+ #storyApp[data-page="home"] #todayAtlas .ta-hero-content{
+   top:clamp(9px,2.5vw,13px)!important;left:clamp(12px,3vw,16px)!important;
+   width:53%!important;max-width:53%!important;
+ }
+ #storyApp[data-page="home"] #todayAtlas .ta-kicker{font-size:clamp(18px,5vw,23px)!important;line-height:1.1!important}
+ #storyApp[data-page="home"] #todayAtlas .ta-home-date{font-size:clamp(9px,2.7vw,12px)!important;margin-top:7px!important}
+ #storyApp[data-page="home"] #todayAtlas .ta-hero h1{font-size:clamp(22px,6vw,28px)!important;line-height:1.08!important;margin:7px 0 6px!important}
+ #storyApp[data-page="home"] #todayAtlas .ta-motto strong{font-size:clamp(10px,2.75vw,13px)!important;line-height:1.3!important}
+ #storyApp[data-page="home"] #todayAtlas .ta-motto span{display:none!important}
+}
+</style></head><body class="home-naldam"><button id="v47Logout" type="button" hidden>로그아웃</button><section id="v46AuthGate" aria-label="날담 카카오 로그인">
   <div class="v46-panel v49-panel" data-season="autumn">
     <img class="v50-hero-art" src="assets/login-four-friends.webp" alt="나의 하루를 담다, 날담. 양, 용, 고양이, 펭귄 네 친구가 함께하는 따뜻한 정원. 오늘의 기록이 내일의 추억이 됩니다.">
     <div class="v50-controls">
