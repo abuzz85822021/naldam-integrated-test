@@ -875,12 +875,12 @@ $('meal25Save').onclick=async()=>{const list=names.map(s=>s.trim()).filter(Boole
  }catch(e){setStatus('저장하지 못했어요. 브라우저 저장 공간을 확인해 주세요.')}finally{btn.disabled=false}};
 // Reuse existing food log buttons, while leaving exercise and diary forms intact.
 document.addEventListener('click',e=>{const b=e.target.closest('[data-v12-log]');if(!b)return;const cat=b.getAttribute('data-v12-log');if(!['breakfast','lunch','dinner','snack'].includes(cat))return;e.preventDefault();e.stopImmediatePropagation();show(cat)},true);
-})();</script><script defer src="./photo-backup-v52.js?v=53"></script><link rel="stylesheet" href="./story.css?v=60-2-period-calendar"><style id="v65-home-banner-20-percent-final">
+})();</script><script defer src="./photo-backup-v52.js?v=53"></script><link rel="stylesheet" href="./story.css?v=60-2-period-calendar"><style id="v67-home-banner-full-visible">
 /* V65: last-loaded home-banner-only fix, relative to original ~330px mobile banner. */
 @media(max-width:650px){
  #storyApp[data-page="home"] #todayAtlas .ta-hero{
   height:clamp(230px,68vw,285px)!important;min-height:0!important;
-  background-image:url('./assets/home-banner-sheep-v66.webp')!important;
+  background-image:url('./assets/home-banner-sheep-v67.webp')!important;
   background-size:100% 100%!important;background-position:center!important;
   border-radius:17px!important;overflow:hidden!important;
  }
