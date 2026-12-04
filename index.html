@@ -377,27 +377,31 @@ html.naldam-auth-allowed #v47Logout:not([hidden]){display:block!important}
 #v46AuthGate #v46GateStatus{font-size:11px!important;margin:12px 0 0!important;color:#756f67!important}
 #v46AuthGate .v50-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-height:730px){#v46AuthGate{align-items:flex-start!important}#v46AuthGate .v50-hero-art{max-height:48dvh;object-fit:contain}#v46AuthGate .v50-controls{padding-bottom:12px}#v46AuthGate .v49-choice{min-height:60px!important}}
-</style>
-<style id="v62-home-approved-compact">
-/* Approved home mockup: preserve seasonal hero art and existing data/handlers. */
-#storyApp[data-page="home"] #todayAtlas .ta-hero{height:clamp(215px,31dvh,295px)!important;border-radius:19px!important;background-position:center 48%!important}
-#storyApp[data-page="home"] #todayAtlas .ta-hero-content{top:12px!important;left:14px!important;max-width:70%!important}
-#storyApp[data-page="home"] #todayAtlas .ta-kicker{font-size:clamp(19px,5.1vw,27px)!important}
-#storyApp[data-page="home"] #todayAtlas .ta-home-date{margin-top:9px!important;font-size:clamp(11px,2.8vw,14px)!important}
-#storyApp[data-page="home"] #todayAtlas .ta-hero h1{font-size:clamp(25px,6.4vw,35px)!important;margin:10px 0 9px!important;line-height:1.12!important}
-#storyApp[data-page="home"] #todayAtlas .ta-motto{margin-top:4px!important;padding:0!important}
-#storyApp[data-page="home"] #todayAtlas .ta-motto strong{font-size:clamp(11px,3.1vw,15px)!important;line-height:1.5!important}
-#storyApp[data-page="home"] #todayAtlas .ta-motto span{font-size:clamp(9px,2.35vw,12px)!important;margin-top:5px!important}
-#storyApp[data-page="home"] #todayAtlas .ta-year-summary{margin:7px 2px 3px!important;font-size:10px!important}
-#storyApp[data-page="home"] #todayAtlas .v37-home-cards{margin-top:8px!important}
-#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid{gap:7px!important}
-#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card{min-height:clamp(72px,10.5dvh,96px)!important;padding:8px 8px!important;border-radius:15px!important;gap:3px!important}
-#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card h3{font-size:clamp(10px,2.9vw,14px)!important;line-height:1.3!important;margin:0 0 4px!important}
-#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card strong{font-size:clamp(11px,3.2vw,15px)!important;line-height:1.33!important}
-#storyApp[data-page="home"] #todayAtlas #taSun{white-space:pre-line!important;font-size:clamp(11px,3vw,14px)!important;line-height:1.35!important}
-#storyApp[data-page="home"] #todayAtlas .ta-record{margin-top:10px!important;padding:10px!important;min-height:42px!important;font-size:clamp(12px,3.4vw,15px)!important}
-@media(max-width:390px){#storyApp[data-page="home"] #todayAtlas .ta-hero{height:clamp(205px,29dvh,265px)!important}#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid{gap:6px!important}#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card{padding:7px 6px!important}}
-@media(max-height:740px){#storyApp[data-page="home"] #todayAtlas .ta-hero{height:200px!important}#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card{min-height:68px!important}}
+</style><style id="v63-hero-only-approved">
+/* V63: restore V61.2 card and navigation sizes; ONLY reshape home banner. */
+@media (max-width: 650px) {
+ #storyApp[data-page="home"] #todayAtlas .ta-hero {
+   height:clamp(185px,49vw,224px)!important;
+   min-height:0!important;
+   border-radius:17px!important;
+   background-position: center 47%!important;
+   background-size:cover!important;
+ }
+ #storyApp[data-page="home"] #todayAtlas .ta-hero:after {
+   background:linear-gradient(90deg,rgba(8,17,39,.92) 0%,rgba(8,17,39,.73) 32%,rgba(8,17,39,.06) 72%)!important;
+ }
+ #storyApp[data-page="home"] #todayAtlas .ta-hero-content {
+   top:13px!important;left:15px!important;right:auto!important;
+   width:60%!important;max-width:60%!important;
+ }
+ #storyApp[data-page="home"] #todayAtlas .ta-kicker{font-size:clamp(18px,5vw,23px)!important;line-height:1.15!important}
+ #storyApp[data-page="home"] #todayAtlas .ta-home-date{font-size:clamp(10px,2.9vw,13px)!important;margin-top:8px!important;white-space:nowrap!important}
+ #storyApp[data-page="home"] #todayAtlas .ta-hero h1{font-size:clamp(23px,6.2vw,29px)!important;line-height:1.08!important;margin:10px 0 8px!important;max-width:100%!important}
+ #storyApp[data-page="home"] #todayAtlas .ta-motto{margin:0!important;padding:0!important}
+ #storyApp[data-page="home"] #todayAtlas .ta-motto strong{font-size:clamp(10px,2.85vw,13px)!important;line-height:1.35!important}
+ #storyApp[data-page="home"] #todayAtlas .ta-motto span{font-size:clamp(8px,2.15vw,10px)!important;line-height:1.3!important;margin-top:5px!important}
+}
+#storyApp[data-page="home"] #todayAtlas #taSun{white-space:pre-line!important}
 </style>
 </head><body class="home-naldam"><button id="v47Logout" type="button" hidden>로그아웃</button><section id="v46AuthGate" aria-label="날담 카카오 로그인">
   <div class="v46-panel v49-panel" data-season="autumn">
@@ -924,36 +928,7 @@ if(flowerCard){
 }
 const cards=[...grid.querySelectorAll('.ta-card')];cards.forEach((card,i)=>{card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label',card.querySelector('h3')?.textContent+' 자세히 보기');const open=()=>{const title=card.querySelector('h3')?.textContent||'오늘의 정보';const value=card.querySelector('strong')?.textContent||'';const extra=card.querySelector('p')?.textContent||'';const [desc,easy,note]=descriptions[i]||['오늘의 이야기를 알아보세요.','',''];overlay.querySelector('#taDetailTitle').textContent=title;overlay.querySelector('#taDetailValue').textContent=value;overlay.querySelector('#taDetailDescription').textContent=desc+(extra?'\n\n'+extra:'');overlay.querySelector('#taDetailEasy').textContent=easy;overlay.querySelector('#taDetailNote').textContent=note;overlay.classList.add('ta-open');document.body.style.overflow='hidden';overlay.querySelector('.ta-close').focus()};card.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();open()});card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}})});
 })();
-</script><style id="v40-home-grid-final">#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:9px!important;width:100%!important}#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card{min-width:0!important;min-height:104px!important;padding:11px 8px!important}#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card h3{font-size:clamp(12px,3.1vw,15px)!important;line-height:1.35!important;word-break:keep-all!important}#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card strong{font-size:clamp(12px,3.3vw,16px)!important;line-height:1.4!important;word-break:keep-all!important}</style><style id="v62-1-home-reflow-final">
-/* V62.1: intentional mobile home composition, placed after legacy v40 overrides. */
-@media (max-width: 650px) {
-#storyApp[data-page="home"] #todayAtlas{padding:0 0 7px!important}
-#storyApp[data-page="home"] #todayAtlas .ta-hero{height:clamp(148px,23dvh,190px)!important;min-height:0!important;border-radius:15px!important;background-position:center 49%!important;box-shadow:0 4px 15px #0003!important}
-#storyApp[data-page="home"] #todayAtlas .ta-hero-content{top:9px!important;left:11px!important;max-width:69%!important}
-#storyApp[data-page="home"] #todayAtlas .ta-kicker{font-size:clamp(16px,4.2vw,21px)!important;line-height:1.1!important}
-#storyApp[data-page="home"] #todayAtlas .ta-english{margin-top:2px!important;font-size:9px!important}
-#storyApp[data-page="home"] #todayAtlas .ta-home-date{margin-top:4px!important;font-size:10px!important;line-height:1.15!important}
-#storyApp[data-page="home"] #todayAtlas .ta-hero h1{font-size:clamp(20px,5.4vw,26px)!important;margin:6px 0 5px!important;line-height:1.08!important}
-#storyApp[data-page="home"] #todayAtlas .ta-motto{margin-top:2px!important}
-#storyApp[data-page="home"] #todayAtlas .ta-motto strong{font-size:clamp(9px,2.6vw,12px)!important;line-height:1.25!important}
-#storyApp[data-page="home"] #todayAtlas .ta-motto span{font-size:9px!important;line-height:1.2!important;margin-top:3px!important}
-#storyApp[data-page="home"] #todayAtlas .ta-year-summary{margin:5px 1px 4px!important;font-size:10px!important;line-height:1.15!important}
-#storyApp[data-page="home"] #todayAtlas .ta-year-summary .ta-progress{height:4px!important;margin-top:3px!important}
-#storyApp[data-page="home"] #todayAtlas .v37-home-cards{margin-top:3px!important}
-#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:5px!important;margin:0!important;width:100%!important}
-#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card{box-sizing:border-box!important;min-height:0!important;height:clamp(61px,8.1dvh,75px)!important;padding:7px 6px!important;border-radius:11px!important;display:flex!important;flex-direction:column!important;justify-content:center!important;gap:3px!important;overflow:hidden!important}
-#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card h3{font-size:clamp(10px,2.6vw,12px)!important;line-height:1.15!important;margin:0!important;letter-spacing:-.35px!important;word-break:keep-all!important}
-#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card strong{font-size:clamp(10px,2.75vw,13px)!important;line-height:1.22!important;letter-spacing:-.25px!important;word-break:keep-all!important;overflow-wrap:anywhere!important}
-#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card:after{right:4px!important;font-size:13px!important;opacity:.7!important}
-#storyApp[data-page="home"] #todayAtlas #taSun{white-space:pre-line!important;font-size:clamp(10px,2.65vw,12px)!important;line-height:1.2!important}
-#storyApp[data-page="home"] #todayAtlas .ta-record{box-sizing:border-box!important;margin-top:7px!important;padding:8px 10px!important;min-height:35px!important;border-radius:14px!important;font-size:12px!important;line-height:1.2!important}
-}
-@media (max-width: 650px) and (max-height: 740px) {
-#storyApp[data-page="home"] #todayAtlas .ta-hero{height:145px!important}
-#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card{height:59px!important}
-#storyApp[data-page="home"] #todayAtlas .ta-motto span{display:none!important}
-}
-</style><script id="naldam-weather-v61-2">
+</script><style id="v40-home-grid-final">#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:9px!important;width:100%!important}#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card{min-width:0!important;min-height:104px!important;padding:11px 8px!important}#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card h3{font-size:clamp(12px,3.1vw,15px)!important;line-height:1.35!important;word-break:keep-all!important}#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card strong{font-size:clamp(12px,3.3vw,16px)!important;line-height:1.4!important;word-break:keep-all!important}</style><script id="naldam-weather-v61-2">
 /* Weather only: no diary, authentication, or photo data changes. */
 (() => {
   const endpoint = 'https://ygicfxmneabrkyvxrjgx.supabase.co/functions/v1/naldam-weather';
