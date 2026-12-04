@@ -405,7 +405,7 @@ html.naldam-auth-allowed #v47Logout:not([hidden]){display:block!important}
 <article class="ta-card"><h3>🍁 계절과 절기</h3><strong id="taTerm">오늘의 절기</strong><p id="taTermDetail">계절의 흐름</p></article>
 <article class="ta-card"><h3>✨ 오늘의 별자리</h3><strong id="taZodiac">별자리</strong><p>생일 별자리가 아닌 오늘의 태양 별자리예요</p></article>
 <article class="ta-card"><h3>🌅 해와 하늘</h3><strong id="taSun">일출·일몰 계산 중</strong><p id="taSunNote">대전 기준 · 날짜별 계산</p></article>
-<article class="ta-card"><h3>⛅ 오늘의 날씨</h3><strong>날씨 연동 준비 중</strong><p>기온 · 강수 · 미세먼지 · 체감온도</p></article>
+<article class="ta-card" id="naldamWeatherCard"><h3>⛅ 오늘의 날씨</h3><strong id="naldamWeatherMain" aria-live="polite">날씨 확인 중…</strong><p id="naldamWeatherDetail">현재 위치 날씨를 불러오고 있어요</p></article>
 <article class="ta-card"><h3>🌸 오늘의 꽃</h3><strong id="taFlower">꽃 이름 불러오는 중</strong><p id="taFlowerMeaning">날짜별 탄생화</p></article>
 <article class="ta-card"><h3>🎉 오늘의 기념일</h3><strong id="taHoliday">기념일 살펴보기</strong><p>공휴일 · 국가기념일 · 세계 기념일</p></article>
 </div>
@@ -902,4 +902,64 @@ if(flowerCard){
 }
 const cards=[...grid.querySelectorAll('.ta-card')];cards.forEach((card,i)=>{card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label',card.querySelector('h3')?.textContent+' 자세히 보기');const open=()=>{const title=card.querySelector('h3')?.textContent||'오늘의 정보';const value=card.querySelector('strong')?.textContent||'';const extra=card.querySelector('p')?.textContent||'';const [desc,easy,note]=descriptions[i]||['오늘의 이야기를 알아보세요.','',''];overlay.querySelector('#taDetailTitle').textContent=title;overlay.querySelector('#taDetailValue').textContent=value;overlay.querySelector('#taDetailDescription').textContent=desc+(extra?'\n\n'+extra:'');overlay.querySelector('#taDetailEasy').textContent=easy;overlay.querySelector('#taDetailNote').textContent=note;overlay.classList.add('ta-open');document.body.style.overflow='hidden';overlay.querySelector('.ta-close').focus()};card.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();open()});card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}})});
 })();
-</script><style id="v40-home-grid-final">#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:9px!important;width:100%!important}#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card{min-width:0!important;min-height:104px!important;padding:11px 8px!important}#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card h3{font-size:clamp(12px,3.1vw,15px)!important;line-height:1.35!important;word-break:keep-all!important}#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card strong{font-size:clamp(12px,3.3vw,16px)!important;line-height:1.4!important;word-break:keep-all!important}</style></body></html>
+</script><style id="v40-home-grid-final">#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:9px!important;width:100%!important}#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card{min-width:0!important;min-height:104px!important;padding:11px 8px!important}#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card h3{font-size:clamp(12px,3.1vw,15px)!important;line-height:1.35!important;word-break:keep-all!important}#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card strong{font-size:clamp(12px,3.3vw,16px)!important;line-height:1.4!important;word-break:keep-all!important}</style><script id="naldam-weather-v61-2">
+/* Weather only: no diary, authentication, or photo data changes. */
+(() => {
+  const endpoint = 'https://ygicfxmneabrkyvxrjgx.supabase.co/functions/v1/naldam-weather';
+  const daejeon = { lat: 36.3504, lon: 127.3845, label: '대전' };
+  const main = document.getElementById('naldamWeatherMain');
+  const detail = document.getElementById('naldamWeatherDetail');
+  if (!main || !detail) return;
+  const weatherText = (data) => {
+    const pty = String(data.precipitationType ?? '0');
+    if (pty === '1' || pty === '5') return '🌧️ 비';
+    if (pty === '2' || pty === '6') return '🌨️ 비·눈';
+    if (pty === '3' || pty === '7') return '❄️ 눈';
+    if (String(data.sky) === '1') return '☀️ 맑음';
+    if (String(data.sky) === '3') return '⛅ 구름 많음';
+    if (String(data.sky) === '4') return '☁️ 흐림';
+    return '🌤️ 날씨';
+  };
+  const fmt = (value, suffix) => value === null || value === undefined || value === '' || !Number.isFinite(Number(value)) ? null : `${Number(value)}${suffix}`;
+  async function showWeather(place) {
+    main.textContent = `${place.label} 날씨 확인 중…`;
+    detail.textContent = '기상청 날씨 정보를 불러오고 있어요';
+    try {
+      const url = new URL(endpoint);
+      url.searchParams.set('lat', String(place.lat));
+      url.searchParams.set('lon', String(place.lon));
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 12000);
+      let response;
+      try { response = await fetch(url, { method: 'GET', cache: 'no-store', signal: controller.signal }); }
+      finally { clearTimeout(timeout); }
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const data = await response.json();
+      if (data.error) throw new Error(data.error);
+      const temperature = fmt(data.temperature, '°C');
+      main.textContent = `${weatherText(data)} ${temperature ?? '기온 확인 중'}`;
+      const info = [place.label, fmt(data.humidity, '%') && `습도 ${fmt(data.humidity, '%')}`, fmt(data.precipitationProbability, '%') && `강수확률 ${fmt(data.precipitationProbability, '%')}`, fmt(data.windSpeed, 'm/s') && `바람 ${fmt(data.windSpeed, 'm/s')}`].filter(Boolean);
+      detail.textContent = info.join(' · ');
+      detail.title = '기상청 단기예보 조회서비스';
+    } catch (error) {
+      console.warn('날담 날씨 조회 실패:', error);
+      main.textContent = '날씨를 불러오지 못했어요';
+      detail.textContent = `${place.label} · 잠시 후 다시 접속해 주세요`;
+    }
+  }
+  function start() {
+    if (!navigator.geolocation) { showWeather(daejeon); return; }
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        const lat = pos.coords.latitude, lon = pos.coords.longitude;
+        // KMA village-grid coverage is Korea; outside it use Daejeon.
+        if (lat < 33 || lat > 39 || lon < 124 || lon > 132) { showWeather(daejeon); return; }
+        showWeather({ lat, lon, label: '현재 위치' });
+      },
+      () => showWeather(daejeon),
+      { enableHighAccuracy: false, timeout: 8000, maximumAge: 15 * 60 * 1000 }
+    );
+  }
+  start();
+})();
+</script></body></html>
