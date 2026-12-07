@@ -774,3 +774,6 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 #storyApp .st-character-grid button img{width:100%!important;height:auto!important;aspect-ratio:1/1.15!important;object-fit:contain!important;object-position:center center!important;margin:0!important;padding:0!important;background:linear-gradient(160deg,#f4f7fc,#fff)!important}
 #storyApp .st-character-grid button strong{min-height:2.3em;display:flex;align-items:center;justify-content:center;text-align:center}
 #storyApp .st-character-grid button small{min-height:3em;display:block;text-align:center;line-height:1.45}
+
+/* V76: consistent character selection image background */
+#storyApp .st-character-grid button img{background:#fff!important;background-image:none!important;}
