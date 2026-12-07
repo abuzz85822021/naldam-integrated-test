@@ -219,13 +219,7 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
  #storyApp[data-character] .st-top p{font-size:11px!important;max-width:65%!important}
 }
 
-/* v29.6: keep sheep choice visually consistent with the other three full-body avatars. */
-#storyApp .st-character-grid button[data-character-choice="sheep"] img {
-  width:78%!important;
-  margin-left:auto!important;
-  margin-right:auto!important;
-  object-fit:contain!important;
-}
+
 
 /* v29.7 - expandable easy reading guides for discoveries */
 #storyContentBody .st-story-intro{white-space:pre-line;line-height:1.7;overflow-wrap:anywhere}
@@ -775,3 +769,8 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 .st-album-dialog button{cursor:pointer}
 .st-album-dialog .st-album-close{float:right;border:1px solid #80b6ce;background:#103a5c;color:#fff;border-radius:9px;padding:7px 12px}
 .st-album-dialog .st-primary{padding:12px 18px;background:#ffe8a9;color:#132d47;border:0;border-radius:12px;font-weight:800}
+
+/* V75: all four choice portraits share exactly the same frame */
+#storyApp .st-character-grid button img{width:100%!important;height:auto!important;aspect-ratio:1/1.15!important;object-fit:contain!important;object-position:center center!important;margin:0!important;padding:0!important;background:linear-gradient(160deg,#f4f7fc,#fff)!important}
+#storyApp .st-character-grid button strong{min-height:2.3em;display:flex;align-items:center;justify-content:center;text-align:center}
+#storyApp .st-character-grid button small{min-height:3em;display:block;text-align:center;line-height:1.45}
