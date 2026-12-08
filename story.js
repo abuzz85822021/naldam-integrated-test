@@ -150,10 +150,10 @@ function discovery(){const host=$('storyDiscoverCards');host.innerHTML=sections.
 function explainStory(key){
  const plain=(id)=>textOf(id).replace(/\s+/g,' ').trim();
  if(key==='quote'){
-  const meaning=plain('quoteMeaning');return {heading:'💬 이 명언은 무슨 뜻일까요?',parts:[['쉽게 풀어보면',meaning&&meaning!=='원본 명언 해설 자료가 없습니다.'?meaning:'오늘의 문장을 내 경험에 비춰 읽어보세요. 사람마다 와닿는 의미가 조금씩 다를 수 있어요.'],['생각해 볼 질문','이 말을 오늘 내 생활에 적용한다면 어떤 장면이 떠오르나요?']]};
+  const meaning=plain('quoteMeaning');return {heading:'💬 이 명언은 무슨 뜻일까요?',parts:[['쉽게 풀어보면',meaning&&meaning!=='원본 명언 해설 자료가 없습니다.'?meaning:'오늘의 문장을 내 경험에 비춰 읽어보세요. 사람마다 와닿는 의미가 조금씩 다를 수 있어요.']};
  }
  if(key==='literature'){
-  const meaning=plain('litMeaning');return {heading:'📖 작품을 쉽게 이해해요',parts:[['작품이 들려주는 이야기',meaning&&meaning!=='작품 자료가 없습니다.'?meaning:'이 작품의 자세한 해설은 아직 준비되지 않았어요.'],['읽으며 생각해 보기','작품 속 인물의 마음은 어땠을까요? 내가 그 상황이었다면 어떻게 했을까요?']]};
+  const meaning=plain('litMeaning');return {heading:'📖 작품을 쉽게 이해해요',parts:[['작품이 들려주는 이야기',meaning&&meaning!=='작품 자료가 없습니다.'?meaning:'이 작품의 자세한 해설은 아직 준비되지 않았어요.']};
  }
  if(key==='korea'||key==='world'){
   const body=plain(key);const isKr=key==='korea';return {heading:isKr?'🇰🇷 한국사 쉽게 알아보기':'🌍 세계사 쉽게 알아보기',parts:[['무슨 일이 있었나요?',body||'이 날짜의 역사 자료가 아직 없어요.'],['이렇게 읽어보세요','누가 등장하고, 어디에서 어떤 일이 일어났는지 살펴보세요. 사건이 일어난 배경과 이후의 변화도 함께 알아보면 이해하기 쉬워요.'],['한 가지 생각해 보기','그 시대를 살던 사람들은 이 사건을 어떻게 느꼈을까요?']]};
