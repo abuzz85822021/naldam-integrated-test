@@ -1,1 +1,23 @@
-const CACHE='naldam-v78-phase3-20261208';const FILES=['./','./assets/login-four-friends.webp','./assets/selection-sheep-v75.webp','./index.html','./photo-backup-v52.js','./story.css','./story.js','./assets/storybook-home.webp','./assets/home-banner-sheep-v73.webp','./assets/home-banner-dragon-v73.webp','./assets/home-banner-cat-v73.webp','./assets/home-banner-penguin-v73.webp','./assets/story-home-sheep.webp','./assets/story-home-cat.webp','./assets/story-home-dragon.webp','./assets/story-home-penguin.webp','./assets/theme-cat-1.webp','./assets/theme-cat-2.webp','./assets/theme-cat-3.webp','./assets/theme-cat-4.webp','./assets/theme-cat-5.webp','./assets/theme-dragon-1.webp','./assets/theme-dragon-2.webp','./assets/theme-dragon-3.webp','./assets/theme-dragon-4.webp','./assets/theme-dragon-5.webp','./assets/theme-penguin-1.webp','./assets/theme-penguin-2.webp','./assets/theme-penguin-3.webp','./assets/theme-penguin-4.webp','./assets/theme-penguin-5.webp','./avatar.html','./birthflowers.json','./data.json','./lunar.json','./calendar-extra.json','./literary.json','./sky.json','./supabase-config.js','./manifest.webmanifest','./assets/starsheep-1.png','./assets/starsheep-2.png','./assets/starsheep-3.png','./assets/starsheep-4.png','./assets/starsheep-5.png','./icons/icon-192.png','./icons/icon-512.png'];self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)));self.skipWaiting()});self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))));self.clients.claim()});self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(fetch(e.request,{cache:'no-store'}).then(r=>{if(r.ok){const copy=r.clone();caches.open(CACHE).then(c=>c.put(e.request,copy))}return r}).catch(()=>caches.match(e.request)))})
+// Naldam V79: prevent legacy screens from being served from old app caches.
+const CACHE = 'naldam-v79-clean-20261208';
+const OFFLINE = ['./index.html'];
+self.addEventListener('install', event => {
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(OFFLINE)));
+  self.skipWaiting();
+});
+self.addEventListener('activate', event => {
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys.filter(key => key.startsWith('naldam-') && key !== CACHE).map(key => caches.delete(key)));
+    await self.clients.claim();
+  })());
+});
+self.addEventListener('fetch', event => {
+  const request = event.request;
+  if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
+  // Always fetch current app code and content from the server, never serve old cached UI.
+  event.respondWith(fetch(request, {cache: 'no-store'}).catch(async () => {
+    if (request.mode === 'navigate') return (await caches.match('./index.html')) || Response.error();
+    return (await caches.match(request)) || Response.error();
+  }));
+});
