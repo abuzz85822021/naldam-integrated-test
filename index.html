@@ -1085,4 +1085,12 @@ const cards=[...grid.querySelectorAll('.ta-card')];cards.forEach((card,i)=>{card
   }
   start();
 })();
-</script></body></html>
+</script>
+<style id="v96-home-banner-clarity">
+/* Reduce the dark overlay, not the illustration; keep all V95 layout unchanged. */
+#storyApp[data-page="home"] #todayAtlas .ta-hero:after,
+#storyApp[data-character][data-page="home"] #todayAtlas .ta-hero:after{
+ background:linear-gradient(90deg,rgba(5,11,32,.24) 0%,rgba(5,11,32,.07) 48%,transparent 76%)!important;
+}
+</style>
+</body></html>

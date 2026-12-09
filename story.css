@@ -780,3 +780,13 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 
 /* V95 favorites: preserve original card visuals and bottom navigation */
 .st-discovery-wrap{position:relative;margin-bottom:12px}.st-discovery-wrap>.st-discovery{width:100%;margin-bottom:0}.st-discovery-wrap:has(.st-fav-save)>.st-discovery{padding-top:57px}.st-fav-save{position:absolute;right:17px;top:13px;z-index:1;border:1px solid #d99dce;border-radius:22px;background:#1b2748;color:#f5d5f1;padding:7px 13px;font:inherit;font-size:14px;cursor:pointer}.st-fav-save.is-saved{color:#ffd4a2;border-color:#f3c88c}.st-fav-open{display:block;width:100%;margin:0 0 18px;padding:13px;border:1px solid #d99dce;border-radius:16px;background:#202541;color:#f7d5f2;font:inherit;font-weight:700;cursor:pointer}.st-fav-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 20px}.st-fav-tabs button{border:1px solid #bfa7cc;background:#202b4a;color:#fff;border-radius:18px;padding:7px 11px}.st-fav-tabs button.selected{background:#e7c5e3;color:#1d2341}.st-fav-entry{border:1px solid #ad9bc1;border-radius:17px;padding:17px;margin-bottom:12px;background:#202b4a;color:#fff}.st-fav-entry strong{color:#ffe4ad}.st-fav-entry p{white-space:pre-wrap;line-height:1.65}.st-fav-entry small{display:block;color:#c8c9e0}.st-fav-remove{margin-top:12px;border:1px solid #d99dce;border-radius:18px;background:transparent;color:#f5d5f1;padding:7px 12px}
+
+/* V96: make the existing seasonal banner art visible; preserve text readability and layout. */
+#storyApp[data-character][data-page]:not([data-page="home"])>.st-top{
+ background-image:linear-gradient(90deg,rgba(2,9,28,.38) 0%,rgba(2,9,28,.14) 44%,rgba(2,9,28,0) 75%),var(--s-banner)!important;
+ background-size:100% 100%,100% 100%!important;
+ background-position:center!important;
+}
+#storyApp[data-character][data-page="sheep"]>.st-top{
+ background-image:linear-gradient(90deg,rgba(2,9,28,.38) 0%,rgba(2,9,28,.14) 44%,transparent 75%),var(--s-banner)!important;
+}
