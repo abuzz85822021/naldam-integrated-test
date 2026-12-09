@@ -432,7 +432,6 @@ html.naldam-auth-allowed #v47Logout:not([hidden]){display:block!important}
 #storyApp[data-page="home"] #todayAtlas .ta-hero{background-size:100% 100%!important;background-position:center center!important;background-repeat:no-repeat!important;}
 #storyApp[data-page="home"][data-character="sheep"] #todayAtlas .ta-hero{background-image:url("./assets/home-banner-sheep-v73.webp")!important;}
 #storyApp[data-page="home"][data-character="dragon"] #todayAtlas .ta-hero{background-image:url("./assets/home-banner-dragon-v73.webp")!important;}
-#storyApp[data-page="home"][data-character="cat"] #todayAtlas .ta-hero{background-image:url("./assets/home-banner-cat-v73.webp?v=97")!important;}
 #storyApp[data-page="home"][data-character="penguin"] #todayAtlas .ta-hero{background-image:url("./assets/home-banner-penguin-v73.webp")!important;}
 }
 </style>
@@ -440,6 +439,11 @@ html.naldam-auth-allowed #v47Logout:not([hidden]){display:block!important}
 <style id="v98-home-cat-art-fix">
 /* Home gets a dedicated front-facing illustration; other pages keep their existing back-facing illustration. */
 
+</style>
+
+<style id="naldam-v982-cat-home-banner">
+/* Single authoritative cat HOME image. Other pages use their own banner. */
+#storyApp[data-page="home"][data-character="cat"] #todayAtlas .ta-hero { background-image: url("./assets/home-banner-cat-front-v982.webp") !important; }
 </style>
 </head><body class="home-naldam"><button id="v47Logout" type="button" hidden>로그아웃</button><section id="v46AuthGate" aria-label="날담 카카오 로그인">
   <div class="v46-panel v49-panel" data-season="autumn">
@@ -941,7 +945,6 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-v12-log]')
 @media(max-width:650px){
  #storyApp[data-page="home"][data-character="sheep"] #todayAtlas .ta-hero{background-image:url('./assets/home-banner-sheep-v68.webp')!important}
  #storyApp[data-page="home"][data-character="dragon"] #todayAtlas .ta-hero{background-image:url('./assets/home-banner-dragon-front-v70.webp')!important}
- #storyApp[data-page="home"][data-character="cat"] #todayAtlas .ta-hero{background-image:url('./assets/home-banner-cat-front-v70.webp?v=981')!important}
  #storyApp[data-page="home"][data-character="penguin"] #todayAtlas .ta-hero{background-image:url('./assets/home-banner-penguin-front-v70.webp')!important}
 }
 </style>
@@ -950,7 +953,6 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-v12-log]')
 @media(max-width:650px){
 #storyApp[data-page="home"][data-character="sheep"] #todayAtlas .ta-hero{background-image:url('./assets/home-banner-sheep-v72.webp')!important}
 #storyApp[data-page="home"][data-character="dragon"] #todayAtlas .ta-hero{background-image:url('./assets/home-banner-dragon-v72.webp')!important}
-#storyApp[data-page="home"][data-character="cat"] #todayAtlas .ta-hero{background-image:url('./assets/home-banner-cat-v72.webp')!important}
 #storyApp[data-page="home"][data-character="penguin"] #todayAtlas .ta-hero{background-image:url('./assets/home-banner-penguin-v72.webp')!important}
 #storyApp[data-page="home"][data-character] #todayAtlas .ta-hero{background-size:100% 100%!important;background-position:center center!important;background-repeat:no-repeat!important}
 }
