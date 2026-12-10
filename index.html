@@ -895,7 +895,7 @@ $('meal25Save').onclick=async()=>{const list=names.map(s=>s.trim()).filter(Boole
  }catch(e){setStatus('저장하지 못했어요. 브라우저 저장 공간을 확인해 주세요.')}finally{btn.disabled=false}};
 // Reuse existing food log buttons, while leaving exercise and diary forms intact.
 document.addEventListener('click',e=>{const b=e.target.closest('[data-v12-log]');if(!b)return;const cat=b.getAttribute('data-v12-log');if(!['breakfast','lunch','dinner','snack'].includes(cat))return;e.preventDefault();e.stopImmediatePropagation();show(cat)},true);
-})();</script><script defer src="./photo-backup-v52.js?v=53"></script><link rel="stylesheet" href="./story.css?v=60-2-period-calendar"><style id="v67-home-banner-full-visible">
+})();</script><script defer src="./photo-backup-v52.js?v=53"></script><link rel="stylesheet" href="./story.css?v=99-four-seasons"><style id="v67-home-banner-full-visible">
 /* V65: last-loaded home-banner-only fix, relative to original ~330px mobile banner. */
 @media(max-width:650px){
  #storyApp[data-page="home"] #todayAtlas .ta-hero{
@@ -1099,5 +1099,57 @@ const cards=[...grid.querySelectorAll('.ta-card')];cards.forEach((card,i)=>{card
 #storyApp[data-character][data-page="home"] #todayAtlas .ta-hero:after{
  background:linear-gradient(90deg,rgba(5,11,32,.24) 0%,rgba(5,11,32,.07) 48%,transparent 76%)!important;
 }
+</style>
+<style id="naldam-v99-final-eight-seasonal-backgrounds">
+/* V99: eight approved illustrations; explicit per-character/per-page mapping. */
+#storyApp[data-character="sheep"][data-page="home"] #todayAtlas .ta-hero {
+ background-image:linear-gradient(90deg,rgba(5,12,31,.62) 0%,rgba(5,12,31,.30) 36%,rgba(5,12,31,0) 68%),url('./assets/v99-sheep-home.webp') !important;
+ background-size:100% 100%,cover !important;
+ background-position:center center,right center !important;
+ background-repeat:no-repeat !important;
+}
+#storyApp[data-character="sheep"][data-page]:not([data-page="home"]) > .st-top {
+ background-image:linear-gradient(90deg,rgba(5,12,31,.76) 0%,rgba(5,12,31,.35) 38%,rgba(5,12,31,0) 70%),url('./assets/v99-sheep-inner.webp') !important;
+ background-size:100% 100%,cover !important;
+ background-position:center center,right center !important;
+ background-repeat:no-repeat !important;
+}
+#storyApp[data-character="dragon"][data-page="home"] #todayAtlas .ta-hero {
+ background-image:linear-gradient(90deg,rgba(5,12,31,.62) 0%,rgba(5,12,31,.30) 36%,rgba(5,12,31,0) 68%),url('./assets/v99-dragon-home.webp') !important;
+ background-size:100% 100%,cover !important;
+ background-position:center center,right center !important;
+ background-repeat:no-repeat !important;
+}
+#storyApp[data-character="dragon"][data-page]:not([data-page="home"]) > .st-top {
+ background-image:linear-gradient(90deg,rgba(5,12,31,.76) 0%,rgba(5,12,31,.35) 38%,rgba(5,12,31,0) 70%),url('./assets/v99-dragon-inner.webp') !important;
+ background-size:100% 100%,cover !important;
+ background-position:center center,right center !important;
+ background-repeat:no-repeat !important;
+}
+#storyApp[data-character="cat"][data-page="home"] #todayAtlas .ta-hero {
+ background-image:linear-gradient(90deg,rgba(5,12,31,.62) 0%,rgba(5,12,31,.30) 36%,rgba(5,12,31,0) 68%),url('./assets/v99-cat-home.webp') !important;
+ background-size:100% 100%,cover !important;
+ background-position:center center,right center !important;
+ background-repeat:no-repeat !important;
+}
+#storyApp[data-character="cat"][data-page]:not([data-page="home"]) > .st-top {
+ background-image:linear-gradient(90deg,rgba(5,12,31,.76) 0%,rgba(5,12,31,.35) 38%,rgba(5,12,31,0) 70%),url('./assets/v99-cat-inner.webp') !important;
+ background-size:100% 100%,cover !important;
+ background-position:center center,right center !important;
+ background-repeat:no-repeat !important;
+}
+#storyApp[data-character="penguin"][data-page="home"] #todayAtlas .ta-hero {
+ background-image:linear-gradient(90deg,rgba(5,12,31,.62) 0%,rgba(5,12,31,.30) 36%,rgba(5,12,31,0) 68%),url('./assets/v99-penguin-home.webp') !important;
+ background-size:100% 100%,cover !important;
+ background-position:center center,right center !important;
+ background-repeat:no-repeat !important;
+}
+#storyApp[data-character="penguin"][data-page]:not([data-page="home"]) > .st-top {
+ background-image:linear-gradient(90deg,rgba(5,12,31,.76) 0%,rgba(5,12,31,.35) 38%,rgba(5,12,31,0) 70%),url('./assets/v99-penguin-inner.webp') !important;
+ background-size:100% 100%,cover !important;
+ background-position:center center,right center !important;
+ background-repeat:no-repeat !important;
+}
+#storyApp[data-page="home"] #todayAtlas .ta-hero::after {background:linear-gradient(90deg,rgba(5,12,31,.17),transparent 60%) !important;}
 </style>
 </body></html>
