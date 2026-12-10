@@ -1191,9 +1191,9 @@ const cards=[...grid.querySelectorAll('.ta-card')];cards.forEach((card,i)=>{card
  const time=cards.find(card=>(card.querySelector('h3')?.textContent||'').includes('오늘의 시간'));
  if(time){
   time.remove();time.className='v100-time-card';time.removeAttribute('role');time.removeAttribute('tabindex');time.removeAttribute('aria-label');
-  time.innerHTML='<div class="v100-time-head"><span>⌛ 오늘의 시간</span><strong id="taTime">0.0%</strong></div><div class="ta-progress"><span id="taTimeBar"></span></div><div class="v100-time-ends"><span>🌅 00:00</span><span>🌙 24:00</span></div>';
+  time.innerHTML='<div class="v100-time-head"><span>⌛ 오늘의 흐름</span><div class="v102-time-values"><time id="v102CurrentClock">00:00</time><strong id="taTime">0.0%</strong></div></div><div class="ta-progress"><span id="taTimeBar"></span></div>';
   const parent=atlas.querySelector('.v37-home-cards');parent.parentNode.insertBefore(time,parent);
-  const tick=()=>{const now=new Date(),pct=(now.getHours()*3600+now.getMinutes()*60+now.getSeconds())/86400*100;time.querySelector('#taTime').textContent=pct.toFixed(1)+'%';time.querySelector('#taTimeBar').style.width=pct+'%';};tick();setInterval(tick,60000);
+  const tick=()=>{const now=new Date(),pct=(now.getHours()*3600+now.getMinutes()*60+now.getSeconds())/86400*100;time.querySelector('#taTime').textContent=pct.toFixed(1)+'%';time.querySelector('#v102CurrentClock').textContent=String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0');time.querySelector('#taTimeBar').style.width=pct+'%';};tick();setInterval(tick,60000);
  }
  const measure=document.createElement('article');measure.className='ta-card v100-measure';measure.innerHTML='<h3>⚖️ 나의 키와 체중</h3><strong id="v100MeasureValue">키 — cm<br>체중 — kg</strong><span class="v100-edit" aria-hidden="true">✎</span>';
  grid.prepend(measure);
@@ -1258,4 +1258,19 @@ const cards=[...grid.querySelectorAll('.ta-card')];cards.forEach((card,i)=>{card
  if(lunar&&weather){const marker=document.createComment('v101-swap');grid.insertBefore(marker,lunar);grid.insertBefore(lunar,weather);grid.insertBefore(weather,marker);marker.remove();}
 })();
 </script>
+<style id="v102-final-adjustments">
+/* V102: slimmer daily flow, legible values, original layout preserved. */
+#storyApp[data-page="home"] #todayAtlas .v100-time-card{padding:9px 14px!important;margin:9px 0 10px!important;border-radius:17px!important;min-height:0!important}
+#storyApp[data-page="home"] #todayAtlas .v100-time-head{font-size:13px!important;font-weight:650!important;gap:6px!important;line-height:1.35!important}
+#storyApp[data-page="home"] #todayAtlas .v100-time-head>span{white-space:nowrap}
+#storyApp[data-page="home"] #todayAtlas .v102-time-values{display:flex;align-items:center;gap:10px;font-variant-numeric:tabular-nums;white-space:nowrap}
+#storyApp[data-page="home"] #todayAtlas .v102-time-values time{font-size:12px;font-weight:450;color:#695362}
+#storyApp[data-page="home"] #todayAtlas .v102-time-values strong{font-size:14px!important;font-weight:650!important;color:#342735!important}
+#storyApp[data-page="home"] #todayAtlas .v100-time-card .ta-progress{height:7px!important;margin:7px 0 0!important}
+#storyApp[data-page="home"] #todayAtlas .v100-time-ends{display:none!important}
+/* Keep the five navigation items compact; remove unnecessary space below labels. */
+#storyApp .premium-bottom,.premium-bottom{height:auto!important;min-height:0!important;padding-top:5px!important;padding-bottom:max(3px,env(safe-area-inset-bottom,0px))!important;align-items:center!important;box-sizing:border-box!important}
+#storyApp .premium-bottom button,.premium-bottom button{height:auto!important;min-height:0!important;padding-top:3px!important;padding-bottom:3px!important;line-height:1.15!important;margin-bottom:0!important}
+#storyApp .premium-bottom button span,.premium-bottom button span{line-height:1.1!important}
+</style>
 </body></html>
