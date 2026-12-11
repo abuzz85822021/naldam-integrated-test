@@ -1191,17 +1191,19 @@ const cards=[...grid.querySelectorAll('.ta-card')];cards.forEach((card,i)=>{card
  const time=cards.find(card=>(card.querySelector('h3')?.textContent||'').includes('오늘의 시간'));
  if(time){
   time.remove();time.className='v100-time-card';time.removeAttribute('role');time.removeAttribute('tabindex');time.removeAttribute('aria-label');
-  time.innerHTML='<div class="v100-time-head"><span>⌛ 오늘의 흐름</span><div class="v102-time-values"><time id="v102CurrentClock">00:00</time><strong id="taTime">0.0%</strong></div></div><div class="ta-progress"><span id="taTimeBar"></span></div>';
+  time.innerHTML='<div class="v103-flow-row"><div class="v103-flow-left"><div class="v103-flow-title">⌛ 오늘의 흐름</div><small>오늘도 나를 위한 작은 노력, 시작해 볼까요?</small></div><button class="v103-stats" type="button" aria-label="키와 체중 수정"><b>⚖️ 나의 키와 체중</b><span id="v103Stats">키 — cm · 체중 — kg</span></button></div><div class="v103-flow-bottom"><div class="ta-progress"><span id="taTimeBar"></span></div><div class="v102-time-values"><time id="v102CurrentClock">00:00</time><strong id="taTime">0.0%</strong></div></div>';
   const parent=atlas.querySelector('.v37-home-cards');parent.parentNode.insertBefore(time,parent);
   const tick=()=>{const now=new Date(),pct=(now.getHours()*3600+now.getMinutes()*60+now.getSeconds())/86400*100;time.querySelector('#taTime').textContent=pct.toFixed(1)+'%';time.querySelector('#v102CurrentClock').textContent=String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0');time.querySelector('#taTimeBar').style.width=pct+'%';};tick();setInterval(tick,60000);
  }
  const measure=document.createElement('article');measure.className='ta-card v100-measure';measure.innerHTML='<h3>⚖️ 나의 키와 체중</h3><strong id="v100MeasureValue">키 — cm<br>체중 — kg</strong><span class="v100-edit" aria-hidden="true">✎</span>';
- grid.prepend(measure);
+ const storyCard=document.createElement('article');storyCard.className='ta-card v103-story-card';storyCard.innerHTML='<h3>📖 오늘의 이야기</h3><strong>오늘은 어떤 이야기가 있을까요?</strong><span class="v103-arrow" aria-hidden="true">›</span>';grid.prepend(storyCard);
+ const jumpStory=()=>{const tab=document.querySelector('#storyApp .st-tabs [data-page="today"],#storyApp .st-tabs [data-tab="today"],#storyApp .st-tabs button:nth-child(2)');if(tab&&document.getElementById('storyApp')&&!document.getElementById('storyApp').hidden){tab.click();return;}const nav=document.querySelector('.premium-bottom [data-premium="discover"]');nav?.click();};storyCard.addEventListener('click',jumpStory);storyCard.tabIndex=0;storyCard.setAttribute('role','button');storyCard.setAttribute('aria-label','오늘의 이야기 화면으로 이동');storyCard.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();jumpStory()}});
  const key='naldam-v100-height-weight';let stored={};try{stored=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch(e){}
- const show=()=>{const h=stored.height?Number(stored.height).toString():'—';const w=stored.weight?Number(stored.weight).toString():'—';measure.querySelector('strong').innerHTML='키 '+h+' cm<br>체중 '+w+' kg';};show();
+ const show=()=>{const h=stored.height?Number(stored.height).toString():'—';const w=stored.weight?Number(stored.weight).toString():'—';measure.querySelector('strong').innerHTML='키 '+h+' cm<br>체중 '+w+' kg';const stat=document.getElementById('v103Stats');if(stat)stat.textContent='키 '+h+' cm · 체중 '+w+' kg';};show();
  const dialog=document.createElement('div');dialog.id='v100MeasureDialog';dialog.setAttribute('role','dialog');dialog.setAttribute('aria-modal','true');dialog.setAttribute('aria-label','키와 체중 수정');
  dialog.innerHTML='<form class="v100-panel"><h2>⚖️ 나의 키와 체중</h2><p>한 번 저장하면 계속 표시돼요. 바뀔 때만 수정해 주세요.</p><label for="v100Height">키 (cm)</label><input id="v100Height" type="number" min="30" max="250" step="0.1" placeholder="예: 175"><label for="v100Weight">체중 (kg)</label><input id="v100Weight" type="number" min="1" max="500" step="0.1" placeholder="예: 70"><div class="v100-actions"><button type="button" id="v100Cancel">취소</button><button type="submit">저장</button></div></form>';
  document.body.appendChild(dialog);
+ const statButton=document.querySelector('.v103-stats');statButton?.addEventListener('click',()=>open());
  const open=()=>{dialog.querySelector('#v100Height').value=stored.height||'';dialog.querySelector('#v100Weight').value=stored.weight||'';dialog.classList.add('v100-open');dialog.querySelector('#v100Height').focus();};
  const close=()=>dialog.classList.remove('v100-open');
  measure.tabIndex=0;measure.setAttribute('role','button');measure.setAttribute('aria-label','나의 키와 체중 수정');
@@ -1258,6 +1260,18 @@ const cards=[...grid.querySelectorAll('.ta-card')];cards.forEach((card,i)=>{card
  if(lunar&&weather){const marker=document.createComment('v101-swap');grid.insertBefore(marker,lunar);grid.insertBefore(lunar,weather);grid.insertBefore(weather,marker);marker.remove();}
 })();
 </script>
+<script id="v103-grid-order">
+(()=>{
+ const grid=document.querySelector('#todayAtlas .v37-home-cards>.ta-grid');if(!grid)return;
+ const cards=[...grid.children];const by=(word)=>cards.find(c=>c.querySelector('h3')?.textContent.includes(word));
+ const memory=document.querySelector('#todayAtlas .ta-memory');
+ const holiday=by('기념일');holiday?.remove();
+ if(memory){memory.querySelector('button')?.remove();memory.classList.remove('ta-memory');grid.append(memory);}
+ const ordered=[by('오늘의 이야기'),by('오늘의 날씨'),by('오늘의 달'),by('계절과 절기'),by('오늘의 별자리'),by('해와 하늘'),by('오늘의 음력'),by('오늘의 꽃'),memory];
+ ordered.forEach(c=>{if(c)grid.append(c)});
+
+})();
+</script>
 <style id="v102-final-adjustments">
 /* V102: slimmer daily flow, legible values, original layout preserved. */
 #storyApp[data-page="home"] #todayAtlas .v100-time-card{padding:9px 14px!important;margin:9px 0 10px!important;border-radius:17px!important;min-height:0!important}
@@ -1273,4 +1287,41 @@ const cards=[...grid.querySelectorAll('.ta-card')];cards.forEach((card,i)=>{card
 #storyApp .premium-bottom button,.premium-bottom button{height:auto!important;min-height:0!important;padding-top:3px!important;padding-bottom:3px!important;line-height:1.15!important;margin-bottom:0!important}
 #storyApp .premium-bottom button span,.premium-bottom button span{line-height:1.1!important}
 </style>
+<style id="v103-approved-home">
+/* V103: approved dark-purple + pink neon tiles, yellow highlights. */
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card{background:linear-gradient(155deg,#2d203e,#171326)!important;color:#fff8f5!important;border:1.5px solid #ed9cce!important;box-shadow:inset 0 1px 5px #fff2,0 0 9px #e76bc33b!important;min-width:0!important;min-height:112px!important;padding:12px 6px!important;border-radius:18px!important}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card h3{color:#fff8f7!important;font-size:clamp(12px,3.15vw,16px)!important;font-weight:800!important}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card strong{color:#fff1dd!important;font-size:clamp(12px,3vw,16px)!important;font-weight:700!important}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card p{color:#f3dbe9!important;font-size:clamp(10px,2.6vw,13px)!important}
+#storyApp[data-page="home"] #todayAtlas .v100-time-card{background:linear-gradient(135deg,#35223f,#24172f)!important;border:1.5px solid #ed9bda!important;box-shadow:0 0 12px #e964b85c!important;color:#fff!important;padding:11px 13px!important}
+#storyApp[data-page="home"] #todayAtlas .v103-flow-row{display:grid;grid-template-columns:1.05fr 1fr;gap:10px;align-items:center}
+#storyApp[data-page="home"] #todayAtlas .v103-flow-left{min-width:0}
+#storyApp[data-page="home"] #todayAtlas .v103-flow-title{font-size:clamp(15px,4vw,21px);font-weight:800;white-space:nowrap}
+#storyApp[data-page="home"] #todayAtlas .v103-flow-left small{display:block;font-size:clamp(10px,2.5vw,12px);font-weight:500;margin-top:5px;line-height:1.35;color:#fff1df}
+#storyApp[data-page="home"] #todayAtlas .v103-stats{background:transparent;border:0;border-left:1px solid #d8b9d6;color:#fff;padding:2px 0 2px 10px;text-align:center;min-width:0;cursor:pointer}
+#storyApp[data-page="home"] #todayAtlas .v103-stats b{display:block;font-size:clamp(11px,2.9vw,15px);margin-bottom:5px}
+#storyApp[data-page="home"] #todayAtlas .v103-stats span{display:block;background:#ffe28a;color:#342237;border-radius:25px;font-weight:800;font-size:clamp(10px,2.5vw,13px);padding:6px 3px;white-space:nowrap}
+#storyApp[data-page="home"] #todayAtlas .v103-flow-bottom{display:flex;gap:10px;align-items:center;margin-top:9px}
+#storyApp[data-page="home"] #todayAtlas .v103-flow-bottom .ta-progress{flex:1;min-width:0;margin:0!important;height:9px!important}
+#storyApp[data-page="home"] #todayAtlas .v102-time-values{display:flex;gap:8px;align-items:center;white-space:nowrap}
+#storyApp[data-page="home"] #todayAtlas .v102-time-values time{font-size:12px;color:#fff5e8;font-weight:700}
+#storyApp[data-page="home"] #todayAtlas .v102-time-values strong{font-size:13px!important;color:#ffe277!important;font-weight:800!important}
+#storyApp[data-page="home"] #todayAtlas .v103-story-card{cursor:pointer!important}
+#storyApp[data-page="home"] #todayAtlas .v103-story-card .v103-arrow{color:#ffe070;position:absolute;right:7px;top:50%}
+/* Compact five-tab cream/yellow nav, anchored at viewport bottom. */
+body .premium-bottom{position:fixed!important;left:50%!important;bottom:0!important;transform:translateX(-50%)!important;width:min(100%,800px)!important;display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;background:linear-gradient(120deg,#fff7d9,#ffe5a1)!important;border:1px solid #f0d4a0!important;border-radius:22px 22px 0 0!important;padding:7px 4px max(5px,env(safe-area-inset-bottom,0px))!important;z-index:4000!important;box-shadow:0 -4px 18px #e0a64b40!important}
+body .premium-bottom button{min-width:0!important;color:#35253c!important;font-size:clamp(10px,2.5vw,13px)!important;font-weight:750!important;padding:3px 0!important;line-height:1.25!important}
+body .premium-bottom button span{display:block!important;font-size:clamp(20px,5vw,26px)!important;margin-bottom:3px}
+body .premium-bottom button.active{color:#9c6900!important;background:linear-gradient(#fff0ac,#ffda55)!important;border-radius:15px!important}
+body:has(.premium-bottom:not([hidden])){padding-bottom:calc(75px + env(safe-area-inset-bottom,0px))!important}
+@media(max-width:380px){#storyApp[data-page="home"] #todayAtlas .v103-stats span{font-size:9px!important}#storyApp[data-page="home"] #todayAtlas .v103-flow-left small{font-size:10px!important}}
+</style>
+<script id="v103-navigation-labels">
+(()=>{const nav=document.querySelector('.premium-bottom');if(!nav)return;
+ const choices=[['home','🏠','홈'],['discover','📖','오늘의 이야기'],['memo','📝','일기장'],['calendar','💝','추억달력'],['avatar','🐱','내 캐릭터']];
+ choices.forEach(([key,emoji,label])=>{const b=nav.querySelector('[data-premium="'+key+'"]');if(b)b.innerHTML='<span aria-hidden="true">'+emoji+'</span>'+label});
+ nav.querySelectorAll('[data-premium="mission"]').forEach(b=>b.style.display='none');
+})();
+</script>
 </body></html>
