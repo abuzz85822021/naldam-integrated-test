@@ -1324,4 +1324,24 @@ body:has(.premium-bottom:not([hidden])){padding-bottom:calc(75px + env(safe-area
  nav.querySelectorAll('[data-premium="mission"]').forEach(b=>b.style.display='none');
 })();
 </script>
+
+<style id="v104-character-home-theme">
+/* V104: Home-only theme follows the existing data-character selection.
+   Other pages, artwork, navigation behavior and saved data are untouched. */
+#storyApp[data-page="home"]{--v104-edge:#ed9cce;--v104-glow:#e76bc33b;--v104-panel-a:#2d203e;--v104-panel-b:#171326;--v104-flow-a:#35223f;--v104-flow-b:#24172f;--v104-nav-a:#fff7d9;--v104-nav-b:#ffe5a1;--v104-nav-edge:#f0d4a0;--v104-accent:#ffe277;--v104-active:#ffda55}
+#storyApp[data-page="home"][data-character="dragon"]{--v104-edge:#85d9a7;--v104-glow:#70d7a34a;--v104-panel-a:#1b3c39;--v104-panel-b:#10272b;--v104-flow-a:#24483d;--v104-flow-b:#15302e;--v104-nav-a:#efffed;--v104-nav-b:#bceccf;--v104-nav-edge:#8bcda6;--v104-accent:#a8f1bf;--v104-active:#9ee5b7}
+#storyApp[data-page="home"][data-character="cat"]{--v104-edge:#efb879;--v104-glow:#e8b57855;--v104-panel-a:#453127;--v104-panel-b:#2b2025;--v104-flow-a:#52372e;--v104-flow-b:#35252a;--v104-nav-a:#fff9e9;--v104-nav-b:#f8d8a5;--v104-nav-edge:#e6b980;--v104-accent:#ffe09c;--v104-active:#f6c96c}
+#storyApp[data-page="home"][data-character="penguin"]{--v104-edge:#8bcdf4;--v104-glow:#73bce94a;--v104-panel-a:#213b58;--v104-panel-b:#142638;--v104-flow-a:#254764;--v104-flow-b:#17314b;--v104-nav-a:#f2fbff;--v104-nav-b:#c4e7ff;--v104-nav-edge:#8cc8ed;--v104-accent:#b5e8ff;--v104-active:#a7dfff}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card{background:linear-gradient(155deg,var(--v104-panel-a),var(--v104-panel-b))!important;border-color:var(--v104-edge)!important;box-shadow:inset 0 1px 5px #fff2,0 0 9px var(--v104-glow)!important}
+#storyApp[data-page="home"] #todayAtlas .v100-time-card{background:linear-gradient(135deg,var(--v104-flow-a),var(--v104-flow-b))!important;border-color:var(--v104-edge)!important;box-shadow:0 0 12px var(--v104-glow)!important}
+#storyApp[data-page="home"] #todayAtlas .v102-time-values strong{color:var(--v104-accent)!important}
+#storyApp[data-page="home"] #todayAtlas .v103-story-card .v103-arrow{color:var(--v104-accent)!important}
+/* The bottom nav lives outside #storyApp in V103; :has() tracks the same selected character. */
+body:has(#storyApp[data-page="home"][data-character="dragon"]) .premium-bottom{--nav-a:#efffed;--nav-b:#bceccf;--nav-edge:#8bcda6;--nav-active:#9ee5b7}
+body:has(#storyApp[data-page="home"][data-character="cat"]) .premium-bottom{--nav-a:#fff9e9;--nav-b:#f8d8a5;--nav-edge:#e6b980;--nav-active:#f6c96c}
+body:has(#storyApp[data-page="home"][data-character="penguin"]) .premium-bottom{--nav-a:#f2fbff;--nav-b:#c4e7ff;--nav-edge:#8cc8ed;--nav-active:#a7dfff}
+body:has(#storyApp[data-page="home"][data-character="sheep"]) .premium-bottom{--nav-a:#fff7d9;--nav-b:#ffe5a1;--nav-edge:#f0d4a0;--nav-active:#ffda55}
+body:has(#storyApp[data-page="home"]) .premium-bottom{background:linear-gradient(120deg,var(--nav-a,#fff7d9),var(--nav-b,#ffe5a1))!important;border-color:var(--nav-edge,#f0d4a0)!important}
+body:has(#storyApp[data-page="home"]) .premium-bottom button.active{background:linear-gradient(#fff9e8,var(--nav-active,#ffda55))!important}
+</style>
 </body></html>
