@@ -803,3 +803,51 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 }
 #storyApp[data-page="discover"][data-character] .st-discovery{border-left:3px solid var(--ch-accent)!important}
 #storyApp[data-page="discover"][data-character] .st-card h2{color:var(--ch-gold)!important}
+
+
+/* V106: Today's Story uses the selected character's existing seasonal palette.
+   The V105 generic accent had overwritten the season-specific borders. */
+#storyApp[data-page="discover"][data-character] .st-card,
+#storyApp[data-page="discover"][data-character] .st-discover-card,
+#storyApp[data-page="discover"][data-character] .st-discovery,
+#storyApp[data-page="discover"][data-character] .st-grid button,
+#storyApp[data-page="discover"][data-character] .st-soft {
+  border-color:var(--s-line)!important;
+  box-shadow:0 0 12px color-mix(in srgb,var(--s-glow) 25%,transparent),inset 0 1px #ffffff20!important;
+}
+#storyApp[data-page="discover"][data-character] .st-discovery {
+  border-left:3px solid var(--s-line)!important;
+}
+#storyApp[data-page="discover"][data-character] .st-card h2 {
+  color:var(--s-text)!important;
+}
+/* Warm butter-yellow favorites entry, with readable dark lettering. */
+#storyApp[data-page="discover"] .st-fav-open {
+  background:linear-gradient(135deg,#fff2ba,#f4d77c)!important;
+  border:1px solid #e6be60!important;
+  color:#46351c!important;
+  box-shadow:0 2px 9px #0002!important;
+  font-weight:750!important;
+  padding:11px 12px!important;
+  border-radius:13px!important;
+}
+/* Compact yellow save controls: do not affect their click behavior. */
+#storyApp[data-page="discover"] .st-fav-save {
+  width:auto!important;
+  min-width:0!important;
+  padding:5px 10px!important;
+  font-size:12px!important;
+  line-height:1.35!important;
+  border-radius:16px!important;
+  background:linear-gradient(135deg,#fff0b6,#edce79)!important;
+  border:1px solid #e1b75c!important;
+  color:#4d391d!important;
+  box-shadow:0 2px 6px #0002!important;
+}
+#storyApp[data-page="discover"] .st-fav-save.is-saved {
+  background:linear-gradient(135deg,#ffe9a0,#e9bc55)!important;
+  color:#3e2c14!important;
+}
+#storyApp[data-page="discover"] .st-discovery-wrap:has(.st-fav-save)>.st-discovery {
+  padding-top:47px!important;
+}

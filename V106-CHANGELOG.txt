@@ -1,0 +1,1 @@
+V106: Today Story character-specific borders restored using --s-line; favorites open button butter yellow; save buttons smaller and yellow. V105 files otherwise unchanged.
