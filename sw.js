@@ -1,5 +1,5 @@
 // Naldam V79: prevent legacy screens from being served from old app caches.
-const CACHE = 'naldam-v103-approved-home-20261211';
+const CACHE = 'naldam-v108-health-20261214';
 const OFFLINE = ['./index.html'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(OFFLINE)));
