@@ -1,0 +1,49 @@
+[
+  {
+    "solar_key": "4-27",
+    "event": {
+      "year": 1776,
+      "title": "정조 즉위",
+      "description": "정조가 경희궁 숭정문에서 조선 제22대 국왕으로 즉위했습니다.",
+      "importance": 3,
+      "category": "조선·왕실",
+      "why": "규장각 설치, 인재 등용, 화성 건설 등 조선 후기 개혁 정치가 본격화되는 출발점입니다.",
+      "date_type": "양력환산검증대기",
+      "original_date": "정조 즉위년 음력 3월 10일",
+      "source": "https://sillok.history.go.kr/search/inspectionDayList.do?id=kva_100030",
+      "date_review": "조선왕조실록: 음력 3월 10일 즉위 확인. 양력 4월 27일은 추가 환산 검증 필요",
+      "review_status": "양력환산 검증대기"
+    }
+  },
+  {
+    "solar_key": "8-13",
+    "event": {
+      "year": 1392,
+      "title": "태조 이성계 즉위",
+      "description": "고려 말 이성계는 위화도 회군 이후 정치적 주도권을 장악했습니다.",
+      "importance": 3,
+      "category": "조선·왕조",
+      "why": "고려에서 조선으로 왕조가 교체된 한국사의 매우 중요한 전환점입니다.",
+      "date_type": "양력환산검증대기",
+      "original_date": "태조 1년 음력 7월 17일",
+      "detail": "고려 말 이성계는 위화도 회군 이후 정치적 주도권을 장악했습니다. 신진 사대부와 신료들의 추대를 받아 개경 수창궁에서 왕위에 올랐고, 고려를 대신할 새 왕조가 출범했습니다. 이후 국호를 조선으로 정하고 국가 제도를 정비했습니다. 사료에 적힌 즉위일은 음력 1392년 7월 17일입니다. 오늘날 양력 날짜와 구분해 읽어야 합니다.",
+      "source": "https://contents.history.go.kr/front/ta/view.do?levelId=ta_p111r_0010_0010_0010",
+      "date_review": "국사편찬위원회 우리역사넷: 음력 7월 17일 즉위 확인. 양력 8월 13일은 추가 환산 검증 필요",
+      "review_status": "양력환산 검증대기"
+    }
+  },
+  {
+    "solar_key": "9-18",
+    "event": {
+      "year": 1418,
+      "title": "세종 즉위",
+      "description": "충녕대군이 경복궁 근정전에서 왕위에 올라 조선 제4대 국왕 세종이 되었습니다.",
+      "importance": 3,
+      "category": "조선·왕실",
+      "why": "훈민정음 창제와 과학·문화·제도 발전으로 이어지는 세종 시대의 출발점입니다.",
+      "date_type": "양력환산",
+      "original_date": "세종 즉위년 음력 8월 10일",
+      "source": "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&levelId=kc_n305800"
+    }
+  }
+]

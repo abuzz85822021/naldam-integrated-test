@@ -1,0 +1,1266 @@
+{
+  "total": 126,
+  "method": "126개 전수 목록·형식 확인. 외부 사료 전수 대조는 미완료",
+  "records": [
+    {
+      "date": "1-1",
+      "year": 1896,
+      "title": "태양력 사용 시작",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "1-1",
+      "year": 1905,
+      "title": "경부선 개통",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "1-14",
+      "year": 1987,
+      "title": "박종철 고문치사 사건",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "1-14",
+      "year": 926,
+      "title": "발해 멸망",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "1-14",
+      "year": 1352,
+      "title": "공민왕 즉위",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": true,
+      "has_original_date": true
+    },
+    {
+      "date": "1-21",
+      "year": 1968,
+      "title": "청와대 습격 미수 사건",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "2-8",
+      "year": 1919,
+      "title": "2·8 독립선언",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "2-13",
+      "year": 2000,
+      "title": "박경리 소설 『토지』 완간 기념 시기",
+      "status": "날짜·연도 오류 의심",
+      "review_note": "1994년 완간. 2000-02-13 배치 근거 없음. 삭제/재배치 검토",
+      "reference_url": "https://encykorea.aks.ac.kr/Article/E0059209",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "2-16",
+      "year": 1951,
+      "title": "지평리 전투",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "2-25",
+      "year": 1988,
+      "title": "제13대 대통령 취임",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "2-25",
+      "year": 1993,
+      "title": "문민정부 출범",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "3-1",
+      "year": 1919,
+      "title": "3·1 운동",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "3-5",
+      "year": 1920,
+      "title": "조선일보 창간",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "3-15",
+      "year": 1960,
+      "title": "3·15 부정선거",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "3-26",
+      "year": 2010,
+      "title": "천안함 피격 사건",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "3-26",
+      "year": 1910,
+      "title": "안중근 순국",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "4-3",
+      "year": 1948,
+      "title": "제주 4·3 사건",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "4-5",
+      "year": 1922,
+      "title": "어린이운동 확산",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "4-11",
+      "year": 1919,
+      "title": "대한민국 임시헌장 제정",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "4-13",
+      "year": 1919,
+      "title": "대한민국 임시정부 수립",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "4-19",
+      "year": 1960,
+      "title": "4·19 혁명",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "4-26",
+      "year": 1960,
+      "title": "이승만 대통령 하야",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "4-27",
+      "year": 2018,
+      "title": "판문점 남북정상회담",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "4-27",
+      "year": 1776,
+      "title": "정조 즉위",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": true
+    },
+    {
+      "date": "5-1",
+      "year": 1923,
+      "title": "어린이날 행사",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "5-10",
+      "year": 1948,
+      "title": "5·10 총선거",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "5-16",
+      "year": 1961,
+      "title": "5·16 군사정변",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "5-18",
+      "year": 1980,
+      "title": "5·18 민주화운동",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "5-27",
+      "year": 1980,
+      "title": "5·18 민주화운동 주요 항쟁 종료",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "6-6",
+      "year": 1956,
+      "title": "현충일 제정",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "6-10",
+      "year": 1926,
+      "title": "6·10 만세운동",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "6-10",
+      "year": 1987,
+      "title": "6월 민주항쟁 본격화",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "6-15",
+      "year": 2000,
+      "title": "6·15 남북공동선언",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "6-25",
+      "year": 1950,
+      "title": "한국전쟁 발발",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "6-25",
+      "year": 1907,
+      "title": "헤이그 특사 파견",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "6-29",
+      "year": 1987,
+      "title": "6·29 민주화 선언",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "7-4",
+      "year": 1972,
+      "title": "7·4 남북공동성명",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "7-17",
+      "year": 1948,
+      "title": "대한민국 헌법 공포",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "7-27",
+      "year": 1953,
+      "title": "한국전쟁 정전협정 체결",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "7-27",
+      "year": 1894,
+      "title": "갑오개혁 시작",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "8-8",
+      "year": 1945,
+      "title": "소련의 대일전 참전",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "8-15",
+      "year": 1945,
+      "title": "광복",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "8-15",
+      "year": 1948,
+      "title": "대한민국 정부 수립",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "8-22",
+      "year": 1910,
+      "title": "한일병합조약 강제 체결",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": true,
+      "has_original_date": false
+    },
+    {
+      "date": "8-29",
+      "year": 1910,
+      "title": "한일병합조약 공포",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "8-29",
+      "year": 1910,
+      "title": "경술국치",
+      "status": "중복 표현 검토",
+      "review_note": "같은 날 한일병합조약 공포와 사건 설명 중복 가능",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "9-9",
+      "year": 1948,
+      "title": "북한 정권 수립",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "9-15",
+      "year": 1950,
+      "title": "인천상륙작전",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "9-28",
+      "year": 1950,
+      "title": "서울 수복",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "9-28",
+      "year": 1920,
+      "title": "유관순 순국",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "10-3",
+      "year": "기념일",
+      "title": "개천절",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "10-9",
+      "year": 1446,
+      "title": "훈민정음 반포 기념",
+      "status": "기념일 구분",
+      "review_note": "10월9일은 한글날 기념일. 1446년 정확한 양력 발생일과 구분",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "10-10",
+      "year": 1945,
+      "title": "조선공산당 재건 시기",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "10-26",
+      "year": 1979,
+      "title": "10·26 사건",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "10-26",
+      "year": 1909,
+      "title": "안중근 하얼빈 의거",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": true,
+      "has_original_date": false
+    },
+    {
+      "date": "11-3",
+      "year": 1929,
+      "title": "광주학생독립운동",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "11-17",
+      "year": 1905,
+      "title": "을사늑약 체결",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "11-23",
+      "year": 2010,
+      "title": "연평도 포격 사건",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "12-3",
+      "year": 1997,
+      "title": "IMF 구제금융 합의",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "12-12",
+      "year": 1979,
+      "title": "12·12 군사반란",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "12-16",
+      "year": 1598,
+      "title": "노량해전",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": true
+    },
+    {
+      "date": "12-19",
+      "year": 1997,
+      "title": "김대중 대통령 당선 확정 시기",
+      "status": "추가 확인 필요",
+      "review_note": "선거일 12월18일, 최종 집계 보도 12월19일. 정확한 기준 명시 필요",
+      "reference_url": "https://www.yna.co.kr/view/AKR19971219004000001",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "8-13",
+      "year": 1392,
+      "title": "태조 이성계 즉위",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": true,
+      "has_original_date": true
+    },
+    {
+      "date": "9-18",
+      "year": 1418,
+      "title": "세종 즉위",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": true
+    },
+    {
+      "date": "5-7",
+      "year": 1420,
+      "title": "집현전 조직 확대",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": true
+    },
+    {
+      "date": "10-28",
+      "year": 1446,
+      "title": "훈민정음 완성·반포 기록",
+      "status": "날짜 근거 확인 필요",
+      "review_note": "10월28일 날짜 근거와 음양력 기준 검토",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": true
+    },
+    {
+      "date": "5-23",
+      "year": 1592,
+      "title": "임진왜란 발발",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": true
+    },
+    {
+      "date": "6-16",
+      "year": 1592,
+      "title": "옥포해전 승리",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": true
+    },
+    {
+      "date": "8-14",
+      "year": 1592,
+      "title": "한산도대첩",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": true
+    },
+    {
+      "date": "8-14",
+      "year": 1945,
+      "title": "일본의 항복 수락 통보",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "10-25",
+      "year": 1597,
+      "title": "명량해전",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": true
+    },
+    {
+      "date": "1-4",
+      "year": 1637,
+      "title": "병자호란 발발",
+      "status": "날짜·연도 오류 의심",
+      "review_note": "병자호란은 1636년 12월 시작. 1637-01-04 발발 표기 부정확",
+      "reference_url": "https://encykorea.aks.ac.kr/Article/E0023151",
+      "has_detail": false,
+      "has_original_date": true
+    },
+    {
+      "date": "10-16",
+      "year": 1724,
+      "title": "영조 즉위",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": true
+    },
+    {
+      "date": "10-16",
+      "year": 1979,
+      "title": "부마민주항쟁 시작",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "1-18",
+      "year": 1952,
+      "title": "이승만 정부 평화선 선포",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "2-28",
+      "year": 1960,
+      "title": "2·28 민주운동",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "3-23",
+      "year": 1919,
+      "title": "대한민국 임시정부 수립을 위한 국민대회 시기",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "4-9",
+      "year": 1975,
+      "title": "인혁당 재건위 사건 관련 사형 집행",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "4-16",
+      "year": 2014,
+      "title": "세월호 참사",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "5-17",
+      "year": 1980,
+      "title": "비상계엄 전국 확대",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "6-9",
+      "year": 1987,
+      "title": "이한열 피격",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "7-5",
+      "year": 1987,
+      "title": "이한열 사망",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "7-12",
+      "year": 1948,
+      "title": "대한민국 제헌헌법 의결",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "9-1",
+      "year": 1923,
+      "title": "관동대지진과 조선인 학살",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "11-13",
+      "year": 1970,
+      "title": "전태일 분신",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "12-4",
+      "year": 1884,
+      "title": "갑신정변",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "12-14",
+      "year": 1948,
+      "title": "유엔의 대한민국 정부 승인",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "7-25",
+      "year": 918,
+      "title": "고려 건국",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": true
+    },
+    {
+      "date": "9-29",
+      "year": 936,
+      "title": "고려의 후삼국 통일",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "3-10",
+      "year": 1019,
+      "title": "귀주대첩",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "1-19",
+      "year": 1135,
+      "title": "묘청의 난",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "9-11",
+      "year": 1170,
+      "title": "무신정변",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "7-16",
+      "year": 1232,
+      "title": "고려 강화도 천도",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "2-18",
+      "year": 1237,
+      "title": "팔만대장경 조판 사업",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "6-1",
+      "year": 1270,
+      "title": "삼별초 항쟁 시작",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "6-26",
+      "year": 1388,
+      "title": "위화도 회군",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "8-5",
+      "year": 1392,
+      "title": "고려 왕조의 종말",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "8-20",
+      "year": 660,
+      "title": "백제 멸망",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "10-21",
+      "year": 668,
+      "title": "고구려 멸망",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "10-21",
+      "year": 1920,
+      "title": "청산리대첩 시작",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "12-31",
+      "year": 1145,
+      "title": "『삼국사기』 편찬",
+      "status": "정확한 일자 미확인",
+      "review_note": "1145년경 편찬은 확인되나 12월31일 근거 미확인",
+      "reference_url": "https://encykorea.aks.ac.kr/Article/E0026478",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "7-1",
+      "year": 1377,
+      "title": "『직지』 금속활자 인쇄",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "2-27",
+      "year": 1876,
+      "title": "강화도조약 체결",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": true
+    },
+    {
+      "date": "7-23",
+      "year": 1882,
+      "title": "임오군란",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "5-31",
+      "year": 1894,
+      "title": "동학농민군 전주성 점령",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "6-11",
+      "year": 1894,
+      "title": "전주화약",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "10-8",
+      "year": 1895,
+      "title": "을미사변",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "2-11",
+      "year": 1896,
+      "title": "아관파천",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "7-2",
+      "year": 1896,
+      "title": "독립협회 창립",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "10-12",
+      "year": 1897,
+      "title": "대한제국 수립",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "7-20",
+      "year": 1907,
+      "title": "고종 강제 퇴위",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "8-1",
+      "year": 1907,
+      "title": "대한제국 군대 해산",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "11-10",
+      "year": 1919,
+      "title": "의열단 창단",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "6-7",
+      "year": 1920,
+      "title": "봉오동 전투",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "6-28",
+      "year": 1921,
+      "title": "자유시 참변",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "9-12",
+      "year": 1921,
+      "title": "김익상 조선총독부 의거",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "1-12",
+      "year": 1923,
+      "title": "김상옥 종로경찰서 의거",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "2-15",
+      "year": 1927,
+      "title": "신간회 창립",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "12-13",
+      "year": 1931,
+      "title": "한인애국단 조직",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "1-8",
+      "year": 1932,
+      "title": "이봉창 의거",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "4-29",
+      "year": 1932,
+      "title": "윤봉길 상하이 훙커우공원 의거",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "10-1",
+      "year": 1942,
+      "title": "조선어학회 사건",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "9-17",
+      "year": 1940,
+      "title": "한국광복군 창설",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "12-10",
+      "year": 1941,
+      "title": "대한민국 임시정부 대일 선전포고",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "12-1",
+      "year": 1943,
+      "title": "카이로 선언 발표",
+      "status": "원전 대조 대기",
+      "review_note": "해당 날짜와 서술의 1차 사료·공신력 자료 대조 미완료",
+      "reference_url": "",
+      "has_detail": false,
+      "has_original_date": false
+    },
+    {
+      "date": "12-18",
+      "year": 1997,
+      "title": "제15대 대통령 선거",
+      "status": "날짜 수정 완료",
+      "review_note": "12월16일 → 12월18일",
+      "reference_url": "https://db.history.go.kr/id/tcct_1997_12_18_0010",
+      "has_detail": true,
+      "has_original_date": false
+    }
+  ]
+}

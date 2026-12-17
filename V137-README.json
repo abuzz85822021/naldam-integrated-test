@@ -1,0 +1,12 @@
+{
+  "version": "V137",
+  "base": "V136",
+  "existing_solar_events": 123,
+  "existing_lunar_events": 3,
+  "new_commemorative_entries": 36,
+  "total_calendar_entries": 162,
+  "source": "행정안전부 공식 기념일 목록",
+  "verification_scope": "추가 기념일의 명칭과 양력 날짜를 공식 목록과 대조. 기존 역사 사건 126건의 원전 전수 검증은 아님.",
+  "caution": "기념일은 실제 사건 발생일과 구별하여 표시. 고정일만 수록하고 요일 가변 기념일은 제외.",
+  "lunar_range": "2020~2035 기존 지원 범위 유지"
+}

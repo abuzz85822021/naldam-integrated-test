@@ -1,0 +1,11 @@
+{
+  "version": "V136",
+  "total_events": 126,
+  "solar_events": 123,
+  "lunar_events": 3,
+  "new_entries": 10,
+  "new_sources_verified": "10개 추가 사건의 날짜가 해당 공식자료 페이지에 명시됨",
+  "legacy_source_status": "기존 항목은 전수 재검증하지 않음",
+  "lunar_supported_years": "2020~2035 (기존 lunar.json)",
+  "caveat": "현재 날짜 매칭 방식은 음력 사건을 현대 음력 기념일로 표시하는 것이며, 당시 역법과 일치한다는 의미가 아님"
+}

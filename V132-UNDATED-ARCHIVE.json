@@ -1,0 +1,34 @@
+[
+  {
+    "previous_calendar_date": "8-20",
+    "event": {
+      "year": 660,
+      "title": "백제 멸망",
+      "description": "나당연합군의 공격으로 백제의 수도 사비성이 함락되고 의자왕이 항복하면서 백제가 멸망했습니다.",
+      "importance": 3,
+      "category": "삼국·백제",
+      "why": "삼국시대의 한 축이었던 백제가 역사에서 사라지고 삼국 통일 전쟁이 본격적으로 재편된 사건입니다.",
+      "date_type": "양력",
+      "original_date": ""
+    },
+    "official_source": "https://contents.history.go.kr/front/kc/printViewPopup.do?levelId=kc_n101150",
+    "reason": "660년 음력 7월 18일 항복 확인; 8월 20일 양력 환산 미확인",
+    "status": "양력 날짜 검증 대기"
+  },
+  {
+    "previous_calendar_date": "10-21",
+    "event": {
+      "year": 668,
+      "title": "고구려 멸망",
+      "description": "나당연합군이 평양성을 함락하면서 약 700년 동안 이어진 고구려가 멸망했습니다.",
+      "importance": 3,
+      "category": "삼국·고구려",
+      "why": "동북아시아의 강국이었던 고구려가 무너지면서 삼국시대가 사실상 막을 내리게 되었습니다.",
+      "date_type": "양력",
+      "original_date": ""
+    },
+    "official_source": "https://contents.history.go.kr/front/hm/view.do?levelId=hm_014_0070",
+    "reason": "668년 음력 9월 평양성 함락 확인; 10월 21일 양력 환산 미확인",
+    "status": "양력 날짜 검증 대기"
+  }
+]

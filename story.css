@@ -851,3 +851,10 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 #storyApp[data-page="discover"] .st-discovery-wrap:has(.st-fav-save)>.st-discovery {
   padding-top:47px!important;
 }
+
+/* V121: Korean history detail reading */
+.st-story-history-detail{padding:15px 0;border-bottom:1px solid rgba(150,130,90,.22);line-height:1.75}
+.st-story-history-detail h3{font-size:1.04rem;margin:0 0 12px}
+.st-story-history-detail strong{display:block;margin:12px 0 4px}
+.st-story-history-detail p{margin:0 0 10px;white-space:pre-line}
+.st-story-history-detail small{opacity:.75}

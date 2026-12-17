@@ -1,0 +1,81 @@
+{
+  "changes": [
+    {
+      "action": "remove",
+      "date": "12-17",
+      "items": [
+        {
+          "year": 1352,
+          "title": "공민왕 즉위",
+          "description": "공민왕은 원나라에서 귀국한 뒤 개경의 강안전에서 왕위에 올랐습니다.",
+          "importance": 3,
+          "category": "고려·왕실",
+          "why": "공민왕은 즉위 후 원나라의 간섭에서 벗어나려는 개혁과 국권 회복 정책을 추진했습니다.",
+          "date_type": "양력환산",
+          "original_date": "고려사: 공민왕 즉위년 음력 12월 27일",
+          "detail": "공민왕은 원나라에서 귀국한 뒤 개경의 강안전에서 왕위에 올랐습니다. 당시 고려는 원나라의 정치적 간섭을 받고 있었습니다. 공민왕은 즉위 후 친원 세력을 견제하고 원의 간섭을 줄이는 정책을 추진했습니다. 이후 쌍성총관부를 수복하는 등 영토와 자주권 회복을 시도했습니다. 즉위일은 《고려사》의 음력 1351년 12월 27일로, 양력으로는 1352년 1월 14일입니다.",
+          "source": "https://db.history.go.kr/goryeo/itemLevelKrList.do?parentId=kr_038r_0020_0020&types=r"
+        }
+      ]
+    },
+    {
+      "action": "move",
+      "from": "12-17",
+      "to": "1-14",
+      "title": "공민왕 즉위"
+    },
+    {
+      "action": "remove",
+      "date": "7-17",
+      "items": [
+        {
+          "year": 1392,
+          "title": "조선 왕조 출범",
+          "description": "이성계가 왕위에 오르며 조선 왕조가 시작되었습니다.",
+          "importance": 3,
+          "category": "조선",
+          "why": "고려에서 조선으로 왕조가 교체되는 한국사 최대의 정치적 전환 가운데 하나입니다.",
+          "date_type": "양력",
+          "original_date": ""
+        }
+      ]
+    },
+    {
+      "action": "merge_duplicates",
+      "date": "8-22",
+      "titles": [
+        "한일병합조약 조인",
+        "한일병합조약 강제 체결"
+      ]
+    },
+    {
+      "action": "merge_duplicates",
+      "date": "10-26",
+      "titles": [
+        "안중근 의사 하얼빈 의거",
+        "안중근 하얼빈 의거"
+      ]
+    },
+    {
+      "action": "remove",
+      "date": "1-13",
+      "items": [
+        {
+          "year": 1964,
+          "title": "제1차 경제개발 5개년 계획 추진 시기",
+          "description": "정부가 산업화와 경제성장을 목표로 경제개발 정책을 본격적으로 추진하던 시기였습니다.",
+          "importance": 2,
+          "category": "경제",
+          "why": "",
+          "date_type": "양력",
+          "original_date": ""
+        }
+      ]
+    }
+  ],
+  "verified_sources": [
+    "https://db.history.go.kr/goryeo/itemLevelKrList.do?parentId=kr_038r_0020_0020&types=r",
+    "https://contents.history.go.kr/front/hm/view.do?levelId=hm_073_0010"
+  ],
+  "limitations": "전체 역사 사건의 날짜와 사실을 전수 검증한 것은 아님. 1392년 즉위일 양력 환산 등은 추가 검증 필요."
+}

@@ -1,0 +1,1 @@
+V129 Korean history targeted official-source review. Corrected UN resolution date 12/14 -> 12/12; distinguished 4/11 establishment from 4/13 proclamation; removed uncertain calendar placements for Byeongja Horan and Balhae fall while archiving them. This is NOT a 120-item full fact-check.

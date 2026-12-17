@@ -1,0 +1,73 @@
+{
+  "version": "V130",
+  "previous_count": 120,
+  "current_count": 116,
+  "archived_unverified_date": [
+    {
+      "original_calendar_date": "4-5",
+      "year": 1922,
+      "title": "어린이운동 확산",
+      "description": "방정환 등을 중심으로 어린이 인권과 존중을 강조하는 운동이 활발해졌습니다.",
+      "importance": 2,
+      "category": "사회·문화",
+      "why": "",
+      "date_type": "양력",
+      "original_date": "",
+      "reason": "해당 월일의 사건 발생을 뒷받침할 정확한 자료 미확인; 연도별 보관"
+    },
+    {
+      "original_calendar_date": "10-10",
+      "year": 1945,
+      "title": "조선공산당 재건 시기",
+      "description": "광복 이후 좌우 정치세력이 빠르게 조직되던 격동기의 한 장면입니다.",
+      "importance": 1,
+      "category": "정치",
+      "why": "",
+      "date_type": "양력",
+      "original_date": "",
+      "reason": "해당 월일의 사건 발생을 뒷받침할 정확한 자료 미확인; 연도별 보관"
+    },
+    {
+      "original_calendar_date": "12-19",
+      "year": 1997,
+      "title": "김대중 대통령 당선 확정 시기",
+      "description": "제15대 대통령 선거 결과를 통해 한국 정치사에서 첫 평화적 정권교체가 이루어졌습니다.",
+      "importance": 2,
+      "category": "정치",
+      "why": "",
+      "date_type": "양력",
+      "original_date": "",
+      "reason": "해당 월일의 사건 발생을 뒷받침할 정확한 자료 미확인; 연도별 보관"
+    },
+    {
+      "original_calendar_date": "3-23",
+      "year": 1919,
+      "title": "대한민국 임시정부 수립을 위한 국민대회 시기",
+      "description": "3·1운동 이후 국내외에서 독립국가와 임시정부를 세우려는 움직임이 빠르게 확산되었습니다.",
+      "importance": 2,
+      "category": "독립운동",
+      "why": "3·1운동이 단순한 시위에 그치지 않고 독립국가 건설 운동으로 이어졌음을 보여줍니다.",
+      "date_type": "양력",
+      "original_date": "",
+      "reason": "해당 월일의 사건 발생을 뒷받침할 정확한 자료 미확인; 연도별 보관"
+    }
+  ],
+  "verified": [
+    {
+      "date": "7-27",
+      "year": 1894,
+      "source": "https://encykorea.aks.ac.kr/Article/E0000925"
+    },
+    {
+      "date": "3-5",
+      "year": 1920,
+      "source": "https://db.history.go.kr/diachronic/level.do?levelId=nh_051_0030_0030_0030_0010"
+    },
+    {
+      "date": "5-1",
+      "year": 1923,
+      "source": "https://theme.archives.go.kr/next/koreaOfRecord/childrensDay.do"
+    }
+  ],
+  "note": "전체 사건 공식자료 전수검증 미완료; 날짜 미확인 사건은 별도 보관"
+}
