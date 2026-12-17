@@ -1,0 +1,61 @@
+{
+  "version": "V120",
+  "scope": "저자·작품명·번역 표본 검수 및 구조 검사",
+  "counts": {
+    "quotes": 365,
+    "classics": 365
+  },
+  "verified_corrections": [
+    {
+      "category": "classics",
+      "number": 361,
+      "before": [
+        "이상한 나라의 앨리스",
+        "루이스 캐럴",
+        "“아침 식사 전에는 불가능한 일을 여섯 가지나 믿곤 했지.”",
+        "Why, sometimes I’ve believed as many as six impossible things before breakfast.",
+        "상상력이 현실의 경계를 넓힐 수 있다는 작품의 분위기를 보여 줘요.",
+        "주의: 이 문장은 《거울 나라의 앨리스》 제5장 하얀 여왕의 대사로 수록 · 자체 번역"
+      ],
+      "after": [
+        "거울 나라의 앨리스",
+        "루이스 캐럴",
+        "“아침 식사 전에는 불가능한 일을 여섯 가지나 믿곤 했지.”",
+        "하얀 여왕이 앨리스에게 불가능한 일도 믿어 보았다고 이야기하는 장면입니다.",
+        "상상력과 믿음의 경계를 유머러스하게 표현한 대사예요.",
+        "《Through the Looking-Glass》 제5장, 하얀 여왕의 대사 · 자체 번역"
+      ],
+      "reason": "작품명 오류: Alice’s Adventures in Wonderland가 아니라 Through the Looking-Glass"
+    },
+    {
+      "category": "quotes",
+      "number": 353,
+      "before": [
+        "장애물이 길을 막으면, 그 장애물 자체가 길이 된다.",
+        "마르쿠스 아우렐리우스",
+        "《명상록》 5권 20장 · “What stands in the way becomes the way.” (요지 번역)",
+        "어려움에 대응하는 과정에서 새로운 길이 생긴다는 의미예요."
+      ],
+      "after": [
+        "장애물이 길을 막으면, 그 장애물 자체가 길이 된다.",
+        "마르쿠스 아우렐리우스",
+        "《명상록》 5권 20장에 나오는 장애물을 활용한다는 취지를 현대적으로 요약한 표현 · 원전 직인용 아님",
+        "어려움에 대응하는 과정에서 새로운 길이 생긴다는 의미예요."
+      ],
+      "reason": "현대식 영어 문구를 원전의 직인용처럼 보이지 않도록 출처 표현 명확화"
+    }
+  ],
+  "limitations": "365+365 전수 원전 대조 완료가 아님. 저자·작품명·번역은 추가 검증 필요.",
+  "review_queue": [
+    {
+      "category": "quotes",
+      "number": 365,
+      "issue": "소크라테스의 무지 명언은 플라톤 변론의 취지 요약이며 직인용 아님 (현재 표시 유지)"
+    },
+    {
+      "category": "classics",
+      "number": 12,
+      "issue": "원문과 번역을 병기하지만 일부 항목의 필드 4는 작품 소개가 아니라 원문; UI 의미 확인 권장"
+    }
+  ]
+}

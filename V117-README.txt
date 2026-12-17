@@ -1,0 +1,1 @@
+V117: 365 unique English quotation strings. Added 80 quotations attributed to Shakespeare plays. Editorial review of exact wording, translation and attribution remains necessary before public release. Existing app records and features preserved.

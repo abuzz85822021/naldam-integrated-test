@@ -1,0 +1,1 @@
+V113: 365 unique daily English sentences (12 historical quotes + 353 original, explicitly attributed). Leap day supported by existing 366-day calendar indexing; Dec 31 repeats the first quote in leap years because 365 entries are available. Existing UI and storage unchanged.
