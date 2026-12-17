@@ -1,0 +1,1642 @@
+{
+  "version": "V143",
+  "policy": "기존 세계사 기록은 삭제하지 않고 검수 대기로 보관",
+  "pending_count": 109,
+  "events": [
+    {
+      "original_date_key": "1-10",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1920,
+        "country": "🌍 국제",
+        "title": "국제연맹 출범",
+        "description": "제1차 세계대전 이후 국제 평화를 유지하기 위해 국제연맹이 공식 출범했습니다.",
+        "importance": 2,
+        "category": "국제정치",
+        "why": "국제분쟁을 국가 간 협력으로 해결하려 한 최초의 본격적인 국제기구였습니다."
+      }
+    },
+    {
+      "original_date_key": "1-27",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1945,
+        "country": "🇵🇱 폴란드",
+        "title": "아우슈비츠 강제수용소 해방",
+        "description": "소련군이 나치 독일의 아우슈비츠 강제수용소를 해방했습니다.",
+        "importance": 3,
+        "category": "홀로코스트·인권",
+        "why": "홀로코스트의 참상을 기억하는 가장 상징적인 날짜 가운데 하나입니다."
+      }
+    },
+    {
+      "original_date_key": "1-30",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1933,
+        "country": "🇩🇪 독일",
+        "title": "히틀러 독일 총리 취임",
+        "description": "아돌프 히틀러가 독일 총리로 임명되었습니다.",
+        "importance": 3,
+        "category": "나치·제2차세계대전",
+        "why": "나치 독재와 제2차 세계대전, 홀로코스트로 이어지는 결정적인 정치적 전환점이었습니다."
+      }
+    },
+    {
+      "original_date_key": "2-2",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1943,
+        "country": "🇷🇺 소련·🇩🇪 독일",
+        "title": "스탈린그라드 전투 종결",
+        "description": "스탈린그라드에서 독일군이 항복하며 대규모 전투가 끝났습니다.",
+        "importance": 3,
+        "category": "제2차세계대전",
+        "why": "독일의 동부전선 진격이 꺾인 제2차 세계대전의 대표적인 전환점입니다."
+      }
+    },
+    {
+      "original_date_key": "2-11",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1990,
+        "country": "🇿🇦 남아프리카공화국",
+        "title": "넬슨 만델라 석방",
+        "description": "넬슨 만델라가 약 27년간의 수감 생활을 마치고 석방되었습니다.",
+        "importance": 3,
+        "category": "인권·정치",
+        "why": "남아프리카공화국의 인종차별정책 아파르트헤이트가 종식되는 과정의 상징적인 순간입니다."
+      }
+    },
+    {
+      "original_date_key": "2-11",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1979,
+        "country": "🇮🇷 이란",
+        "title": "이란 이슬람혁명 승리",
+        "description": "이란에서 팔레비 왕조가 붕괴하고 이슬람 혁명 세력이 권력을 장악했습니다.",
+        "importance": 3,
+        "category": "중동·현대사",
+        "why": "현대 중동의 정치질서와 이란과 서방의 관계를 이해하는 데 매우 중요한 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "2-21",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1848,
+        "country": "🇬🇧 영국",
+        "title": "『공산당 선언』 출간",
+        "description": "카를 마르크스와 프리드리히 엥겔스의 『공산당 선언』이 출간되었습니다.",
+        "importance": 2,
+        "category": "사상·정치",
+        "why": "이후 세계 정치와 노동운동, 사회주의 운동에 막대한 영향을 미친 문서입니다."
+      }
+    },
+    {
+      "original_date_key": "3-5",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1946,
+        "country": "🇬🇧 영국·🇺🇸 미국",
+        "title": "처칠의 철의 장막 연설",
+        "description": "윈스턴 처칠이 유럽의 동서 분단을 설명하며 '철의 장막'이라는 표현을 사용했습니다.",
+        "importance": 3,
+        "category": "냉전",
+        "why": "제2차 세계대전 이후 미국·서유럽과 소련 진영 사이의 냉전 구도를 상징하는 연설입니다."
+      }
+    },
+    {
+      "original_date_key": "3-5",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1770,
+        "country": "🇺🇸 보스턴",
+        "title": "보스턴 학살",
+        "description": "영국군 병사들이 보스턴 시민들에게 발포해 사망자가 발생했습니다.",
+        "importance": 2,
+        "category": "미국독립혁명",
+        "why": "영국 식민 통치에 대한 반감이 크게 확산되며 독립운동의 여론이 강해지는 계기가 되었습니다."
+      }
+    },
+    {
+      "original_date_key": "3-10",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1876,
+        "country": "🇺🇸 미국",
+        "title": "최초의 성공적인 전화 통화",
+        "description": "알렉산더 그레이엄 벨이 전화기를 통해 음성을 전달하는 데 성공했습니다.",
+        "importance": 2,
+        "category": "과학·발명",
+        "why": "인간의 원거리 통신 방식을 근본적으로 바꾼 기술 발전의 중요한 순간입니다."
+      }
+    },
+    {
+      "original_date_key": "3-12",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1930,
+        "country": "🇮🇳 인도",
+        "title": "간디의 소금 행진 시작",
+        "description": "마하트마 간디가 영국의 소금세에 항의하며 비폭력 저항운동인 소금 행진을 시작했습니다.",
+        "importance": 3,
+        "category": "독립운동·인권",
+        "why": "비폭력 시민불복종 운동의 대표적인 사례이자 인도 독립운동의 상징적인 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "3-12",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1938,
+        "country": "🇩🇪 독일·🇦🇹 오스트리아",
+        "title": "독일의 오스트리아 병합",
+        "description": "나치 독일군이 오스트리아에 진입하면서 오스트리아가 독일에 병합되었습니다.",
+        "importance": 3,
+        "category": "나치·제2차세계대전",
+        "why": "히틀러의 팽창정책이 본격화되며 유럽의 전쟁 위기가 빠르게 높아진 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "3-12",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1947,
+        "country": "🇺🇸 미국",
+        "title": "트루먼 독트린 발표",
+        "description": "미국 대통령 해리 트루먼이 공산주의 확산을 막기 위해 자유진영 국가를 지원하겠다는 정책을 발표했습니다.",
+        "importance": 3,
+        "category": "냉전",
+        "why": "미국과 소련의 냉전 대립이 본격적인 국제정책으로 자리 잡은 상징적인 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "3-15",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": "기원전 44",
+        "country": "🏛️ 고대 로마",
+        "title": "율리우스 카이사르 암살",
+        "description": "율리우스 카이사르가 로마 원로원 의원들에게 암살되었습니다.",
+        "importance": 3,
+        "category": "고대 로마",
+        "why": "로마 공화정의 위기와 이후 로마 제국 성립으로 이어지는 중요한 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "3-24",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1882,
+        "country": "🇩🇪 독일",
+        "title": "결핵균 발견 발표",
+        "description": "로베르트 코흐가 결핵의 원인이 되는 세균을 발견했다고 발표했습니다.",
+        "importance": 3,
+        "category": "의학·과학",
+        "why": "감염병의 원인을 과학적으로 규명하는 근대 세균학 발전의 중요한 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "4-4",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1968,
+        "country": "🇺🇸 미국",
+        "title": "마틴 루터 킹 주니어 암살",
+        "description": "미국 민권운동 지도자 마틴 루터 킹 주니어가 암살되었습니다.",
+        "importance": 3,
+        "category": "인권",
+        "why": "미국 흑인 민권운동과 인종차별 철폐의 역사를 상징하는 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "4-4",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1949,
+        "country": "🌍 북대서양",
+        "title": "NATO 창설",
+        "description": "미국과 서유럽 국가들이 집단방위를 위한 북대서양조약기구 NATO를 창설했습니다.",
+        "importance": 3,
+        "category": "냉전·국제정치",
+        "why": "서방 진영의 대표적인 군사동맹으로 냉전시대 국제질서를 상징합니다."
+      }
+    },
+    {
+      "original_date_key": "4-6",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1896,
+        "country": "🇬🇷 그리스",
+        "title": "제1회 근대 올림픽 개막",
+        "description": "그리스 아테네에서 최초의 근대 올림픽이 개막했습니다.",
+        "importance": 2,
+        "category": "스포츠·문화",
+        "why": "고대 올림픽의 전통을 현대 국제 스포츠 행사로 부활시킨 역사적 순간입니다."
+      }
+    },
+    {
+      "original_date_key": "4-12",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1961,
+        "country": "🇷🇺 소련",
+        "title": "인류 최초 유인 우주비행",
+        "description": "유리 가가린이 보스토크 1호를 타고 지구 궤도를 비행했습니다.",
+        "importance": 3,
+        "category": "우주·과학",
+        "why": "인간이 처음으로 우주에 진출한 인류 과학기술사의 상징적인 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "4-12",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1861,
+        "country": "🇺🇸 미국",
+        "title": "미국 남북전쟁 시작",
+        "description": "남부연합군이 사우스캐롤라이나의 섬터 요새를 공격하면서 미국 남북전쟁이 시작되었습니다.",
+        "importance": 3,
+        "category": "미국사·전쟁",
+        "why": "노예제와 연방 체제를 둘러싼 갈등이 전면전으로 폭발한 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "4-15",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1912,
+        "country": "🌊 북대서양",
+        "title": "타이타닉호 침몰",
+        "description": "영국 여객선 타이타닉호가 빙산과 충돌한 뒤 침몰했습니다.",
+        "importance": 2,
+        "category": "재난·사회",
+        "why": "근대 해운 역사에서 가장 유명한 해양 참사 가운데 하나입니다."
+      }
+    },
+    {
+      "original_date_key": "4-25",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1953,
+        "country": "🇬🇧 영국",
+        "title": "DNA 이중나선 구조 논문 발표",
+        "description": "제임스 왓슨과 프랜시스 크릭이 DNA의 이중나선 구조를 설명한 논문을 발표했습니다.",
+        "importance": 3,
+        "category": "생명과학",
+        "why": "현대 유전학과 생명과학 발전의 토대가 된 발견입니다."
+      }
+    },
+    {
+      "original_date_key": "4-25",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1898,
+        "country": "🇺🇸 미국·🇪🇸 스페인",
+        "title": "미서전쟁 시작",
+        "description": "미국이 스페인에 선전포고하며 미서전쟁이 시작되었습니다.",
+        "importance": 3,
+        "category": "제국주의",
+        "why": "미국이 해외 식민지와 영향력을 본격적으로 확대하며 세계 강대국으로 부상하는 계기가 되었습니다."
+      }
+    },
+    {
+      "original_date_key": "4-26",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1986,
+        "country": "🇺🇦 우크라이나·당시 소련",
+        "title": "체르노빌 원전 사고",
+        "description": "체르노빌 원자력발전소에서 대규모 원자로 폭발 사고가 발생했습니다.",
+        "importance": 3,
+        "category": "재난·과학",
+        "why": "원자력 안전과 방사능 재난의 위험성을 세계에 각인시킨 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "4-26",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1994,
+        "country": "🇿🇦 남아프리카공화국",
+        "title": "남아공 최초의 다인종 총선 시작",
+        "description": "남아프리카공화국에서 인종에 관계없이 참여하는 최초의 민주적 총선이 시작되었습니다.",
+        "importance": 3,
+        "category": "인권·민주주의",
+        "why": "아파르트헤이트 체제가 끝나고 넬슨 만델라가 대통령이 되는 역사적 전환점이었습니다."
+      }
+    },
+    {
+      "original_date_key": "5-8",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1945,
+        "country": "🇪🇺 유럽",
+        "title": "유럽에서 제2차 세계대전 종전",
+        "description": "나치 독일의 무조건 항복이 발효되면서 유럽에서 제2차 세계대전이 끝났습니다.",
+        "importance": 3,
+        "category": "제2차세계대전",
+        "why": "유럽에서 6년 가까이 이어진 전쟁과 나치 독일의 지배가 끝난 날입니다."
+      }
+    },
+    {
+      "original_date_key": "5-8",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1980,
+        "country": "🌍 국제",
+        "title": "천연두 박멸 선언",
+        "description": "세계보건총회가 천연두가 전 세계에서 박멸됐다고 공식 선언했습니다.",
+        "importance": 3,
+        "category": "의학·공중보건",
+        "why": "인류가 백신과 국제 협력을 통해 감염병 하나를 완전히 박멸한 대표적인 사례입니다."
+      }
+    },
+    {
+      "original_date_key": "5-14",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1948,
+        "country": "🇮🇱 이스라엘",
+        "title": "이스라엘 건국 선언",
+        "description": "이스라엘이 독립국가 수립을 선언했습니다.",
+        "importance": 3,
+        "category": "중동·국제정치",
+        "why": "현대 중동 정세와 이스라엘·팔레스타인 갈등을 이해하는 핵심적인 역사적 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "5-14",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1955,
+        "country": "🌍 동유럽",
+        "title": "바르샤바 조약기구 창설",
+        "description": "소련과 동유럽 사회주의 국가들이 군사동맹인 바르샤바 조약기구를 창설했습니다.",
+        "importance": 3,
+        "category": "냉전",
+        "why": "NATO와 맞서는 동구권 군사동맹으로 냉전의 양극 체제를 상징했습니다."
+      }
+    },
+    {
+      "original_date_key": "5-29",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1453,
+        "country": "🇹🇷 오스만 제국",
+        "title": "콘스탄티노폴리스 함락",
+        "description": "오스만 제국이 동로마 제국의 수도 콘스탄티노폴리스를 점령했습니다.",
+        "importance": 3,
+        "category": "중세·오스만",
+        "why": "천 년 넘게 이어진 동로마 제국이 멸망하고 오스만 제국이 강대국으로 부상한 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "5-29",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1953,
+        "country": "🇳🇵 네팔",
+        "title": "에베레스트 최초 등정",
+        "description": "에드먼드 힐러리와 텐징 노르가이가 에베레스트 정상에 올랐습니다.",
+        "importance": 2,
+        "category": "탐험",
+        "why": "세계 최고봉에 인류가 처음으로 정상 등정한 탐험사의 상징적인 기록입니다."
+      }
+    },
+    {
+      "original_date_key": "6-4",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1989,
+        "country": "🇨🇳 중국",
+        "title": "톈안먼 민주화 시위 진압",
+        "description": "중국 정부가 베이징 톈안먼 광장 일대의 민주화 시위를 군대를 동원해 진압했습니다.",
+        "importance": 3,
+        "category": "현대사·인권",
+        "why": "현대 중국 정치와 민주주의·인권 문제를 이해할 때 중요한 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "6-6",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1944,
+        "country": "🇫🇷 프랑스·연합군",
+        "title": "노르망디 상륙작전",
+        "description": "연합군이 프랑스 노르망디 해안에 대규모 상륙작전을 실시했습니다.",
+        "importance": 3,
+        "category": "제2차세계대전",
+        "why": "나치 독일이 점령한 서유럽을 해방하는 결정적인 군사작전이 시작된 날입니다."
+      }
+    },
+    {
+      "original_date_key": "6-15",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1215,
+        "country": "🏴 잉글랜드",
+        "title": "마그나 카르타 승인",
+        "description": "잉글랜드 왕 존이 귀족들의 요구를 받아들여 마그나 카르타에 동의했습니다.",
+        "importance": 3,
+        "category": "정치·법",
+        "why": "왕의 권력도 법의 제한을 받을 수 있다는 원칙의 발전에 큰 영향을 준 문서입니다."
+      }
+    },
+    {
+      "original_date_key": "6-18",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1815,
+        "country": "🇧🇪 벨기에",
+        "title": "워털루 전투",
+        "description": "나폴레옹이 워털루에서 영국·프로이센 연합군에 결정적으로 패배했습니다.",
+        "importance": 3,
+        "category": "나폴레옹·전쟁",
+        "why": "나폴레옹 시대가 사실상 끝난 유럽사의 중요한 전환점입니다."
+      }
+    },
+    {
+      "original_date_key": "6-28",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1914,
+        "country": "🇧🇦 사라예보",
+        "title": "사라예보 사건",
+        "description": "오스트리아-헝가리 황태자 프란츠 페르디난트가 암살되었습니다.",
+        "importance": 3,
+        "category": "제1차세계대전",
+        "why": "제1차 세계대전 발발의 직접적인 계기가 된 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "6-28",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1919,
+        "country": "🇫🇷 프랑스",
+        "title": "베르사유 조약 체결",
+        "description": "제1차 세계대전을 공식적으로 정리하는 베르사유 조약이 체결되었습니다.",
+        "importance": 3,
+        "category": "제1차세계대전·국제정치",
+        "why": "전후 독일에 부과된 조건은 이후 유럽 정치와 제2차 세계대전의 배경에도 영향을 주었습니다."
+      }
+    },
+    {
+      "original_date_key": "7-4",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1776,
+        "country": "🇺🇸 미국",
+        "title": "미국 독립선언 채택",
+        "description": "북아메리카 13개 식민지 대표들이 독립선언을 채택했습니다.",
+        "importance": 3,
+        "category": "혁명·독립",
+        "why": "근대 민주주의와 공화정, 시민의 권리에 큰 영향을 미친 역사적 선언입니다."
+      }
+    },
+    {
+      "original_date_key": "7-14",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1789,
+        "country": "🇫🇷 프랑스",
+        "title": "바스티유 감옥 습격",
+        "description": "파리 시민들이 왕권의 상징으로 여겨졌던 바스티유 감옥을 습격했습니다.",
+        "importance": 3,
+        "category": "프랑스혁명",
+        "why": "자유·평등·시민권을 내세운 프랑스 혁명을 상징하는 대표적인 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "7-28",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1914,
+        "country": "🌍 유럽",
+        "title": "제1차 세계대전 시작",
+        "description": "오스트리아-헝가리가 세르비아에 선전포고하면서 제1차 세계대전이 시작되었습니다.",
+        "importance": 3,
+        "category": "제1차세계대전",
+        "why": "유럽의 제국주의 경쟁과 동맹 체제가 전 세계적인 전쟁으로 폭발한 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "8-6",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1945,
+        "country": "🇯🇵 일본",
+        "title": "히로시마 원자폭탄 투하",
+        "description": "미국이 일본 히로시마에 인류 역사상 최초로 전쟁에서 사용된 원자폭탄을 투하했습니다.",
+        "importance": 3,
+        "category": "제2차세계대전·핵무기",
+        "why": "핵무기의 파괴력과 핵전쟁의 위험성을 인류에게 각인시킨 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "8-9",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1945,
+        "country": "🇯🇵 일본",
+        "title": "나가사키 원자폭탄 투하",
+        "description": "미국이 일본 나가사키에 두 번째 원자폭탄을 투하했습니다.",
+        "importance": 3,
+        "category": "제2차세계대전·핵무기",
+        "why": "히로시마와 함께 핵무기가 실제 전쟁에서 사용된 유일한 사례로 남아 있습니다."
+      }
+    },
+    {
+      "original_date_key": "8-13",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1961,
+        "country": "🇩🇪 독일",
+        "title": "베를린 장벽 건설 시작",
+        "description": "동독 정부가 동베를린과 서베를린 사이의 이동을 봉쇄하기 시작했습니다.",
+        "importance": 3,
+        "category": "냉전",
+        "why": "냉전 시대 동서 진영의 분단을 상징하는 가장 유명한 구조물이 만들어지기 시작한 날입니다."
+      }
+    },
+    {
+      "original_date_key": "8-15",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1947,
+        "country": "🇮🇳 인도",
+        "title": "인도 독립",
+        "description": "인도가 영국 식민지 지배에서 벗어나 독립국가가 되었습니다.",
+        "importance": 3,
+        "category": "독립운동·탈식민화",
+        "why": "20세기 아시아·아프리카 탈식민화 흐름을 상징하는 대표적인 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "8-28",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1963,
+        "country": "🇺🇸 미국",
+        "title": "워싱턴 대행진과 'I Have a Dream' 연설",
+        "description": "마틴 루터 킹 주니어가 워싱턴 대행진에서 인종차별 철폐와 평등을 요구하는 연설을 했습니다.",
+        "importance": 3,
+        "category": "인권",
+        "why": "미국 민권운동과 인종평등의 상징적인 순간입니다."
+      }
+    },
+    {
+      "original_date_key": "9-1",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1939,
+        "country": "🇩🇪 독일·🇵🇱 폴란드",
+        "title": "독일의 폴란드 침공",
+        "description": "나치 독일이 폴란드를 침공했습니다.",
+        "importance": 3,
+        "category": "제2차세계대전",
+        "why": "유럽에서 제2차 세계대전이 시작된 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "9-2",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1945,
+        "country": "🇯🇵 일본·🇺🇸 미국",
+        "title": "일본 항복문서 서명",
+        "description": "일본이 미주리호에서 연합국에 대한 항복문서에 공식 서명했습니다.",
+        "importance": 3,
+        "category": "제2차세계대전",
+        "why": "제2차 세계대전이 공식적으로 종결된 날입니다."
+      }
+    },
+    {
+      "original_date_key": "9-11",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 2001,
+        "country": "🇺🇸 미국",
+        "title": "9·11 테러",
+        "description": "테러리스트들이 납치한 여객기를 이용해 미국 뉴욕 세계무역센터와 국방부 등을 공격했습니다.",
+        "importance": 3,
+        "category": "현대사·테러",
+        "why": "21세기 국제정치와 미국의 대테러 전쟁에 큰 영향을 준 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "9-28",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1928,
+        "country": "🇬🇧 영국",
+        "title": "페니실린 발견",
+        "description": "알렉산더 플레밍이 페니실리움 곰팡이의 강력한 항균 효과를 관찰했습니다.",
+        "importance": 3,
+        "category": "의학",
+        "why": "항생제 시대를 여는 출발점이 되어 수많은 감염병 환자의 생명을 구했습니다."
+      }
+    },
+    {
+      "original_date_key": "10-1",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1949,
+        "country": "🇨🇳 중국",
+        "title": "중화인민공화국 수립",
+        "description": "마오쩌둥이 베이징에서 중화인민공화국 수립을 선언했습니다.",
+        "importance": 3,
+        "category": "중국·냉전",
+        "why": "현대 중국 정치체제가 출범하고 동아시아 냉전 구도가 크게 변화한 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "10-3",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1990,
+        "country": "🇩🇪 독일",
+        "title": "독일 통일",
+        "description": "동독이 독일연방공화국에 편입되면서 동서독 통일이 이루어졌습니다.",
+        "importance": 3,
+        "category": "냉전",
+        "why": "유럽 냉전 질서가 붕괴하고 있음을 보여주는 대표적인 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "10-4",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1957,
+        "country": "🇷🇺 소련",
+        "title": "스푸트니크 1호 발사",
+        "description": "소련이 세계 최초의 인공위성 스푸트니크 1호를 발사했습니다.",
+        "importance": 3,
+        "category": "우주·과학",
+        "why": "미국과 소련의 본격적인 우주 경쟁이 시작되는 계기가 되었습니다."
+      }
+    },
+    {
+      "original_date_key": "10-12",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1492,
+        "country": "🇪🇸 스페인·🌎 아메리카",
+        "title": "콜럼버스 원정대 아메리카 도착",
+        "description": "크리스토퍼 콜럼버스의 원정대가 카리브해 지역에 도착했습니다.",
+        "importance": 3,
+        "category": "대항해시대",
+        "why": "유럽과 아메리카 대륙의 지속적인 접촉이 시작되면서 세계사의 흐름이 크게 변화했습니다."
+      }
+    },
+    {
+      "original_date_key": "10-24",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1929,
+        "country": "🇺🇸 미국",
+        "title": "검은 목요일",
+        "description": "뉴욕 증시가 크게 폭락하며 세계 대공황이 본격화되었습니다.",
+        "importance": 3,
+        "category": "경제·대공황",
+        "why": "대공황은 대량실업과 사회불안을 일으키고 파시즘과 극단주의 정치세력의 성장에도 영향을 주었습니다."
+      }
+    },
+    {
+      "original_date_key": "10-29",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1929,
+        "country": "🇺🇸 미국",
+        "title": "검은 화요일",
+        "description": "뉴욕 주식시장이 대폭락하면서 세계 대공황이 심화되었습니다.",
+        "importance": 3,
+        "category": "경제",
+        "why": "대공황은 전 세계 경제와 정치에 큰 충격을 주었고 극단주의 정치세력의 성장에도 영향을 미쳤습니다."
+      }
+    },
+    {
+      "original_date_key": "10-31",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1517,
+        "country": "🇩🇪 독일",
+        "title": "마르틴 루터 95개조 반박문",
+        "description": "마르틴 루터가 가톨릭교회의 면벌부 판매 등을 비판하는 95개조 반박문을 발표했습니다.",
+        "importance": 3,
+        "category": "종교개혁",
+        "why": "유럽 종교개혁이 본격화되는 상징적인 사건으로 서양 사회와 정치에 큰 변화를 가져왔습니다."
+      }
+    },
+    {
+      "original_date_key": "11-7",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1917,
+        "country": "🇷🇺 러시아",
+        "title": "러시아 10월 혁명",
+        "description": "레닌이 이끄는 볼셰비키가 러시아의 권력을 장악했습니다.",
+        "importance": 3,
+        "category": "러시아혁명",
+        "why": "세계 최초의 사회주의 국가 소련으로 이어져 20세기 세계 정치에 막대한 영향을 주었습니다."
+      }
+    },
+    {
+      "original_date_key": "11-7",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1917,
+        "country": "🇷🇺 러시아",
+        "title": "러시아 10월혁명",
+        "description": "레닌이 이끄는 볼셰비키가 무장봉기를 통해 러시아 임시정부를 무너뜨리고 권력을 장악했습니다.",
+        "importance": 3,
+        "category": "러시아혁명",
+        "why": "세계 최초의 사회주의 국가 탄생으로 이어져 20세기 세계정치에 막대한 영향을 주었습니다."
+      }
+    },
+    {
+      "original_date_key": "11-9",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1989,
+        "country": "🇩🇪 독일",
+        "title": "베를린 장벽 개방",
+        "description": "동독 시민들이 베를린 장벽의 국경 검문소를 자유롭게 통과하기 시작했습니다.",
+        "importance": 3,
+        "category": "냉전",
+        "why": "냉전의 상징이었던 베를린 장벽이 사실상 무너지며 동유럽 공산권 붕괴를 상징하게 되었습니다."
+      }
+    },
+    {
+      "original_date_key": "11-9",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1799,
+        "country": "🇫🇷 프랑스",
+        "title": "브뤼메르 18일 쿠데타",
+        "description": "나폴레옹 보나파르트가 쿠데타를 일으켜 총재정부를 무너뜨리고 권력을 장악했습니다.",
+        "importance": 3,
+        "category": "프랑스혁명·나폴레옹",
+        "why": "프랑스 혁명기의 정치적 혼란이 끝나고 나폴레옹 시대가 본격적으로 시작된 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "11-9",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1938,
+        "country": "🇩🇪 독일",
+        "title": "수정의 밤",
+        "description": "나치 독일과 오스트리아 전역에서 유대인의 상점과 회당이 파괴되고 수많은 유대인이 체포되는 대규모 폭력이 벌어졌습니다.",
+        "importance": 3,
+        "category": "나치·홀로코스트",
+        "why": "나치의 유대인 박해가 공개적이고 조직적인 대규모 폭력으로 확대된 중요한 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "11-11",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1918,
+        "country": "🌍 유럽",
+        "title": "제1차 세계대전 정전",
+        "description": "독일과 연합국 사이의 정전협정이 발효되며 제1차 세계대전의 주요 전투가 끝났습니다.",
+        "importance": 3,
+        "category": "제1차세계대전",
+        "why": "약 4년간 이어진 전쟁이 끝나고 유럽의 정치지도가 크게 바뀌기 시작했습니다."
+      }
+    },
+    {
+      "original_date_key": "11-24",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1859,
+        "country": "🇬🇧 영국",
+        "title": "다윈 『종의 기원』 출간",
+        "description": "찰스 다윈이 자연선택을 통한 진화론을 설명한 『종의 기원』을 출간했습니다.",
+        "importance": 3,
+        "category": "과학",
+        "why": "생명의 다양성과 인간의 기원을 바라보는 과학적 세계관에 혁명적인 변화를 가져왔습니다."
+      }
+    },
+    {
+      "original_date_key": "12-1",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1955,
+        "country": "🇺🇸 미국",
+        "title": "로자 파크스 버스 좌석 거부",
+        "description": "로자 파크스가 인종분리 정책에 항의하며 백인 승객에게 버스 좌석을 양보하는 것을 거부했습니다.",
+        "importance": 3,
+        "category": "인권",
+        "why": "미국 민권운동이 대중적으로 확산되는 중요한 계기가 되었습니다."
+      }
+    },
+    {
+      "original_date_key": "12-7",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1941,
+        "country": "🇯🇵 일본·🇺🇸 미국",
+        "title": "진주만 공격",
+        "description": "일본군이 하와이 진주만의 미국 태평양함대를 기습 공격했습니다.",
+        "importance": 3,
+        "category": "제2차세계대전",
+        "why": "미국이 제2차 세계대전에 본격적으로 참전하게 되는 결정적인 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "12-16",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1773,
+        "country": "🇺🇸 미국",
+        "title": "보스턴 차 사건",
+        "description": "영국의 차세 정책에 반발한 미국 식민지 주민들이 보스턴 항구에 차를 버리는 시위를 벌였습니다.",
+        "importance": 2,
+        "category": "미국독립혁명",
+        "why": "미국 독립혁명으로 이어지는 갈등을 크게 심화시킨 대표적인 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "12-26",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1991,
+        "country": "🇷🇺 소련",
+        "title": "소련 해체",
+        "description": "소련 최고회의가 소련의 존재 종료를 공식화했습니다.",
+        "importance": 3,
+        "category": "냉전",
+        "why": "미국과 소련이 대립했던 약 반세기의 냉전 질서가 사실상 끝난 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "5-10",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1869,
+        "country": "🇺🇸 미국",
+        "title": "미국 대륙횡단철도 완성",
+        "description": "미국 동부와 서부를 잇는 최초의 대륙횡단철도가 유타주 프로몬토리 서밋에서 연결되었습니다.",
+        "importance": 2,
+        "category": "산업·교통",
+        "why": "철도가 미국의 서부 개발과 산업 성장, 인구 이동을 크게 가속했습니다."
+      }
+    },
+    {
+      "original_date_key": "8-26",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1789,
+        "country": "🇫🇷 프랑스",
+        "title": "인간과 시민의 권리 선언 채택",
+        "description": "프랑스 국민의회가 자유와 평등, 국민주권 등을 담은 인간과 시민의 권리 선언을 채택했습니다.",
+        "importance": 3,
+        "category": "프랑스혁명·인권",
+        "why": "근대 민주주의와 인권 개념의 발전에 큰 영향을 준 대표적인 문서입니다."
+      }
+    },
+    {
+      "original_date_key": "10-14",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1066,
+        "country": "🏴 잉글랜드",
+        "title": "헤이스팅스 전투",
+        "description": "노르망디 공작 윌리엄의 군대가 잉글랜드 왕 해럴드 2세의 군대를 격파했습니다.",
+        "importance": 3,
+        "category": "중세·영국사",
+        "why": "노르만인의 잉글랜드 정복으로 이어져 영국의 정치·언어·문화에 큰 변화를 가져왔습니다."
+      }
+    },
+    {
+      "original_date_key": "11-17",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1869,
+        "country": "🇪🇬 이집트",
+        "title": "수에즈 운하 개통",
+        "description": "지중해와 홍해를 연결하는 수에즈 운하가 공식 개통되었습니다.",
+        "importance": 3,
+        "category": "산업·제국주의",
+        "why": "유럽과 아시아 사이의 해상 이동거리를 크게 줄이며 세계 무역과 제국주의 경쟁에 큰 영향을 주었습니다."
+      }
+    },
+    {
+      "original_date_key": "12-2",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1804,
+        "country": "🇫🇷 프랑스",
+        "title": "나폴레옹 황제 대관식",
+        "description": "나폴레옹 보나파르트가 파리 노트르담 대성당에서 프랑스 황제로 즉위했습니다.",
+        "importance": 3,
+        "category": "나폴레옹·유럽사",
+        "why": "프랑스 혁명 이후 등장한 나폴레옹 체제가 제국으로 전환된 상징적인 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "3-22",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1765,
+        "country": "🇬🇧 영국·🇺🇸 북아메리카 식민지",
+        "title": "인지세법 제정",
+        "description": "영국 의회가 북아메리카 식민지의 인쇄물과 문서 등에 세금을 부과하는 인지세법을 제정했습니다.",
+        "importance": 2,
+        "category": "미국독립혁명",
+        "why": "영국과 식민지 사이의 갈등이 커지며 미국 독립혁명으로 이어지는 중요한 배경이 되었습니다."
+      }
+    },
+    {
+      "original_date_key": "9-3",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1783,
+        "country": "🇺🇸 미국·🇬🇧 영국",
+        "title": "파리조약 체결",
+        "description": "영국이 미국의 독립을 공식적으로 인정하는 파리조약이 체결되었습니다.",
+        "importance": 3,
+        "category": "미국독립혁명",
+        "why": "미국 독립전쟁이 공식적으로 끝나고 미국이 독립국가로 국제사회에 자리 잡았습니다."
+      }
+    },
+    {
+      "original_date_key": "6-20",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1789,
+        "country": "🇫🇷 프랑스",
+        "title": "테니스 코트의 서약",
+        "description": "프랑스 제3신분 대표들이 새로운 헌법이 만들어질 때까지 해산하지 않겠다고 선언했습니다.",
+        "importance": 3,
+        "category": "프랑스혁명",
+        "why": "프랑스 혁명의 정치적 출발을 상징하는 사건으로 국민주권의식이 강하게 드러났습니다."
+      }
+    },
+    {
+      "original_date_key": "1-21",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1793,
+        "country": "🇫🇷 프랑스",
+        "title": "루이 16세 처형",
+        "description": "프랑스 국왕 루이 16세가 혁명정부에 의해 처형되었습니다.",
+        "importance": 3,
+        "category": "프랑스혁명",
+        "why": "절대왕정 시대의 종말과 프랑스 혁명의 급진화를 상징하는 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "5-1",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1851,
+        "country": "🇬🇧 영국",
+        "title": "런던 만국박람회 개막",
+        "description": "런던 수정궁에서 세계 최초의 대규모 국제 산업박람회가 열렸습니다.",
+        "importance": 2,
+        "category": "산업혁명",
+        "why": "산업혁명으로 발전한 영국의 기술력과 세계 산업 발전상을 상징적으로 보여준 행사였습니다."
+      }
+    },
+    {
+      "original_date_key": "1-18",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1871,
+        "country": "🇩🇪 독일",
+        "title": "독일 제국 성립",
+        "description": "프로이센 국왕 빌헬름 1세가 베르사유 궁전에서 독일 황제로 선포되었습니다.",
+        "importance": 3,
+        "category": "민족주의·유럽사",
+        "why": "독일 통일이 완성되면서 유럽의 세력 균형이 크게 바뀌었습니다."
+      }
+    },
+    {
+      "original_date_key": "2-26",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1885,
+        "country": "🌍 유럽·아프리카",
+        "title": "베를린 회의 종료",
+        "description": "유럽 열강들이 아프리카 분할과 식민지 경쟁의 원칙을 논의한 베를린 회의가 끝났습니다.",
+        "importance": 3,
+        "category": "제국주의",
+        "why": "아프리카 분할과 식민지배가 본격화되는 국제정치적 배경이 된 회의입니다."
+      }
+    },
+    {
+      "original_date_key": "2-15",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1898,
+        "country": "🇺🇸 미국·🇪🇸 스페인",
+        "title": "메인호 폭발",
+        "description": "쿠바 아바나 항에 정박 중이던 미국 군함 메인호가 폭발했습니다.",
+        "importance": 2,
+        "category": "제국주의·미국사",
+        "why": "미국과 스페인의 긴장이 고조되어 미서전쟁으로 이어지는 주요 계기가 되었습니다."
+      }
+    },
+    {
+      "original_date_key": "3-8",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1917,
+        "country": "🇷🇺 러시아",
+        "title": "러시아 2월혁명 시작",
+        "description": "페트로그라드에서 노동자와 시민들의 대규모 시위가 벌어지며 러시아 제정이 붕괴하는 혁명이 시작되었습니다.",
+        "importance": 3,
+        "category": "러시아혁명",
+        "why": "수백 년간 이어진 러시아 제정이 무너지고 이후 볼셰비키 혁명과 소련 탄생으로 이어지는 출발점입니다."
+      }
+    },
+    {
+      "original_date_key": "3-8",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1965,
+        "country": "🇺🇸 미국·🇻🇳 베트남",
+        "title": "미군 베트남전쟁 본격 참전",
+        "description": "미국 해병대가 다낭에 상륙하면서 미군의 베트남전쟁 지상전 개입이 본격화되었습니다.",
+        "importance": 3,
+        "category": "베트남전쟁·냉전",
+        "why": "냉전이 아시아에서 대규모 전쟁으로 확대된 대표적인 사례입니다."
+      }
+    },
+    {
+      "original_date_key": "6-22",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1941,
+        "country": "🇩🇪 독일·🇷🇺 소련",
+        "title": "독일의 소련 침공",
+        "description": "나치 독일이 바르바로사 작전을 개시해 소련을 침공했습니다.",
+        "importance": 3,
+        "category": "제2차세계대전",
+        "why": "제2차 세계대전 최대 규모의 육상전선이 형성되며 전쟁의 양상이 크게 바뀌었습니다."
+      }
+    },
+    {
+      "original_date_key": "10-16",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1962,
+        "country": "🇨🇺 쿠바·🇺🇸 미국·🇷🇺 소련",
+        "title": "쿠바 미사일 위기 시작",
+        "description": "미국이 쿠바에 배치된 소련 핵미사일 기지를 확인하면서 미·소 간 극도의 긴장이 시작되었습니다.",
+        "importance": 3,
+        "category": "냉전·핵무기",
+        "why": "인류가 핵전쟁에 가장 가까이 다가갔다고 평가되는 냉전의 대표적인 위기입니다."
+      }
+    },
+    {
+      "original_date_key": "4-30",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1975,
+        "country": "🇻🇳 베트남",
+        "title": "사이공 함락과 베트남전쟁 종결",
+        "description": "북베트남군이 사이공을 점령하면서 베트남전쟁이 사실상 끝났습니다.",
+        "importance": 3,
+        "category": "베트남전쟁·냉전",
+        "why": "미국의 대표적인 냉전기 전쟁이 끝나고 베트남 통일로 이어진 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "11-1",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1993,
+        "country": "🇪🇺 유럽",
+        "title": "유럽연합 EU 공식 출범",
+        "description": "마스트리히트 조약이 발효되면서 유럽연합이 공식 출범했습니다.",
+        "importance": 3,
+        "category": "유럽통합·국제정치",
+        "why": "유럽 국가들이 경제를 넘어 정치적 통합을 추진한 대표적인 국제협력 사례입니다."
+      }
+    },
+    {
+      "original_date_key": "3-20",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 2003,
+        "country": "🇮🇶 이라크·🇺🇸 미국",
+        "title": "이라크전쟁 시작",
+        "description": "미국 주도의 연합군이 이라크를 공격하면서 이라크전쟁이 시작되었습니다.",
+        "importance": 2,
+        "category": "현대사·전쟁",
+        "why": "9·11 이후 미국의 대테러 정책과 중동질서 변화에 큰 영향을 준 전쟁입니다."
+      }
+    },
+    {
+      "original_date_key": "1-16",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": "기원전 27",
+        "country": "🏛️ 고대 로마",
+        "title": "아우구스투스 칭호 수여",
+        "description": "로마 원로원이 옥타비아누스에게 '아우구스투스'라는 칭호를 수여했습니다.",
+        "importance": 3,
+        "category": "고대 로마",
+        "why": "로마 공화정에서 제정으로 넘어가는 과정의 상징적인 사건으로 로마 제국 시대의 시작으로 흔히 여겨집니다."
+      }
+    },
+    {
+      "original_date_key": "9-4",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 476,
+        "country": "🏛️ 서로마 제국",
+        "title": "서로마 제국 멸망",
+        "description": "게르만족 장군 오도아케가 서로마 황제 로물루스 아우구스툴루스를 폐위했습니다.",
+        "importance": 3,
+        "category": "고대·중세",
+        "why": "서유럽에서 고대 로마 시대가 끝나고 중세로 넘어가는 상징적인 사건으로 여겨집니다."
+      }
+    },
+    {
+      "original_date_key": "11-27",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1095,
+        "country": "🇫🇷 프랑스·✝️ 유럽",
+        "title": "교황 우르바누스 2세의 십자군 호소",
+        "description": "교황 우르바누스 2세가 클레르몽 공의회에서 성지 원정을 호소했습니다.",
+        "importance": 3,
+        "category": "중세·십자군",
+        "why": "약 200년에 걸쳐 이어지는 십자군 전쟁의 출발점으로 유럽과 중동의 역사에 큰 영향을 주었습니다."
+      }
+    },
+    {
+      "original_date_key": "7-15",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1099,
+        "country": "✝️ 십자군·예루살렘",
+        "title": "제1차 십자군 예루살렘 점령",
+        "description": "제1차 십자군이 예루살렘을 점령했습니다.",
+        "importance": 2,
+        "category": "중세·십자군",
+        "why": "십자군 전쟁을 상징하는 대표적인 사건이며 기독교권과 이슬람권의 관계에 오랫동안 영향을 남겼습니다."
+      }
+    },
+    {
+      "original_date_key": "8-3",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1492,
+        "country": "🇪🇸 스페인",
+        "title": "콜럼버스 첫 항해 출발",
+        "description": "크리스토퍼 콜럼버스가 스페인 팔로스 항을 떠나 서쪽으로 항해를 시작했습니다.",
+        "importance": 2,
+        "category": "대항해시대",
+        "why": "유럽의 대서양 진출과 아메리카 대륙과의 지속적인 접촉으로 이어지는 역사적인 항해였습니다."
+      }
+    },
+    {
+      "original_date_key": "5-20",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1498,
+        "country": "🇵🇹 포르투갈·🇮🇳 인도",
+        "title": "바스쿠 다 가마 인도 도착",
+        "description": "포르투갈의 바스쿠 다 가마가 희망봉을 돌아 인도 캘리컷에 도착했습니다.",
+        "importance": 3,
+        "category": "대항해시대",
+        "why": "유럽에서 인도로 직접 이어지는 해상항로가 개척되면서 세계 무역의 구조가 크게 변화했습니다."
+      }
+    },
+    {
+      "original_date_key": "9-20",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1519,
+        "country": "🇪🇸 스페인",
+        "title": "마젤란 세계일주 원정 출항",
+        "description": "페르디난드 마젤란이 이끄는 함대가 스페인을 출발해 세계일주 항해에 나섰습니다.",
+        "importance": 3,
+        "category": "대항해시대·탐험",
+        "why": "이 원정은 이후 인류 최초의 세계일주 항해 완성으로 이어졌습니다."
+      }
+    },
+    {
+      "original_date_key": "9-6",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1522,
+        "country": "🌍 세계",
+        "title": "인류 최초 세계일주 완성",
+        "description": "후안 세바스티안 엘카노가 이끄는 빅토리아호가 스페인으로 귀환하며 최초의 세계일주를 완성했습니다.",
+        "importance": 3,
+        "category": "대항해시대·탐험",
+        "why": "지구의 바다가 서로 연결되어 있음을 실제 항해로 보여준 세계 탐험사의 기념비적인 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "7-5",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1687,
+        "country": "🇬🇧 영국",
+        "title": "뉴턴 『프린키피아』 출간",
+        "description": "아이작 뉴턴의 『자연철학의 수학적 원리』가 출간되었습니다.",
+        "importance": 3,
+        "category": "과학혁명",
+        "why": "운동 법칙과 만유인력 법칙을 체계화하며 근대 물리학의 토대를 세운 책입니다."
+      }
+    },
+    {
+      "original_date_key": "2-12",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1809,
+        "country": "🇬🇧 영국",
+        "title": "찰스 다윈 탄생",
+        "description": "진화론 발전에 결정적인 영향을 미친 자연과학자 찰스 다윈이 태어났습니다.",
+        "importance": 2,
+        "category": "과학·인물",
+        "why": "날담에서는 탄생일을 많이 넣지 않지만 현대 생물학의 세계관을 바꾼 인물이라 예외적으로 기억할 가치가 있습니다."
+      }
+    },
+    {
+      "original_date_key": "4-19",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1775,
+        "country": "🇺🇸 미국",
+        "title": "미국 독립전쟁 시작",
+        "description": "렉싱턴과 콩코드에서 영국군과 식민지 민병대가 충돌했습니다.",
+        "importance": 3,
+        "category": "미국독립혁명",
+        "why": "북아메리카 식민지와 영국 사이의 갈등이 본격적인 독립전쟁으로 발전한 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "10-19",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1781,
+        "country": "🇺🇸 미국·🇬🇧 영국",
+        "title": "요크타운 전투 영국군 항복",
+        "description": "영국군의 콘월리스 장군이 요크타운에서 미국·프랑스 연합군에 항복했습니다.",
+        "importance": 3,
+        "category": "미국독립혁명",
+        "why": "미국 독립전쟁의 사실상 마지막 대규모 전투로 미국의 독립을 결정짓는 계기가 되었습니다."
+      }
+    },
+    {
+      "original_date_key": "9-21",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1792,
+        "country": "🇫🇷 프랑스",
+        "title": "프랑스 왕정 폐지",
+        "description": "국민공회가 왕정을 폐지하면서 프랑스에서 공화정 시대가 시작되었습니다.",
+        "importance": 3,
+        "category": "프랑스혁명",
+        "why": "프랑스 혁명이 절대왕정을 무너뜨리고 공화국을 세우는 단계로 발전한 결정적인 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "7-27",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1794,
+        "country": "🇫🇷 프랑스",
+        "title": "테르미도르 반동",
+        "description": "로베스피에르가 체포되면서 프랑스 혁명의 공포정치가 사실상 끝났습니다.",
+        "importance": 2,
+        "category": "프랑스혁명",
+        "why": "프랑스 혁명의 가장 급진적인 시기가 끝나는 중요한 정치적 전환점입니다."
+      }
+    },
+    {
+      "original_date_key": "12-6",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1865,
+        "country": "🇺🇸 미국",
+        "title": "미국 노예제 공식 폐지",
+        "description": "미국 수정헌법 제13조가 비준되어 노예제가 헌법적으로 폐지되었습니다.",
+        "importance": 3,
+        "category": "인권·미국사",
+        "why": "수백 년간 이어진 미국의 합법적 노예제도가 공식적으로 폐지된 역사적인 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "1-22",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1905,
+        "country": "🇷🇺 러시아",
+        "title": "피의 일요일 사건",
+        "description": "상트페테르부르크에서 개혁을 요구하던 시위대를 러시아 제국군이 발포해 많은 사상자가 발생했습니다.",
+        "importance": 3,
+        "category": "러시아혁명",
+        "why": "1905년 러시아 혁명의 도화선이 되었고 제정 러시아의 위기를 드러낸 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "5-27",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1905,
+        "country": "🇯🇵 일본·🇷🇺 러시아",
+        "title": "쓰시마 해전",
+        "description": "일본 해군이 대한해협 일대에서 러시아 발틱함대를 격파했습니다.",
+        "importance": 3,
+        "category": "러일전쟁·제국주의",
+        "why": "러일전쟁의 승패를 결정짓고 일본이 동아시아의 강대국으로 부상하는 데 큰 영향을 준 전투입니다."
+      }
+    },
+    {
+      "original_date_key": "12-30",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1922,
+        "country": "🇷🇺 소련",
+        "title": "소비에트 연방 수립",
+        "description": "러시아·우크라이나·벨라루스 등의 소비에트 공화국이 연합해 소비에트 사회주의 공화국 연방을 수립했습니다.",
+        "importance": 3,
+        "category": "소련·현대사",
+        "why": "20세기 냉전시대 미국과 함께 세계질서를 양분하게 되는 소련이 탄생했습니다."
+      }
+    },
+    {
+      "original_date_key": "1-20",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1942,
+        "country": "🇩🇪 나치 독일",
+        "title": "반제 회의",
+        "description": "나치 고위 관리들이 베를린 근교 반제에서 유럽 유대인 학살 정책의 실행을 조정하기 위한 회의를 열었습니다.",
+        "importance": 3,
+        "category": "홀로코스트",
+        "why": "홀로코스트가 국가 관료조직을 통해 체계적으로 추진된 과정을 이해하는 핵심 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "8-14",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1947,
+        "country": "🇮🇳 인도·🇵🇰 파키스탄",
+        "title": "파키스탄 독립",
+        "description": "영국령 인도가 분할되면서 파키스탄이 독립국가로 출범했습니다.",
+        "importance": 2,
+        "category": "탈식민화",
+        "why": "인도 독립과 함께 남아시아의 현대 국경과 정치질서를 형성한 중요한 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "7-23",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1952,
+        "country": "🇪🇬 이집트",
+        "title": "이집트 자유장교단 혁명",
+        "description": "가말 압델 나세르 등이 이끄는 자유장교단이 쿠데타를 일으켜 이집트 왕정을 무너뜨렸습니다.",
+        "importance": 2,
+        "category": "탈식민화·중동",
+        "why": "중동의 반제국주의와 아랍 민족주의가 성장하는 데 큰 영향을 준 사건입니다."
+      }
+    },
+    {
+      "original_date_key": "7-26",
+      "review_status": "source_required",
+      "calendar_system": "unverified",
+      "reason": "사건별 출처 및 원래 달력 체계가 기록되어 있지 않음",
+      "original_record": {
+        "year": 1956,
+        "country": "🇪🇬 이집트",
+        "title": "수에즈 운하 국유화",
+        "description": "이집트 대통령 나세르가 수에즈 운하의 국유화를 선언했습니다.",
+        "importance": 3,
+        "category": "냉전·탈식민화",
+        "why": "수에즈 위기로 이어졌으며 유럽 제국주의 세력의 약화와 중동 민족주의의 성장을 상징했습니다."
+      }
+    }
+  ]
+}

@@ -2434,715 +2434,383 @@
         "year": 1863,
         "country": "🇺🇸 미국",
         "title": "노예해방선언 발효",
-        "description": "에이브러햄 링컨 대통령이 발표한 노예해방선언이 발효되었습니다.",
+        "description": "링컨 대통령의 노예해방선언이 발효되었습니다. 반란 중인 남부 지역의 노예화된 사람들에게 자유를 선언했지만 미국 전역의 노예제를 즉시 폐지한 것은 아닙니다.",
         "importance": 3,
         "category": "인권·미국사",
-        "why": "미국 남북전쟁과 노예제 폐지의 역사를 이해하는 대표적인 사건입니다."
-      }
-    ],
-    "1-10": [
-      {
-        "year": 1920,
-        "country": "🌍 국제",
-        "title": "국제연맹 출범",
-        "description": "제1차 세계대전 이후 국제 평화를 유지하기 위해 국제연맹이 공식 출범했습니다.",
-        "importance": 2,
-        "category": "국제정치",
-        "why": "국제분쟁을 국가 간 협력으로 해결하려 한 최초의 본격적인 국제기구였습니다."
-      }
-    ],
-    "1-27": [
-      {
-        "year": 1945,
-        "country": "🇵🇱 폴란드",
-        "title": "아우슈비츠 강제수용소 해방",
-        "description": "소련군이 나치 독일의 아우슈비츠 강제수용소를 해방했습니다.",
-        "importance": 3,
-        "category": "홀로코스트·인권",
-        "why": "홀로코스트의 참상을 기억하는 가장 상징적인 날짜 가운데 하나입니다."
-      }
-    ],
-    "1-30": [
-      {
-        "year": 1933,
-        "country": "🇩🇪 독일",
-        "title": "히틀러 독일 총리 취임",
-        "description": "아돌프 히틀러가 독일 총리로 임명되었습니다.",
-        "importance": 3,
-        "category": "나치·제2차세계대전",
-        "why": "나치 독재와 제2차 세계대전, 홀로코스트로 이어지는 결정적인 정치적 전환점이었습니다."
-      }
-    ],
-    "2-2": [
-      {
-        "year": 1943,
-        "country": "🇷🇺 소련·🇩🇪 독일",
-        "title": "스탈린그라드 전투 종결",
-        "description": "스탈린그라드에서 독일군이 항복하며 대규모 전투가 끝났습니다.",
-        "importance": 3,
-        "category": "제2차세계대전",
-        "why": "독일의 동부전선 진격이 꺾인 제2차 세계대전의 대표적인 전환점입니다."
-      }
-    ],
-    "2-11": [
-      {
-        "year": 1990,
-        "country": "🇿🇦 남아프리카공화국",
-        "title": "넬슨 만델라 석방",
-        "description": "넬슨 만델라가 약 27년간의 수감 생활을 마치고 석방되었습니다.",
-        "importance": 3,
-        "category": "인권·정치",
-        "why": "남아프리카공화국의 인종차별정책 아파르트헤이트가 종식되는 과정의 상징적인 순간입니다."
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국립문서기록관리청",
+        "source_url": "https://www.archives.gov/milestone-documents/emancipation-proclamation",
+        "verified": true,
+        "review_status": "source_checked"
       },
       {
-        "year": 1979,
-        "country": "🇮🇷 이란",
-        "title": "이란 이슬람혁명 승리",
-        "description": "이란에서 팔레비 왕조가 붕괴하고 이슬람 혁명 세력이 권력을 장악했습니다.",
+        "year": 1804,
+        "country": "🇭🇹 아이티",
+        "title": "아이티 독립 선언",
+        "description": "장자크 데살린이 프랑스로부터 아이티의 독립을 선언했습니다.",
         "importance": 3,
-        "category": "중동·현대사",
-        "why": "현대 중동의 정치질서와 이란과 서방의 관계를 이해하는 데 매우 중요한 사건입니다."
-      }
-    ],
-    "2-21": [
-      {
-        "year": 1848,
-        "country": "🇬🇧 영국",
-        "title": "『공산당 선언』 출간",
-        "description": "카를 마르크스와 프리드리히 엥겔스의 『공산당 선언』이 출간되었습니다.",
-        "importance": 2,
-        "category": "사상·정치",
-        "why": "이후 세계 정치와 노동운동, 사회주의 운동에 막대한 영향을 미친 문서입니다."
-      }
-    ],
-    "3-5": [
-      {
-        "year": 1946,
-        "country": "🇬🇧 영국·🇺🇸 미국",
-        "title": "처칠의 철의 장막 연설",
-        "description": "윈스턴 처칠이 유럽의 동서 분단을 설명하며 '철의 장막'이라는 표현을 사용했습니다.",
-        "importance": 3,
-        "category": "냉전",
-        "why": "제2차 세계대전 이후 미국·서유럽과 소련 진영 사이의 냉전 구도를 상징하는 연설입니다."
+        "category": "독립·외교사",
+        "why": "미국 국무부 역사국의 사료 또는 국가별 외교사 연표에서 날짜를 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국무부 역사국",
+        "source_url": "https://history.state.gov/historicaldocuments/frus1880/d396",
+        "verified": true,
+        "review_status": "source_checked"
       },
       {
-        "year": 1770,
-        "country": "🇺🇸 보스턴",
-        "title": "보스턴 학살",
-        "description": "영국군 병사들이 보스턴 시민들에게 발포해 사망자가 발생했습니다.",
+        "year": 1986,
+        "country": "🇪🇺 유럽",
+        "title": "스페인·포르투갈 유럽공동체 가입",
+        "description": "스페인과 포르투갈이 유럽공동체에 가입했습니다.",
         "importance": 2,
-        "category": "미국독립혁명",
-        "why": "영국 식민 통치에 대한 반감이 크게 확산되며 독립운동의 여론이 강해지는 계기가 되었습니다."
+        "category": "국제관계·경제",
+        "why": "유럽 통합이 이베리아반도로 확대된 전환점입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 통합 역사 연표",
+        "source_url": "https://europa.eu/abc/12lessons/key_dates_en.htm",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1993,
+        "country": "🇪🇺 유럽",
+        "title": "유럽 단일시장 출범",
+        "description": "유럽공동체 단일시장이 출범했습니다.",
+        "importance": 2,
+        "category": "국제관계·경제",
+        "why": "사람·상품·서비스·자본의 자유로운 이동을 촉진한 경제 통합의 이정표입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 1990년대 공식 역사",
+        "source_url": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_en",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1995,
+        "country": "🇪🇺 유럽",
+        "title": "오스트리아·핀란드·스웨덴 EU 가입",
+        "description": "오스트리아, 핀란드, 스웨덴이 유럽연합에 가입했습니다.",
+        "importance": 2,
+        "category": "국제관계·경제",
+        "why": "EU 회원국이 15개국으로 늘어난 확대 과정입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 이사회 공식 연표",
+        "source_url": "https://www.consilium.europa.eu/en/history/",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1999,
+        "country": "🇪🇺 유럽",
+        "title": "유로화 회계·전자결제 도입",
+        "description": "유로화가 11개 회원국에서 회계와 전자결제용 통화로 도입됐습니다. 지폐와 동전은 아직 유통되지 않았습니다.",
+        "importance": 2,
+        "category": "경제·금융",
+        "why": "유럽 단일통화 시대가 시작된 날입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 이사회 공식 연표",
+        "source_url": "https://www.consilium.europa.eu/en/history/",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2002,
+        "country": "🇪🇺 유럽",
+        "title": "유로 지폐·동전 유통 시작",
+        "description": "유로화 지폐와 동전이 참여 국가에서 실제 유통되기 시작했습니다.",
+        "importance": 3,
+        "category": "경제·금융",
+        "why": "유럽의 단일통화가 일상생활에 본격 도입됐습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 이사회 공식 연표",
+        "source_url": "https://www.consilium.europa.eu/en/history/",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2021,
+        "country": "🇪🇺 유럽",
+        "title": "영국·EU 무역협력협정 잠정 적용",
+        "description": "영국과 유럽연합 사이의 무역협력협정이 잠정 적용되기 시작했습니다.",
+        "importance": 3,
+        "category": "경제·국제관계",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 법률 포털 브렉시트 연표",
+        "source_url": "https://eur-lex.europa.eu/content/news/Brexit-UK-withdrawal-from-the-eu.html?locale=en",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2023,
+        "country": "🇭🇷 크로아티아",
+        "title": "크로아티아 유로화 도입",
+        "description": "크로아티아가 유로존의 20번째 회원국으로 유로화를 도입했습니다.",
+        "importance": 3,
+        "category": "경제·금융",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 이사회 역사 연표",
+        "source_url": "https://www.consilium.europa.eu/en/history/",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2014,
+        "country": "🇱🇻 라트비아",
+        "title": "라트비아 유로화 도입",
+        "description": "라트비아가 자국 통화 대신 유로화를 도입했습니다.",
+        "importance": 3,
+        "category": "경제·금융",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 법률 공식 해설 연표",
+        "source_url": "https://op.europa.eu/webpub/com/abc-of-eu-law/en/",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2015,
+        "country": "🇱🇹 리투아니아",
+        "title": "리투아니아 유로화 도입",
+        "description": "리투아니아가 유로화를 도입해 유로존 회원국이 됐습니다.",
+        "importance": 3,
+        "category": "경제·금융",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 법률 공식 해설 연표",
+        "source_url": "https://op.europa.eu/webpub/com/abc-of-eu-law/en/",
+        "verified": true,
+        "review_status": "source_checked"
       }
     ],
-    "3-10": [
+    "9-22": [
       {
-        "year": 1876,
+        "year": 1862,
         "country": "🇺🇸 미국",
-        "title": "최초의 성공적인 전화 통화",
-        "description": "알렉산더 그레이엄 벨이 전화기를 통해 음성을 전달하는 데 성공했습니다.",
-        "importance": 2,
-        "category": "과학·발명",
-        "why": "인간의 원거리 통신 방식을 근본적으로 바꾼 기술 발전의 중요한 순간입니다."
-      }
-    ],
-    "3-12": [
-      {
-        "year": 1930,
-        "country": "🇮🇳 인도",
-        "title": "간디의 소금 행진 시작",
-        "description": "마하트마 간디가 영국의 소금세에 항의하며 비폭력 저항운동인 소금 행진을 시작했습니다.",
+        "title": "예비 노예해방선언 발표",
+        "description": "링컨 대통령이 예비 노예해방선언을 발표하고, 1863년 1월 1일까지 반란을 지속하는 지역의 노예화된 사람들에게 자유를 선언하겠다고 예고했습니다.",
         "importance": 3,
-        "category": "독립운동·인권",
-        "why": "비폭력 시민불복종 운동의 대표적인 사례이자 인도 독립운동의 상징적인 사건입니다."
-      },
-      {
-        "year": 1938,
-        "country": "🇩🇪 독일·🇦🇹 오스트리아",
-        "title": "독일의 오스트리아 병합",
-        "description": "나치 독일군이 오스트리아에 진입하면서 오스트리아가 독일에 병합되었습니다.",
-        "importance": 3,
-        "category": "나치·제2차세계대전",
-        "why": "히틀러의 팽창정책이 본격화되며 유럽의 전쟁 위기가 빠르게 높아진 사건입니다."
-      },
-      {
-        "year": 1947,
-        "country": "🇺🇸 미국",
-        "title": "트루먼 독트린 발표",
-        "description": "미국 대통령 해리 트루먼이 공산주의 확산을 막기 위해 자유진영 국가를 지원하겠다는 정책을 발표했습니다.",
-        "importance": 3,
-        "category": "냉전",
-        "why": "미국과 소련의 냉전 대립이 본격적인 국제정책으로 자리 잡은 상징적인 사건입니다."
-      }
-    ],
-    "3-15": [
-      {
-        "year": "기원전 44",
-        "country": "🏛️ 고대 로마",
-        "title": "율리우스 카이사르 암살",
-        "description": "율리우스 카이사르가 로마 원로원 의원들에게 암살되었습니다.",
-        "importance": 3,
-        "category": "고대 로마",
-        "why": "로마 공화정의 위기와 이후 로마 제국 성립으로 이어지는 중요한 사건입니다."
-      }
-    ],
-    "3-24": [
-      {
-        "year": 1882,
-        "country": "🇩🇪 독일",
-        "title": "결핵균 발견 발표",
-        "description": "로베르트 코흐가 결핵의 원인이 되는 세균을 발견했다고 발표했습니다.",
-        "importance": 3,
-        "category": "의학·과학",
-        "why": "감염병의 원인을 과학적으로 규명하는 근대 세균학 발전의 중요한 사건입니다."
-      }
-    ],
-    "4-4": [
-      {
-        "year": 1968,
-        "country": "🇺🇸 미국",
-        "title": "마틴 루터 킹 주니어 암살",
-        "description": "미국 민권운동 지도자 마틴 루터 킹 주니어가 암살되었습니다.",
-        "importance": 3,
-        "category": "인권",
-        "why": "미국 흑인 민권운동과 인종차별 철폐의 역사를 상징하는 사건입니다."
-      },
-      {
-        "year": 1949,
-        "country": "🌍 북대서양",
-        "title": "NATO 창설",
-        "description": "미국과 서유럽 국가들이 집단방위를 위한 북대서양조약기구 NATO를 창설했습니다.",
-        "importance": 3,
-        "category": "냉전·국제정치",
-        "why": "서방 진영의 대표적인 군사동맹으로 냉전시대 국제질서를 상징합니다."
-      }
-    ],
-    "4-6": [
-      {
-        "year": 1896,
-        "country": "🇬🇷 그리스",
-        "title": "제1회 근대 올림픽 개막",
-        "description": "그리스 아테네에서 최초의 근대 올림픽이 개막했습니다.",
-        "importance": 2,
-        "category": "스포츠·문화",
-        "why": "고대 올림픽의 전통을 현대 국제 스포츠 행사로 부활시킨 역사적 순간입니다."
-      }
-    ],
-    "4-12": [
-      {
-        "year": 1961,
-        "country": "🇷🇺 소련",
-        "title": "인류 최초 유인 우주비행",
-        "description": "유리 가가린이 보스토크 1호를 타고 지구 궤도를 비행했습니다.",
-        "importance": 3,
-        "category": "우주·과학",
-        "why": "인간이 처음으로 우주에 진출한 인류 과학기술사의 상징적인 사건입니다."
-      },
-      {
-        "year": 1861,
-        "country": "🇺🇸 미국",
-        "title": "미국 남북전쟁 시작",
-        "description": "남부연합군이 사우스캐롤라이나의 섬터 요새를 공격하면서 미국 남북전쟁이 시작되었습니다.",
-        "importance": 3,
-        "category": "미국사·전쟁",
-        "why": "노예제와 연방 체제를 둘러싼 갈등이 전면전으로 폭발한 사건입니다."
-      }
-    ],
-    "4-15": [
-      {
-        "year": 1912,
-        "country": "🌊 북대서양",
-        "title": "타이타닉호 침몰",
-        "description": "영국 여객선 타이타닉호가 빙산과 충돌한 뒤 침몰했습니다.",
-        "importance": 2,
-        "category": "재난·사회",
-        "why": "근대 해운 역사에서 가장 유명한 해양 참사 가운데 하나입니다."
+        "category": "인권·미국사",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국립문서기록관리청",
+        "source_url": "https://www.archives.gov/milestone-documents/emancipation-proclamation",
+        "verified": true,
+        "review_status": "source_checked"
       }
     ],
     "4-25": [
       {
-        "year": 1953,
-        "country": "🇬🇧 영국",
-        "title": "DNA 이중나선 구조 논문 발표",
-        "description": "제임스 왓슨과 프랜시스 크릭이 DNA의 이중나선 구조를 설명한 논문을 발표했습니다.",
-        "importance": 3,
-        "category": "생명과학",
-        "why": "현대 유전학과 생명과학 발전의 토대가 된 발견입니다."
-      },
-      {
-        "year": 1898,
-        "country": "🇺🇸 미국·🇪🇸 스페인",
-        "title": "미서전쟁 시작",
-        "description": "미국이 스페인에 선전포고하며 미서전쟁이 시작되었습니다.",
-        "importance": 3,
-        "category": "제국주의",
-        "why": "미국이 해외 식민지와 영향력을 본격적으로 확대하며 세계 강대국으로 부상하는 계기가 되었습니다."
-      }
-    ],
-    "4-26": [
-      {
-        "year": 1986,
-        "country": "🇺🇦 우크라이나·당시 소련",
-        "title": "체르노빌 원전 사고",
-        "description": "체르노빌 원자력발전소에서 대규모 원자로 폭발 사고가 발생했습니다.",
-        "importance": 3,
-        "category": "재난·과학",
-        "why": "원자력 안전과 방사능 재난의 위험성을 세계에 각인시킨 사건입니다."
-      },
-      {
-        "year": 1994,
-        "country": "🇿🇦 남아프리카공화국",
-        "title": "남아공 최초의 다인종 총선 시작",
-        "description": "남아프리카공화국에서 인종에 관계없이 참여하는 최초의 민주적 총선이 시작되었습니다.",
-        "importance": 3,
-        "category": "인권·민주주의",
-        "why": "아파르트헤이트 체제가 끝나고 넬슨 만델라가 대통령이 되는 역사적 전환점이었습니다."
-      }
-    ],
-    "5-8": [
-      {
         "year": 1945,
-        "country": "🇪🇺 유럽",
-        "title": "유럽에서 제2차 세계대전 종전",
-        "description": "나치 독일의 무조건 항복이 발효되면서 유럽에서 제2차 세계대전이 끝났습니다.",
-        "importance": 3,
-        "category": "제2차세계대전",
-        "why": "유럽에서 6년 가까이 이어진 전쟁과 나치 독일의 지배가 끝난 날입니다."
-      },
-      {
-        "year": 1980,
         "country": "🌍 국제",
-        "title": "천연두 박멸 선언",
-        "description": "세계보건총회가 천연두가 전 세계에서 박멸됐다고 공식 선언했습니다.",
+        "title": "샌프란시스코 유엔 창설 회의 개막",
+        "description": "50개국 대표가 샌프란시스코에 모여 전후 국제기구의 헌장을 마련하기 위한 회의를 시작했습니다.",
         "importance": 3,
-        "category": "의학·공중보건",
-        "why": "인류가 백신과 국제 협력을 통해 감염병 하나를 완전히 박멸한 대표적인 사례입니다."
-      }
-    ],
-    "5-14": [
-      {
-        "year": 1948,
-        "country": "🇮🇱 이스라엘",
-        "title": "이스라엘 건국 선언",
-        "description": "이스라엘이 독립국가 수립을 선언했습니다.",
-        "importance": 3,
-        "category": "중동·국제정치",
-        "why": "현대 중동 정세와 이스라엘·팔레스타인 갈등을 이해하는 핵심적인 역사적 사건입니다."
+        "category": "국제정치",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 공식 역사",
+        "source_url": "https://www.un.org/en/about-us/history-of-the-un/",
+        "verified": true,
+        "review_status": "source_checked"
       },
-      {
-        "year": 1955,
-        "country": "🌍 동유럽",
-        "title": "바르샤바 조약기구 창설",
-        "description": "소련과 동유럽 사회주의 국가들이 군사동맹인 바르샤바 조약기구를 창설했습니다.",
-        "importance": 3,
-        "category": "냉전",
-        "why": "NATO와 맞서는 동구권 군사동맹으로 냉전의 양극 체제를 상징했습니다."
-      }
-    ],
-    "5-29": [
-      {
-        "year": 1453,
-        "country": "🇹🇷 오스만 제국",
-        "title": "콘스탄티노폴리스 함락",
-        "description": "오스만 제국이 동로마 제국의 수도 콘스탄티노폴리스를 점령했습니다.",
-        "importance": 3,
-        "category": "중세·오스만",
-        "why": "천 년 넘게 이어진 동로마 제국이 멸망하고 오스만 제국이 강대국으로 부상한 사건입니다."
-      },
-      {
-        "year": 1953,
-        "country": "🇳🇵 네팔",
-        "title": "에베레스트 최초 등정",
-        "description": "에드먼드 힐러리와 텐징 노르가이가 에베레스트 정상에 올랐습니다.",
-        "importance": 2,
-        "category": "탐험",
-        "why": "세계 최고봉에 인류가 처음으로 정상 등정한 탐험사의 상징적인 기록입니다."
-      }
-    ],
-    "6-4": [
-      {
-        "year": 1989,
-        "country": "🇨🇳 중국",
-        "title": "톈안먼 민주화 시위 진압",
-        "description": "중국 정부가 베이징 톈안먼 광장 일대의 민주화 시위를 군대를 동원해 진압했습니다.",
-        "importance": 3,
-        "category": "현대사·인권",
-        "why": "현대 중국 정치와 민주주의·인권 문제를 이해할 때 중요한 사건입니다."
-      }
-    ],
-    "6-6": [
-      {
-        "year": 1944,
-        "country": "🇫🇷 프랑스·연합군",
-        "title": "노르망디 상륙작전",
-        "description": "연합군이 프랑스 노르망디 해안에 대규모 상륙작전을 실시했습니다.",
-        "importance": 3,
-        "category": "제2차세계대전",
-        "why": "나치 독일이 점령한 서유럽을 해방하는 결정적인 군사작전이 시작된 날입니다."
-      }
-    ],
-    "6-15": [
-      {
-        "year": 1215,
-        "country": "🏴 잉글랜드",
-        "title": "마그나 카르타 승인",
-        "description": "잉글랜드 왕 존이 귀족들의 요구를 받아들여 마그나 카르타에 동의했습니다.",
-        "importance": 3,
-        "category": "정치·법",
-        "why": "왕의 권력도 법의 제한을 받을 수 있다는 원칙의 발전에 큰 영향을 준 문서입니다."
-      }
-    ],
-    "6-18": [
-      {
-        "year": 1815,
-        "country": "🇧🇪 벨기에",
-        "title": "워털루 전투",
-        "description": "나폴레옹이 워털루에서 영국·프로이센 연합군에 결정적으로 패배했습니다.",
-        "importance": 3,
-        "category": "나폴레옹·전쟁",
-        "why": "나폴레옹 시대가 사실상 끝난 유럽사의 중요한 전환점입니다."
-      }
-    ],
-    "6-28": [
-      {
-        "year": 1914,
-        "country": "🇧🇦 사라예보",
-        "title": "사라예보 사건",
-        "description": "오스트리아-헝가리 황태자 프란츠 페르디난트가 암살되었습니다.",
-        "importance": 3,
-        "category": "제1차세계대전",
-        "why": "제1차 세계대전 발발의 직접적인 계기가 된 사건입니다."
-      },
-      {
-        "year": 1919,
-        "country": "🇫🇷 프랑스",
-        "title": "베르사유 조약 체결",
-        "description": "제1차 세계대전을 공식적으로 정리하는 베르사유 조약이 체결되었습니다.",
-        "importance": 3,
-        "category": "제1차세계대전·국제정치",
-        "why": "전후 독일에 부과된 조건은 이후 유럽 정치와 제2차 세계대전의 배경에도 영향을 주었습니다."
-      }
-    ],
-    "7-4": [
-      {
-        "year": 1776,
-        "country": "🇺🇸 미국",
-        "title": "미국 독립선언 채택",
-        "description": "북아메리카 13개 식민지 대표들이 독립선언을 채택했습니다.",
-        "importance": 3,
-        "category": "혁명·독립",
-        "why": "근대 민주주의와 공화정, 시민의 권리에 큰 영향을 미친 역사적 선언입니다."
-      }
-    ],
-    "7-14": [
-      {
-        "year": 1789,
-        "country": "🇫🇷 프랑스",
-        "title": "바스티유 감옥 습격",
-        "description": "파리 시민들이 왕권의 상징으로 여겨졌던 바스티유 감옥을 습격했습니다.",
-        "importance": 3,
-        "category": "프랑스혁명",
-        "why": "자유·평등·시민권을 내세운 프랑스 혁명을 상징하는 대표적인 사건입니다."
-      }
-    ],
-    "7-20": [
-      {
-        "year": 1969,
-        "country": "🇺🇸 미국·🌕 달",
-        "title": "아폴로 11호 달 착륙",
-        "description": "아폴로 11호의 달 착륙선 이글이 달 표면에 착륙했습니다.",
-        "importance": 3,
-        "category": "우주·과학",
-        "why": "인류가 처음으로 다른 천체에 착륙한 과학기술사의 결정적인 순간입니다."
-      }
-    ],
-    "7-28": [
-      {
-        "year": 1914,
-        "country": "🌍 유럽",
-        "title": "제1차 세계대전 시작",
-        "description": "오스트리아-헝가리가 세르비아에 선전포고하면서 제1차 세계대전이 시작되었습니다.",
-        "importance": 3,
-        "category": "제1차세계대전",
-        "why": "유럽의 제국주의 경쟁과 동맹 체제가 전 세계적인 전쟁으로 폭발한 사건입니다."
-      }
-    ],
-    "8-6": [
-      {
-        "year": 1945,
-        "country": "🇯🇵 일본",
-        "title": "히로시마 원자폭탄 투하",
-        "description": "미국이 일본 히로시마에 인류 역사상 최초로 전쟁에서 사용된 원자폭탄을 투하했습니다.",
-        "importance": 3,
-        "category": "제2차세계대전·핵무기",
-        "why": "핵무기의 파괴력과 핵전쟁의 위험성을 인류에게 각인시킨 사건입니다."
-      }
-    ],
-    "8-9": [
-      {
-        "year": 1945,
-        "country": "🇯🇵 일본",
-        "title": "나가사키 원자폭탄 투하",
-        "description": "미국이 일본 나가사키에 두 번째 원자폭탄을 투하했습니다.",
-        "importance": 3,
-        "category": "제2차세계대전·핵무기",
-        "why": "히로시마와 함께 핵무기가 실제 전쟁에서 사용된 유일한 사례로 남아 있습니다."
-      }
-    ],
-    "8-13": [
-      {
-        "year": 1961,
-        "country": "🇩🇪 독일",
-        "title": "베를린 장벽 건설 시작",
-        "description": "동독 정부가 동베를린과 서베를린 사이의 이동을 봉쇄하기 시작했습니다.",
-        "importance": 3,
-        "category": "냉전",
-        "why": "냉전 시대 동서 진영의 분단을 상징하는 가장 유명한 구조물이 만들어지기 시작한 날입니다."
-      }
-    ],
-    "8-15": [
       {
         "year": 1947,
-        "country": "🇮🇳 인도",
-        "title": "인도 독립",
-        "description": "인도가 영국 식민지 지배에서 벗어나 독립국가가 되었습니다.",
-        "importance": 3,
-        "category": "독립운동·탈식민화",
-        "why": "20세기 아시아·아프리카 탈식민화 흐름을 상징하는 대표적인 사건입니다."
+        "country": "🇯🇵 일본",
+        "title": "일본 제23회 중의원 총선거",
+        "description": "일본에서 제23회 중의원 총선거가 실시되었습니다.",
+        "importance": 2,
+        "category": "민주주의",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "일본 국립국회도서관",
+        "source_url": "https://www.ndl.go.jp/constitution/e/etc/history05.html",
+        "verified": true,
+        "review_status": "source_checked"
       }
     ],
-    "8-28": [
-      {
-        "year": 1963,
-        "country": "🇺🇸 미국",
-        "title": "워싱턴 대행진과 'I Have a Dream' 연설",
-        "description": "마틴 루터 킹 주니어가 워싱턴 대행진에서 인종차별 철폐와 평등을 요구하는 연설을 했습니다.",
-        "importance": 3,
-        "category": "인권",
-        "why": "미국 민권운동과 인종평등의 상징적인 순간입니다."
-      }
-    ],
-    "9-1": [
-      {
-        "year": 1939,
-        "country": "🇩🇪 독일·🇵🇱 폴란드",
-        "title": "독일의 폴란드 침공",
-        "description": "나치 독일이 폴란드를 침공했습니다.",
-        "importance": 3,
-        "category": "제2차세계대전",
-        "why": "유럽에서 제2차 세계대전이 시작된 사건입니다."
-      }
-    ],
-    "9-2": [
+    "6-26": [
       {
         "year": 1945,
-        "country": "🇯🇵 일본·🇺🇸 미국",
-        "title": "일본 항복문서 서명",
-        "description": "일본이 미주리호에서 연합국에 대한 항복문서에 공식 서명했습니다.",
+        "country": "🌍 국제",
+        "title": "유엔 헌장 서명",
+        "description": "샌프란시스코 회의에서 유엔 헌장이 서명되었습니다. 헌장은 같은 해 10월 24일 발효되었습니다.",
         "importance": 3,
-        "category": "제2차세계대전",
-        "why": "제2차 세계대전이 공식적으로 종결된 날입니다."
-      }
-    ],
-    "9-11": [
+        "category": "국제정치",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 헌장 공식 문서",
+        "source_url": "https://www.un.org/en/about-us/un-charter",
+        "verified": true,
+        "review_status": "source_checked"
+      },
       {
-        "year": 2001,
-        "country": "🇺🇸 미국",
-        "title": "9·11 테러",
-        "description": "테러리스트들이 납치한 여객기를 이용해 미국 뉴욕 세계무역센터와 국방부 등을 공격했습니다.",
-        "importance": 3,
-        "category": "현대사·테러",
-        "why": "21세기 국제정치와 미국의 대테러 전쟁에 큰 영향을 준 사건입니다."
-      }
-    ],
-    "9-28": [
-      {
-        "year": 1928,
-        "country": "🇬🇧 영국",
-        "title": "페니실린 발견",
-        "description": "알렉산더 플레밍이 페니실리움 곰팡이의 강력한 항균 효과를 관찰했습니다.",
-        "importance": 3,
-        "category": "의학",
-        "why": "항생제 시대를 여는 출발점이 되어 수많은 감염병 환자의 생명을 구했습니다."
-      }
-    ],
-    "10-1": [
-      {
-        "year": 1949,
-        "country": "🇨🇳 중국",
-        "title": "중화인민공화국 수립",
-        "description": "마오쩌둥이 베이징에서 중화인민공화국 수립을 선언했습니다.",
-        "importance": 3,
-        "category": "중국·냉전",
-        "why": "현대 중국 정치체제가 출범하고 동아시아 냉전 구도가 크게 변화한 사건입니다."
-      }
-    ],
-    "10-3": [
-      {
-        "year": 1990,
-        "country": "🇩🇪 독일",
-        "title": "독일 통일",
-        "description": "동독이 독일연방공화국에 편입되면서 동서독 통일이 이루어졌습니다.",
-        "importance": 3,
-        "category": "냉전",
-        "why": "유럽 냉전 질서가 붕괴하고 있음을 보여주는 대표적인 사건입니다."
-      }
-    ],
-    "10-4": [
-      {
-        "year": 1957,
-        "country": "🇷🇺 소련",
-        "title": "스푸트니크 1호 발사",
-        "description": "소련이 세계 최초의 인공위성 스푸트니크 1호를 발사했습니다.",
-        "importance": 3,
-        "category": "우주·과학",
-        "why": "미국과 소련의 본격적인 우주 경쟁이 시작되는 계기가 되었습니다."
-      }
-    ],
-    "10-12": [
-      {
-        "year": 1492,
-        "country": "🇪🇸 스페인·🌎 아메리카",
-        "title": "콜럼버스 원정대 아메리카 도착",
-        "description": "크리스토퍼 콜럼버스의 원정대가 카리브해 지역에 도착했습니다.",
-        "importance": 3,
-        "category": "대항해시대",
-        "why": "유럽과 아메리카 대륙의 지속적인 접촉이 시작되면서 세계사의 흐름이 크게 변화했습니다."
+        "year": 1215,
+        "country": "🇬🇧 잉글랜드",
+        "title": "존 왕과 귀족들의 공식 화해",
+        "description": "마그나 카르타 승인 뒤 반란 귀족들이 존 왕과 공식적으로 화해하고 충성을 다시 맹세했습니다.",
+        "importance": 2,
+        "category": "중세·정치사",
+        "why": "원문에 기재된 역사적 날짜를 확인하고, 율리우스력 날짜는 역산 그레고리력 날짜로 변환하여 달력에 배치했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "julian",
+        "original_date": "1215-06-19",
+        "date_conversion": "proleptic_gregorian_from_julian",
+        "source_name": "영국 국립문서보관소",
+        "source_url": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/",
+        "verified": true,
+        "review_status": "source_checked"
       }
     ],
     "10-24": [
       {
         "year": 1945,
         "country": "🌍 국제",
-        "title": "국제연합 UN 출범",
+        "title": "국제연합(UN) 공식 출범",
         "description": "유엔 헌장이 발효되면서 국제연합이 공식 출범했습니다.",
         "importance": 3,
         "category": "국제정치",
-        "why": "제2차 세계대전 이후 국제 평화와 국가 간 협력을 위한 대표적인 국제기구가 탄생했습니다."
-      },
-      {
-        "year": 1929,
-        "country": "🇺🇸 미국",
-        "title": "검은 목요일",
-        "description": "뉴욕 증시가 크게 폭락하며 세계 대공황이 본격화되었습니다.",
-        "importance": 3,
-        "category": "경제·대공황",
-        "why": "대공황은 대량실업과 사회불안을 일으키고 파시즘과 극단주의 정치세력의 성장에도 영향을 주었습니다."
-      }
-    ],
-    "10-29": [
-      {
-        "year": 1929,
-        "country": "🇺🇸 미국",
-        "title": "검은 화요일",
-        "description": "뉴욕 주식시장이 대폭락하면서 세계 대공황이 심화되었습니다.",
-        "importance": 3,
-        "category": "경제",
-        "why": "대공황은 전 세계 경제와 정치에 큰 충격을 주었고 극단주의 정치세력의 성장에도 영향을 미쳤습니다."
-      }
-    ],
-    "10-31": [
-      {
-        "year": 1517,
-        "country": "🇩🇪 독일",
-        "title": "마르틴 루터 95개조 반박문",
-        "description": "마르틴 루터가 가톨릭교회의 면벌부 판매 등을 비판하는 95개조 반박문을 발표했습니다.",
-        "importance": 3,
-        "category": "종교개혁",
-        "why": "유럽 종교개혁이 본격화되는 상징적인 사건으로 서양 사회와 정치에 큰 변화를 가져왔습니다."
-      }
-    ],
-    "11-7": [
-      {
-        "year": 1917,
-        "country": "🇷🇺 러시아",
-        "title": "러시아 10월 혁명",
-        "description": "레닌이 이끄는 볼셰비키가 러시아의 권력을 장악했습니다.",
-        "importance": 3,
-        "category": "러시아혁명",
-        "why": "세계 최초의 사회주의 국가 소련으로 이어져 20세기 세계 정치에 막대한 영향을 주었습니다."
-      },
-      {
-        "year": 1917,
-        "country": "🇷🇺 러시아",
-        "title": "러시아 10월혁명",
-        "description": "레닌이 이끄는 볼셰비키가 무장봉기를 통해 러시아 임시정부를 무너뜨리고 권력을 장악했습니다.",
-        "importance": 3,
-        "category": "러시아혁명",
-        "why": "세계 최초의 사회주의 국가 탄생으로 이어져 20세기 세계정치에 막대한 영향을 주었습니다."
-      }
-    ],
-    "11-9": [
-      {
-        "year": 1989,
-        "country": "🇩🇪 독일",
-        "title": "베를린 장벽 개방",
-        "description": "동독 시민들이 베를린 장벽의 국경 검문소를 자유롭게 통과하기 시작했습니다.",
-        "importance": 3,
-        "category": "냉전",
-        "why": "냉전의 상징이었던 베를린 장벽이 사실상 무너지며 동유럽 공산권 붕괴를 상징하게 되었습니다."
-      },
-      {
-        "year": 1799,
-        "country": "🇫🇷 프랑스",
-        "title": "브뤼메르 18일 쿠데타",
-        "description": "나폴레옹 보나파르트가 쿠데타를 일으켜 총재정부를 무너뜨리고 권력을 장악했습니다.",
-        "importance": 3,
-        "category": "프랑스혁명·나폴레옹",
-        "why": "프랑스 혁명기의 정치적 혼란이 끝나고 나폴레옹 시대가 본격적으로 시작된 사건입니다."
-      },
-      {
-        "year": 1938,
-        "country": "🇩🇪 독일",
-        "title": "수정의 밤",
-        "description": "나치 독일과 오스트리아 전역에서 유대인의 상점과 회당이 파괴되고 수많은 유대인이 체포되는 대규모 폭력이 벌어졌습니다.",
-        "importance": 3,
-        "category": "나치·홀로코스트",
-        "why": "나치의 유대인 박해가 공개적이고 조직적인 대규모 폭력으로 확대된 중요한 사건입니다."
-      }
-    ],
-    "11-11": [
-      {
-        "year": 1918,
-        "country": "🌍 유럽",
-        "title": "제1차 세계대전 정전",
-        "description": "독일과 연합국 사이의 정전협정이 발효되며 제1차 세계대전의 주요 전투가 끝났습니다.",
-        "importance": 3,
-        "category": "제1차세계대전",
-        "why": "약 4년간 이어진 전쟁이 끝나고 유럽의 정치지도가 크게 바뀌기 시작했습니다."
-      }
-    ],
-    "11-24": [
-      {
-        "year": 1859,
-        "country": "🇬🇧 영국",
-        "title": "다윈 『종의 기원』 출간",
-        "description": "찰스 다윈이 자연선택을 통한 진화론을 설명한 『종의 기원』을 출간했습니다.",
-        "importance": 3,
-        "category": "과학",
-        "why": "생명의 다양성과 인간의 기원을 바라보는 과학적 세계관에 혁명적인 변화를 가져왔습니다."
-      }
-    ],
-    "12-1": [
-      {
-        "year": 1955,
-        "country": "🇺🇸 미국",
-        "title": "로자 파크스 버스 좌석 거부",
-        "description": "로자 파크스가 인종분리 정책에 항의하며 백인 승객에게 버스 좌석을 양보하는 것을 거부했습니다.",
-        "importance": 3,
-        "category": "인권",
-        "why": "미국 민권운동이 대중적으로 확산되는 중요한 계기가 되었습니다."
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 공식 역사",
+        "source_url": "https://www.un.org/en/about-us/history-of-the-un/",
+        "verified": true,
+        "review_status": "source_checked"
       }
     ],
     "12-7": [
       {
-        "year": 1941,
-        "country": "🇯🇵 일본·🇺🇸 미국",
-        "title": "진주만 공격",
-        "description": "일본군이 하와이 진주만의 미국 태평양함대를 기습 공격했습니다.",
+        "year": 1972,
+        "country": "🇺🇸 미국",
+        "title": "아폴로 17호 발사",
+        "description": "NASA의 마지막 아폴로 유인 달 착륙 임무인 아폴로 17호가 발사되었습니다.",
         "importance": 3,
-        "category": "제2차세계대전",
-        "why": "미국이 제2차 세계대전에 본격적으로 참전하게 되는 결정적인 사건입니다."
+        "category": "우주·과학",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 아폴로 17호 임무 기록",
+        "source_url": "https://www.nasa.gov/mission/apollo-17/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "12-17": [
+      {
+        "year": 1903,
+        "country": "🇺🇸 미국",
+        "title": "라이트 형제의 동력 비행",
+        "description": "미국 노스캐롤라이나주 킬데블힐스에서 라이트 형제가 조종 가능한 동력 비행에 성공했습니다.",
+        "importance": 3,
+        "category": "과학·기술",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 항공 역사",
+        "source_url": "https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1975,
+        "country": "🌐 유네스코",
+        "title": "세계유산협약 발효",
+        "description": "1972년 채택된 세계유산협약이 발효되었습니다.",
+        "importance": 3,
+        "category": "문화·국제사회",
+        "why": "공식 기관 자료에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유네스코",
+        "source_url": "https://www.unesco.org/en/legal-affairs/convention-concerning-protection-world-cultural-and-natural-heritage",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "12-19": [
+      {
+        "year": 1972,
+        "country": "🇺🇸 미국",
+        "title": "아폴로 17호 지구 귀환",
+        "description": "아폴로 17호 승무원들이 태평양에 착수하며 마지막 아폴로 유인 달 착륙 임무를 마쳤습니다.",
+        "importance": 3,
+        "category": "우주·과학",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 아폴로 17호 착수 기록",
+        "source_url": "https://science.nasa.gov/resource/apollo-17-splashdown/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "7-16": [
+      {
+        "year": 1969,
+        "country": "🇺🇸 미국",
+        "title": "아폴로 11호 발사",
+        "description": "닐 암스트롱, 버즈 올드린, 마이클 콜린스를 태운 아폴로 11호가 달을 향해 발사되었습니다.",
+        "importance": 3,
+        "category": "우주·과학",
+        "why": "해당 기관의 원문에서 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA",
+        "source_url": "https://www.nasa.gov/mission/apollo-11/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "7-20": [
+      {
+        "year": 1969,
+        "country": "🇺🇸 미국",
+        "title": "아폴로 11호 달 착륙",
+        "description": "아폴로 11호 달 착륙선 이글이 달 표면에 착륙했습니다. 최초의 유인 달 착륙이었습니다.",
+        "importance": 3,
+        "category": "우주·과학",
+        "why": "해당 기관의 원문에서 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA",
+        "source_url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo11info.html",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "7-24": [
+      {
+        "year": 1969,
+        "country": "🇺🇸 미국",
+        "title": "아폴로 11호 지구 귀환",
+        "description": "아폴로 11호가 태평양에 착수하며 첫 유인 달 착륙 임무를 마쳤습니다.",
+        "importance": 3,
+        "category": "우주·과학",
+        "why": "해당 기관의 원문에서 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA",
+        "source_url": "https://www.nasa.gov/mission/apollo-11/",
+        "verified": true,
+        "review_status": "source_checked"
       }
     ],
     "12-10": [
@@ -3150,503 +2818,3281 @@
         "year": 1948,
         "country": "🌍 국제",
         "title": "세계인권선언 채택",
-        "description": "유엔 총회가 모든 인간의 기본적인 권리와 자유를 선언한 세계인권선언을 채택했습니다.",
+        "description": "유엔 총회가 파리에서 세계인권선언을 채택했습니다.",
         "importance": 3,
-        "category": "인권",
-        "why": "현대 국제 인권의 가장 중요한 기본 문서 가운데 하나입니다."
-      }
-    ],
-    "12-16": [
-      {
-        "year": 1773,
-        "country": "🇺🇸 미국",
-        "title": "보스턴 차 사건",
-        "description": "영국의 차세 정책에 반발한 미국 식민지 주민들이 보스턴 항구에 차를 버리는 시위를 벌였습니다.",
-        "importance": 2,
-        "category": "미국독립혁명",
-        "why": "미국 독립혁명으로 이어지는 갈등을 크게 심화시킨 대표적인 사건입니다."
-      }
-    ],
-    "12-17": [
-      {
-        "year": 1903,
-        "country": "🇺🇸 미국",
-        "title": "라이트 형제 최초 동력비행",
-        "description": "라이트 형제가 동력 비행기를 이용해 통제된 유인비행에 성공했습니다.",
-        "importance": 3,
-        "category": "항공·발명",
-        "why": "현대 항공 시대가 시작되는 상징적인 순간입니다."
-      }
-    ],
-    "12-26": [
-      {
-        "year": 1991,
-        "country": "🇷🇺 소련",
-        "title": "소련 해체",
-        "description": "소련 최고회의가 소련의 존재 종료를 공식화했습니다.",
-        "importance": 3,
-        "category": "냉전",
-        "why": "미국과 소련이 대립했던 약 반세기의 냉전 질서가 사실상 끝난 사건입니다."
-      }
-    ],
-    "5-10": [
-      {
-        "year": 1869,
-        "country": "🇺🇸 미국",
-        "title": "미국 대륙횡단철도 완성",
-        "description": "미국 동부와 서부를 잇는 최초의 대륙횡단철도가 유타주 프로몬토리 서밋에서 연결되었습니다.",
-        "importance": 2,
-        "category": "산업·교통",
-        "why": "철도가 미국의 서부 개발과 산업 성장, 인구 이동을 크게 가속했습니다."
-      }
-    ],
-    "8-26": [
-      {
-        "year": 1789,
-        "country": "🇫🇷 프랑스",
-        "title": "인간과 시민의 권리 선언 채택",
-        "description": "프랑스 국민의회가 자유와 평등, 국민주권 등을 담은 인간과 시민의 권리 선언을 채택했습니다.",
-        "importance": 3,
-        "category": "프랑스혁명·인권",
-        "why": "근대 민주주의와 인권 개념의 발전에 큰 영향을 준 대표적인 문서입니다."
-      }
-    ],
-    "10-14": [
-      {
-        "year": 1066,
-        "country": "🏴 잉글랜드",
-        "title": "헤이스팅스 전투",
-        "description": "노르망디 공작 윌리엄의 군대가 잉글랜드 왕 해럴드 2세의 군대를 격파했습니다.",
-        "importance": 3,
-        "category": "중세·영국사",
-        "why": "노르만인의 잉글랜드 정복으로 이어져 영국의 정치·언어·문화에 큰 변화를 가져왔습니다."
-      }
-    ],
-    "11-17": [
-      {
-        "year": 1869,
-        "country": "🇪🇬 이집트",
-        "title": "수에즈 운하 개통",
-        "description": "지중해와 홍해를 연결하는 수에즈 운하가 공식 개통되었습니다.",
-        "importance": 3,
-        "category": "산업·제국주의",
-        "why": "유럽과 아시아 사이의 해상 이동거리를 크게 줄이며 세계 무역과 제국주의 경쟁에 큰 영향을 주었습니다."
-      }
-    ],
-    "12-2": [
-      {
-        "year": 1804,
-        "country": "🇫🇷 프랑스",
-        "title": "나폴레옹 황제 대관식",
-        "description": "나폴레옹 보나파르트가 파리 노트르담 대성당에서 프랑스 황제로 즉위했습니다.",
-        "importance": 3,
-        "category": "나폴레옹·유럽사",
-        "why": "프랑스 혁명 이후 등장한 나폴레옹 체제가 제국으로 전환된 상징적인 사건입니다."
-      }
-    ],
-    "3-22": [
-      {
-        "year": 1765,
-        "country": "🇬🇧 영국·🇺🇸 북아메리카 식민지",
-        "title": "인지세법 제정",
-        "description": "영국 의회가 북아메리카 식민지의 인쇄물과 문서 등에 세금을 부과하는 인지세법을 제정했습니다.",
-        "importance": 2,
-        "category": "미국독립혁명",
-        "why": "영국과 식민지 사이의 갈등이 커지며 미국 독립혁명으로 이어지는 중요한 배경이 되었습니다."
-      }
-    ],
-    "9-3": [
-      {
-        "year": 1783,
-        "country": "🇺🇸 미국·🇬🇧 영국",
-        "title": "파리조약 체결",
-        "description": "영국이 미국의 독립을 공식적으로 인정하는 파리조약이 체결되었습니다.",
-        "importance": 3,
-        "category": "미국독립혁명",
-        "why": "미국 독립전쟁이 공식적으로 끝나고 미국이 독립국가로 국제사회에 자리 잡았습니다."
-      }
-    ],
-    "6-20": [
-      {
-        "year": 1789,
-        "country": "🇫🇷 프랑스",
-        "title": "테니스 코트의 서약",
-        "description": "프랑스 제3신분 대표들이 새로운 헌법이 만들어질 때까지 해산하지 않겠다고 선언했습니다.",
-        "importance": 3,
-        "category": "프랑스혁명",
-        "why": "프랑스 혁명의 정치적 출발을 상징하는 사건으로 국민주권의식이 강하게 드러났습니다."
-      }
-    ],
-    "1-21": [
-      {
-        "year": 1793,
-        "country": "🇫🇷 프랑스",
-        "title": "루이 16세 처형",
-        "description": "프랑스 국왕 루이 16세가 혁명정부에 의해 처형되었습니다.",
-        "importance": 3,
-        "category": "프랑스혁명",
-        "why": "절대왕정 시대의 종말과 프랑스 혁명의 급진화를 상징하는 사건입니다."
-      }
-    ],
-    "5-1": [
-      {
-        "year": 1851,
-        "country": "🇬🇧 영국",
-        "title": "런던 만국박람회 개막",
-        "description": "런던 수정궁에서 세계 최초의 대규모 국제 산업박람회가 열렸습니다.",
-        "importance": 2,
-        "category": "산업혁명",
-        "why": "산업혁명으로 발전한 영국의 기술력과 세계 산업 발전상을 상징적으로 보여준 행사였습니다."
-      }
-    ],
-    "1-18": [
-      {
-        "year": 1871,
-        "country": "🇩🇪 독일",
-        "title": "독일 제국 성립",
-        "description": "프로이센 국왕 빌헬름 1세가 베르사유 궁전에서 독일 황제로 선포되었습니다.",
-        "importance": 3,
-        "category": "민족주의·유럽사",
-        "why": "독일 통일이 완성되면서 유럽의 세력 균형이 크게 바뀌었습니다."
-      }
-    ],
-    "2-26": [
-      {
-        "year": 1885,
-        "country": "🌍 유럽·아프리카",
-        "title": "베를린 회의 종료",
-        "description": "유럽 열강들이 아프리카 분할과 식민지 경쟁의 원칙을 논의한 베를린 회의가 끝났습니다.",
-        "importance": 3,
-        "category": "제국주의",
-        "why": "아프리카 분할과 식민지배가 본격화되는 국제정치적 배경이 된 회의입니다."
-      }
-    ],
-    "2-15": [
-      {
-        "year": 1898,
-        "country": "🇺🇸 미국·🇪🇸 스페인",
-        "title": "메인호 폭발",
-        "description": "쿠바 아바나 항에 정박 중이던 미국 군함 메인호가 폭발했습니다.",
-        "importance": 2,
-        "category": "제국주의·미국사",
-        "why": "미국과 스페인의 긴장이 고조되어 미서전쟁으로 이어지는 주요 계기가 되었습니다."
-      }
-    ],
-    "3-8": [
-      {
-        "year": 1917,
-        "country": "🇷🇺 러시아",
-        "title": "러시아 2월혁명 시작",
-        "description": "페트로그라드에서 노동자와 시민들의 대규모 시위가 벌어지며 러시아 제정이 붕괴하는 혁명이 시작되었습니다.",
-        "importance": 3,
-        "category": "러시아혁명",
-        "why": "수백 년간 이어진 러시아 제정이 무너지고 이후 볼셰비키 혁명과 소련 탄생으로 이어지는 출발점입니다."
+        "category": "인권·국제사회",
+        "why": "해당 기관의 원문에서 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔",
+        "source_url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+        "verified": true,
+        "review_status": "source_checked"
       },
       {
-        "year": 1965,
-        "country": "🇺🇸 미국·🇻🇳 베트남",
-        "title": "미군 베트남전쟁 본격 참전",
-        "description": "미국 해병대가 다낭에 상륙하면서 미군의 베트남전쟁 지상전 개입이 본격화되었습니다.",
+        "year": 1982,
+        "country": "🌊 국제사회",
+        "title": "유엔 해양법협약 채택 및 서명 개방",
+        "description": "자메이카 몬테고베이에서 유엔 해양법협약이 채택되고 서명을 위해 개방되었습니다.",
         "importance": 3,
-        "category": "베트남전쟁·냉전",
-        "why": "냉전이 아시아에서 대규모 전쟁으로 확대된 대표적인 사례입니다."
-      }
-    ],
-    "6-22": [
+        "category": "국제법·해양사",
+        "why": "공식 기관의 사건 날짜 및 설명을 대조해 등록했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 조약집",
+        "source_url": "https://treaties.un.org/pages/ViewDetailsIII.aspx?Temp=mtdsg3&chapter=21&clang=_en&mtdsg_no=XXI-6&src=TREATY",
+        "verified": true,
+        "review_status": "source_checked"
+      },
       {
-        "year": 1941,
-        "country": "🇩🇪 독일·🇷🇺 소련",
-        "title": "독일의 소련 침공",
-        "description": "나치 독일이 바르바로사 작전을 개시해 소련을 침공했습니다.",
-        "importance": 3,
-        "category": "제2차세계대전",
-        "why": "제2차 세계대전 최대 규모의 육상전선이 형성되며 전쟁의 양상이 크게 바뀌었습니다."
-      }
-    ],
-    "10-16": [
-      {
-        "year": 1962,
-        "country": "🇨🇺 쿠바·🇺🇸 미국·🇷🇺 소련",
-        "title": "쿠바 미사일 위기 시작",
-        "description": "미국이 쿠바에 배치된 소련 핵미사일 기지를 확인하면서 미·소 간 극도의 긴장이 시작되었습니다.",
-        "importance": 3,
-        "category": "냉전·핵무기",
-        "why": "인류가 핵전쟁에 가장 가까이 다가갔다고 평가되는 냉전의 대표적인 위기입니다."
-      }
-    ],
-    "4-30": [
-      {
-        "year": 1975,
-        "country": "🇻🇳 베트남",
-        "title": "사이공 함락과 베트남전쟁 종결",
-        "description": "북베트남군이 사이공을 점령하면서 베트남전쟁이 사실상 끝났습니다.",
-        "importance": 3,
-        "category": "베트남전쟁·냉전",
-        "why": "미국의 대표적인 냉전기 전쟁이 끝나고 베트남 통일로 이어진 사건입니다."
-      }
-    ],
-    "11-1": [
-      {
-        "year": 1993,
+        "year": 2012,
         "country": "🇪🇺 유럽",
-        "title": "유럽연합 EU 공식 출범",
-        "description": "마스트리히트 조약이 발효되면서 유럽연합이 공식 출범했습니다.",
+        "title": "유럽연합 노벨평화상 시상",
+        "description": "유럽연합이 유럽의 평화와 화해·민주주의에 기여한 공로로 오슬로에서 노벨평화상을 받았습니다.",
         "importance": 3,
-        "category": "유럽통합·국제정치",
-        "why": "유럽 국가들이 경제를 넘어 정치적 통합을 추진한 대표적인 국제협력 사례입니다."
+        "category": "국제사회·평화",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유럽연합 공식 역사",
+        "source_url": "https://european-union.europa.eu/principles-countries-history/history-eu/2010-19_en",
+        "verified": true,
+        "review_status": "source_checked"
       }
     ],
-    "3-20": [
+    "7-4": [
       {
-        "year": 2003,
-        "country": "🇮🇶 이라크·🇺🇸 미국",
-        "title": "이라크전쟁 시작",
-        "description": "미국 주도의 연합군이 이라크를 공격하면서 이라크전쟁이 시작되었습니다.",
-        "importance": 2,
-        "category": "현대사·전쟁",
-        "why": "9·11 이후 미국의 대테러 정책과 중동질서 변화에 큰 영향을 준 전쟁입니다."
-      }
-    ],
-    "1-16": [
-      {
-        "year": "기원전 27",
-        "country": "🏛️ 고대 로마",
-        "title": "아우구스투스 칭호 수여",
-        "description": "로마 원로원이 옥타비아누스에게 '아우구스투스'라는 칭호를 수여했습니다.",
-        "importance": 3,
-        "category": "고대 로마",
-        "why": "로마 공화정에서 제정으로 넘어가는 과정의 상징적인 사건으로 로마 제국 시대의 시작으로 흔히 여겨집니다."
-      }
-    ],
-    "9-4": [
-      {
-        "year": 476,
-        "country": "🏛️ 서로마 제국",
-        "title": "서로마 제국 멸망",
-        "description": "게르만족 장군 오도아케가 서로마 황제 로물루스 아우구스툴루스를 폐위했습니다.",
-        "importance": 3,
-        "category": "고대·중세",
-        "why": "서유럽에서 고대 로마 시대가 끝나고 중세로 넘어가는 상징적인 사건으로 여겨집니다."
-      }
-    ],
-    "11-27": [
-      {
-        "year": 1095,
-        "country": "🇫🇷 프랑스·✝️ 유럽",
-        "title": "교황 우르바누스 2세의 십자군 호소",
-        "description": "교황 우르바누스 2세가 클레르몽 공의회에서 성지 원정을 호소했습니다.",
-        "importance": 3,
-        "category": "중세·십자군",
-        "why": "약 200년에 걸쳐 이어지는 십자군 전쟁의 출발점으로 유럽과 중동의 역사에 큰 영향을 주었습니다."
-      }
-    ],
-    "7-15": [
-      {
-        "year": 1099,
-        "country": "✝️ 십자군·예루살렘",
-        "title": "제1차 십자군 예루살렘 점령",
-        "description": "제1차 십자군이 예루살렘을 점령했습니다.",
-        "importance": 2,
-        "category": "중세·십자군",
-        "why": "십자군 전쟁을 상징하는 대표적인 사건이며 기독교권과 이슬람권의 관계에 오랫동안 영향을 남겼습니다."
-      }
-    ],
-    "8-3": [
-      {
-        "year": 1492,
-        "country": "🇪🇸 스페인",
-        "title": "콜럼버스 첫 항해 출발",
-        "description": "크리스토퍼 콜럼버스가 스페인 팔로스 항을 떠나 서쪽으로 항해를 시작했습니다.",
-        "importance": 2,
-        "category": "대항해시대",
-        "why": "유럽의 대서양 진출과 아메리카 대륙과의 지속적인 접촉으로 이어지는 역사적인 항해였습니다."
-      }
-    ],
-    "5-20": [
-      {
-        "year": 1498,
-        "country": "🇵🇹 포르투갈·🇮🇳 인도",
-        "title": "바스쿠 다 가마 인도 도착",
-        "description": "포르투갈의 바스쿠 다 가마가 희망봉을 돌아 인도 캘리컷에 도착했습니다.",
-        "importance": 3,
-        "category": "대항해시대",
-        "why": "유럽에서 인도로 직접 이어지는 해상항로가 개척되면서 세계 무역의 구조가 크게 변화했습니다."
-      }
-    ],
-    "9-20": [
-      {
-        "year": 1519,
-        "country": "🇪🇸 스페인",
-        "title": "마젤란 세계일주 원정 출항",
-        "description": "페르디난드 마젤란이 이끄는 함대가 스페인을 출발해 세계일주 항해에 나섰습니다.",
-        "importance": 3,
-        "category": "대항해시대·탐험",
-        "why": "이 원정은 이후 인류 최초의 세계일주 항해 완성으로 이어졌습니다."
-      }
-    ],
-    "9-6": [
-      {
-        "year": 1522,
-        "country": "🌍 세계",
-        "title": "인류 최초 세계일주 완성",
-        "description": "후안 세바스티안 엘카노가 이끄는 빅토리아호가 스페인으로 귀환하며 최초의 세계일주를 완성했습니다.",
-        "importance": 3,
-        "category": "대항해시대·탐험",
-        "why": "지구의 바다가 서로 연결되어 있음을 실제 항해로 보여준 세계 탐험사의 기념비적인 사건입니다."
-      }
-    ],
-    "7-5": [
-      {
-        "year": 1687,
-        "country": "🇬🇧 영국",
-        "title": "뉴턴 『프린키피아』 출간",
-        "description": "아이작 뉴턴의 『자연철학의 수학적 원리』가 출간되었습니다.",
-        "importance": 3,
-        "category": "과학혁명",
-        "why": "운동 법칙과 만유인력 법칙을 체계화하며 근대 물리학의 토대를 세운 책입니다."
-      }
-    ],
-    "2-12": [
-      {
-        "year": 1809,
-        "country": "🇬🇧 영국",
-        "title": "찰스 다윈 탄생",
-        "description": "진화론 발전에 결정적인 영향을 미친 자연과학자 찰스 다윈이 태어났습니다.",
-        "importance": 2,
-        "category": "과학·인물",
-        "why": "날담에서는 탄생일을 많이 넣지 않지만 현대 생물학의 세계관을 바꾼 인물이라 예외적으로 기억할 가치가 있습니다."
-      }
-    ],
-    "4-19": [
-      {
-        "year": 1775,
+        "year": 1776,
         "country": "🇺🇸 미국",
-        "title": "미국 독립전쟁 시작",
-        "description": "렉싱턴과 콩코드에서 영국군과 식민지 민병대가 충돌했습니다.",
+        "title": "미국 독립선언문 채택",
+        "description": "대륙회의가 독립선언문을 채택했습니다. 독립 결의는 7월 2일에 이뤄졌고 문서 채택은 7월 4일입니다.",
         "importance": 3,
-        "category": "미국독립혁명",
-        "why": "북아메리카 식민지와 영국 사이의 갈등이 본격적인 독립전쟁으로 발전한 사건입니다."
-      }
-    ],
-    "10-19": [
+        "category": "정치·헌정사",
+        "why": "해당 기관의 원문에서 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국립문서기록관리청",
+        "source_url": "https://www.archives.gov/founding-docs/timeline",
+        "verified": true,
+        "review_status": "source_checked"
+      },
       {
-        "year": 1781,
-        "country": "🇺🇸 미국·🇬🇧 영국",
-        "title": "요크타운 전투 영국군 항복",
-        "description": "영국군의 콘월리스 장군이 요크타운에서 미국·프랑스 연합군에 항복했습니다.",
+        "year": 2012,
+        "country": "🌍 국제",
+        "title": "힉스 보손에 부합하는 새 입자 발견 발표",
+        "description": "CERN의 ATLAS·CMS 연구팀이 힉스 보손에 부합하는 새로운 입자의 발견을 발표했습니다.",
         "importance": 3,
-        "category": "미국독립혁명",
-        "why": "미국 독립전쟁의 사실상 마지막 대규모 전투로 미국의 독립을 결정짓는 계기가 되었습니다."
+        "category": "과학·물리",
+        "why": "입자물리학 표준모형 검증의 중대한 전환점입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "CERN 힉스 보손 공식 해설",
+        "source_url": "https://home.cern/science/physics/higgs-boson",
+        "verified": true,
+        "review_status": "source_checked"
       }
     ],
-    "9-21": [
+    "7-2": [
       {
-        "year": 1792,
-        "country": "🇫🇷 프랑스",
-        "title": "프랑스 왕정 폐지",
-        "description": "국민공회가 왕정을 폐지하면서 프랑스에서 공화정 시대가 시작되었습니다.",
-        "importance": 3,
-        "category": "프랑스혁명",
-        "why": "프랑스 혁명이 절대왕정을 무너뜨리고 공화국을 세우는 단계로 발전한 결정적인 사건입니다."
-      }
-    ],
-    "7-27": [
-      {
-        "year": 1794,
-        "country": "🇫🇷 프랑스",
-        "title": "테르미도르 반동",
-        "description": "로베스피에르가 체포되면서 프랑스 혁명의 공포정치가 사실상 끝났습니다.",
-        "importance": 2,
-        "category": "프랑스혁명",
-        "why": "프랑스 혁명의 가장 급진적인 시기가 끝나는 중요한 정치적 전환점입니다."
-      }
-    ],
-    "12-6": [
-      {
-        "year": 1865,
+        "year": 1776,
         "country": "🇺🇸 미국",
-        "title": "미국 노예제 공식 폐지",
-        "description": "미국 수정헌법 제13조가 비준되어 노예제가 헌법적으로 폐지되었습니다.",
+        "title": "미국 독립 결의 채택",
+        "description": "대륙회의가 영국으로부터 독립한다는 결의를 채택했습니다. 독립선언문은 이틀 뒤 채택되었습니다.",
         "importance": 3,
-        "category": "인권·미국사",
-        "why": "수백 년간 이어진 미국의 합법적 노예제도가 공식적으로 폐지된 역사적인 사건입니다."
+        "category": "정치·헌정사",
+        "why": "해당 기관의 원문에서 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국립문서기록관리청",
+        "source_url": "https://www.archives.gov/founding-docs/timeline",
+        "verified": true,
+        "review_status": "source_checked"
       }
     ],
-    "1-22": [
+    "8-2": [
       {
-        "year": 1905,
-        "country": "🇷🇺 러시아",
-        "title": "피의 일요일 사건",
-        "description": "상트페테르부르크에서 개혁을 요구하던 시위대를 러시아 제국군이 발포해 많은 사상자가 발생했습니다.",
+        "year": 1776,
+        "country": "🇺🇸 미국",
+        "title": "미국 독립선언문 양피지본 서명 시작",
+        "description": "대륙회의 대표들이 정서된 독립선언문 양피지본에 서명하기 시작했습니다. 모든 대표가 같은 날 서명한 것은 아닙니다.",
         "importance": 3,
-        "category": "러시아혁명",
-        "why": "1905년 러시아 혁명의 도화선이 되었고 제정 러시아의 위기를 드러낸 사건입니다."
+        "category": "정치·헌정사",
+        "why": "해당 기관의 원문에서 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국립문서기록관리청",
+        "source_url": "https://www.archives.gov/milestone-documents/declaration-of-independence",
+        "verified": true,
+        "review_status": "source_checked"
       }
     ],
-    "5-27": [
+    "9-17": [
       {
-        "year": 1905,
-        "country": "🇯🇵 일본·🇷🇺 러시아",
-        "title": "쓰시마 해전",
-        "description": "일본 해군이 대한해협 일대에서 러시아 발틱함대를 격파했습니다.",
+        "year": 1787,
+        "country": "🇺🇸 미국",
+        "title": "미국 연방헌법 서명",
+        "description": "필라델피아 헌법회의에서 대표들이 미국 헌법에 서명했습니다. 이는 헌법 발효일과는 다릅니다.",
         "importance": 3,
-        "category": "러일전쟁·제국주의",
-        "why": "러일전쟁의 승패를 결정짓고 일본이 동아시아의 강대국으로 부상하는 데 큰 영향을 준 전투입니다."
+        "category": "정치·헌정사",
+        "why": "해당 기관의 원문에서 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국립문서기록관리청",
+        "source_url": "https://www.archives.gov/founding-docs/constitution/how-was-it-made",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1974,
+        "country": "🇧🇩 방글라데시",
+        "title": "방글라데시 유엔 가입",
+        "description": "방글라데시 유엔 가입이(가) 이루어졌습니다. 유엔 회원국 명부의 공식 가입 날짜를 기준으로 기록했습니다.",
+        "importance": 2,
+        "category": "국제관계·현대사",
+        "why": "유엔 가입은 해당 국가가 국제연합 회원국으로 참여하게 된 시점을 보여줍니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "국제연합(UN) 회원국 공식 명부",
+        "source_url": "https://www.un.org/en/about-us/member-states",
+        "verified": true,
+        "review_status": "source_checked"
       }
     ],
-    "12-30": [
+    "12-15": [
       {
-        "year": 1922,
-        "country": "🇷🇺 소련",
-        "title": "소비에트 연방 수립",
-        "description": "러시아·우크라이나·벨라루스 등의 소비에트 공화국이 연합해 소비에트 사회주의 공화국 연방을 수립했습니다.",
+        "year": 1791,
+        "country": "🇺🇸 미국",
+        "title": "미국 권리장전 비준 완료",
+        "description": "미국 헌법 수정조항 제1조부터 제10조까지가 필요한 주의 비준을 받아 권리장전으로 확정됐습니다.",
         "importance": 3,
-        "category": "소련·현대사",
-        "why": "20세기 냉전시대 미국과 함께 세계질서를 양분하게 되는 소련이 탄생했습니다."
+        "category": "인권·헌정사",
+        "why": "해당 기관의 원문에서 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국립문서기록관리청",
+        "source_url": "https://www.archives.gov/founding-docs/bill-of-rights/how-did-it-happen",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "7-22": [
+      {
+        "year": 1946,
+        "country": "🌍 국제",
+        "title": "세계보건기구 헌장 채택",
+        "description": "국제보건회의에서 세계보건기구 헌장을 채택했습니다. 헌장은 1948년 4월 7일 발효되었습니다.",
+        "importance": 3,
+        "category": "보건·국제사회",
+        "why": "해당 기관의 원문에서 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "세계보건기구",
+        "source_url": "https://www.who.int/about/governance/constitution/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "4-7": [
+      {
+        "year": 1948,
+        "country": "🌍 국제",
+        "title": "세계보건기구 헌장 발효",
+        "description": "세계보건기구(WHO) 헌장이 발효되어 국제 보건 협력의 제도적 기반이 마련되었습니다.",
+        "importance": 3,
+        "category": "보건·국제사회",
+        "why": "해당 기관의 원문에서 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "세계보건기구",
+        "source_url": "https://www.who.int/about/history",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "6-24": [
+      {
+        "year": 1948,
+        "country": "🌍 국제",
+        "title": "제1차 세계보건총회 개막",
+        "description": "세계보건기구 첫 총회가 제네바에서 개막했습니다.",
+        "importance": 3,
+        "category": "보건·국제사회",
+        "why": "해당 기관의 원문에서 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "세계보건기구",
+        "source_url": "https://www.who.int/about/history",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "12-21": [
+      {
+        "year": 1968,
+        "country": "🇺🇸 미국",
+        "title": "아폴로 8호 발사",
+        "description": "인류 최초의 유인 달 궤도 비행 임무인 아폴로 8호가 발사되었습니다.",
+        "importance": 3,
+        "category": "우주·과학",
+        "why": "해당 기관의 원문에서 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA",
+        "source_url": "https://science.nasa.gov/moon/missions/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "11-14": [
+      {
+        "year": 1969,
+        "country": "🇺🇸 미국",
+        "title": "아폴로 12호 발사",
+        "description": "두 번째 유인 달 착륙 임무인 아폴로 12호가 발사되었습니다.",
+        "importance": 3,
+        "category": "우주·과학",
+        "why": "해당 기관의 원문에서 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA",
+        "source_url": "https://science.nasa.gov/moon/missions/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "8-20": [
+      {
+        "year": 1977,
+        "country": "🇺🇸 미국",
+        "title": "보이저 2호 발사",
+        "description": "NASA의 보이저 2호 탐사선이 발사되어 목성·토성·천왕성·해왕성 탐사를 향한 여정을 시작했습니다.",
+        "importance": 3,
+        "category": "과학·우주",
+        "why": "공식 기관 기록에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA",
+        "source_url": "https://voyager.gsfc.nasa.gov/mission.html",
+        "verified": true
+      }
+    ],
+    "9-5": [
+      {
+        "year": 1977,
+        "country": "🇺🇸 미국",
+        "title": "보이저 1호 발사",
+        "description": "NASA의 보이저 1호 탐사선이 발사되어 외행성 탐사를 시작했습니다.",
+        "importance": 3,
+        "category": "과학·우주",
+        "why": "공식 기관 기록에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA",
+        "source_url": "https://voyager.gsfc.nasa.gov/mission.html",
+        "verified": true
+      },
+      {
+        "year": 2008,
+        "country": "🇪🇺 유럽",
+        "title": "로제타 탐사선 소행성 슈타인스 근접 통과",
+        "description": "로제타 탐사선이 소행성 슈타인스를 근접 관측했습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "사건의 날짜와 내용은 해당 기관의 공식 연표·설명에 근거합니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유럽우주국(ESA)",
+        "source_url": "https://www.esa.int/nb/missions/about-us/directorates/science/rosetta/rosetta-2-2",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "3-5": [
+      {
+        "year": 1979,
+        "country": "🇺🇸 미국",
+        "title": "보이저 1호 목성 근접 통과",
+        "description": "보이저 1호가 목성에 가장 가까이 접근하며 관측 자료를 수집했습니다.",
+        "importance": 3,
+        "category": "과학·우주",
+        "why": "공식 기관 기록에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA",
+        "source_url": "https://voyager.gsfc.nasa.gov/mission.html",
+        "verified": true
+      }
+    ],
+    "7-9": [
+      {
+        "year": 1979,
+        "country": "🇺🇸 미국",
+        "title": "보이저 2호 목성 근접 통과",
+        "description": "보이저 2호가 목성에 가장 가까이 접근했습니다.",
+        "importance": 3,
+        "category": "과학·우주",
+        "why": "공식 기관 기록에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA",
+        "source_url": "https://voyager.gsfc.nasa.gov/mission.html",
+        "verified": true
+      },
+      {
+        "year": 1816,
+        "country": "🇦🇷 아르헨티나",
+        "title": "리오데라플라타 연합주의 독립 선언",
+        "description": "리오데라플라타 연합주 대표들이 스페인으로부터의 독립을 선언했습니다. 오늘날 아르헨티나 독립사의 핵심 사건입니다.",
+        "importance": 3,
+        "category": "독립·외교사",
+        "why": "미국 국무부 역사국의 사료 또는 국가별 외교사 연표에서 날짜를 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국무부 역사 문서",
+        "source_url": "https://history.state.gov/historicaldocuments/frus1865p1/d353",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2020,
+        "country": "🇪🇺 유럽",
+        "title": "파스칼 도노후 유로그룹 의장 선출",
+        "description": "유로존 재무장관 협의체 유로그룹이 파스칼 도노후를 의장으로 선출했습니다.",
+        "importance": 2,
+        "category": "경제·금융",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 이사회 역사 연표",
+        "source_url": "https://www.consilium.europa.eu/en/history/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "11-12": [
+      {
+        "year": 1980,
+        "country": "🇺🇸 미국",
+        "title": "보이저 1호 토성 근접 통과",
+        "description": "보이저 1호가 토성에 가장 가까이 접근했습니다.",
+        "importance": 3,
+        "category": "과학·우주",
+        "why": "공식 기관 기록에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA",
+        "source_url": "https://voyager.gsfc.nasa.gov/mission.html",
+        "verified": true
+      },
+      {
+        "year": 2014,
+        "country": "🇪🇺 유럽",
+        "title": "필레 착륙선 혜성 착륙",
+        "description": "로제타 임무의 필레 착륙선이 혜성 67P 표면에 착륙했습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "사건의 날짜와 내용은 해당 기관의 공식 연표·설명에 근거합니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유럽우주국(ESA)",
+        "source_url": "https://www.esa.int/nb/missions/about-us/directorates/science/rosetta/rosetta-2-2",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "8-25": [
+      {
+        "year": 1981,
+        "country": "🇺🇸 미국",
+        "title": "보이저 2호 토성 근접 통과",
+        "description": "보이저 2호가 토성에 가장 가까이 접근했습니다.",
+        "importance": 3,
+        "category": "과학·우주",
+        "why": "공식 기관 기록에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA",
+        "source_url": "https://voyager.gsfc.nasa.gov/mission.html",
+        "verified": true
+      },
+      {
+        "year": 1989,
+        "country": "🇺🇸 미국",
+        "title": "보이저 2호 해왕성 근접 통과",
+        "description": "보이저 2호가 해왕성을 근접 탐사했습니다.",
+        "importance": 3,
+        "category": "과학·우주",
+        "why": "공식 기관 기록에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA",
+        "source_url": "https://voyager.gsfc.nasa.gov/mission.html",
+        "verified": true
+      },
+      {
+        "year": 2012,
+        "country": "🇺🇸 미국",
+        "title": "보이저 1호 성간 공간 진입",
+        "description": "NASA의 분석에 따르면 보이저 1호가 성간 공간에 진입한 날짜입니다.",
+        "importance": 3,
+        "category": "과학·우주",
+        "why": "공식 기관 기록에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA",
+        "source_url": "https://voyager.gsfc.nasa.gov/mission.html",
+        "verified": true
+      }
+    ],
+    "1-24": [
+      {
+        "year": 1986,
+        "country": "🇺🇸 미국",
+        "title": "보이저 2호 천왕성 근접 통과",
+        "description": "보이저 2호가 천왕성을 근접 탐사했습니다.",
+        "importance": 3,
+        "category": "과학·우주",
+        "why": "공식 기관 기록에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA",
+        "source_url": "https://voyager.gsfc.nasa.gov/mission.html",
+        "verified": true
+      }
+    ],
+    "11-5": [
+      {
+        "year": 2018,
+        "country": "🇺🇸 미국",
+        "title": "보이저 2호 성간 공간 진입",
+        "description": "보이저 2호가 성간 공간에 진입했습니다.",
+        "importance": 3,
+        "category": "과학·우주",
+        "why": "공식 기관 기록에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA",
+        "source_url": "https://voyager.gsfc.nasa.gov/mission.html",
+        "verified": true
+      }
+    ],
+    "2-17": [
+      {
+        "year": 1998,
+        "country": "🇺🇸 미국",
+        "title": "보이저 1호 최원거리 인공물체 기록",
+        "description": "보이저 1호가 파이어니어 10호를 추월해 지구에서 가장 먼 인공물체가 되었습니다.",
+        "importance": 3,
+        "category": "과학·우주",
+        "why": "공식 기관 기록에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA",
+        "source_url": "https://science.nasa.gov/mission/voyager/fast-facts/",
+        "verified": true
+      },
+      {
+        "year": 1986,
+        "country": "🇪🇺 유럽",
+        "title": "단일유럽의정서 룩셈부르크 서명",
+        "description": "단일유럽의정서가 룩셈부르크에서 서명됐습니다. 이후 헤이그에서도 서명이 진행됐습니다.",
+        "importance": 2,
+        "category": "국제관계·경제",
+        "why": "유럽 단일시장 형성을 촉진한 제도 개혁의 시작입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 창설 조약 공식 기록",
+        "source_url": "https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_en",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "5-8": [
+      {
+        "year": 1980,
+        "country": "🌐 세계",
+        "title": "세계보건총회 천연두 박멸 선언",
+        "description": "제33차 세계보건총회가 천연두의 세계적 박멸을 공식 선언했습니다.",
+        "importance": 3,
+        "category": "보건·세계사",
+        "why": "공식 기관 기록에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "세계보건기구(WHO)",
+        "source_url": "https://www.who.int/publications/i/item/WHA33-3",
+        "verified": true
+      }
+    ],
+    "3-2": [
+      {
+        "year": 2004,
+        "country": "🇪🇺 유럽",
+        "title": "로제타 탐사선 발사",
+        "description": "유럽우주국의 로제타 탐사선이 혜성 67P 탐사를 위해 발사되었습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "사건의 날짜와 내용은 해당 기관의 공식 연표·설명에 근거합니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유럽우주국(ESA)",
+        "source_url": "https://www.esa.int/nb/missions/about-us/directorates/science/rosetta/rosetta-2-2",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "3-4": [
+      {
+        "year": 2005,
+        "country": "🇪🇺 유럽",
+        "title": "로제타 탐사선 첫 지구 근접 통과",
+        "description": "로제타 탐사선이 첫 지구 중력 도움 비행을 수행했습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "사건의 날짜와 내용은 해당 기관의 공식 연표·설명에 근거합니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유럽우주국(ESA)",
+        "source_url": "https://www.esa.int/nb/missions/about-us/directorates/science/rosetta/rosetta-2-2",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "2-25": [
+      {
+        "year": 2007,
+        "country": "🇪🇺 유럽",
+        "title": "로제타 탐사선 화성 근접 통과",
+        "description": "로제타 탐사선이 화성 근접 비행으로 궤도를 조정했습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "사건의 날짜와 내용은 해당 기관의 공식 연표·설명에 근거합니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유럽우주국(ESA)",
+        "source_url": "https://www.esa.int/nb/missions/about-us/directorates/science/rosetta/rosetta-2-2",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "11-13": [
+      {
+        "year": 2007,
+        "country": "🇪🇺 유럽",
+        "title": "로제타 탐사선 두 번째 지구 근접 통과",
+        "description": "로제타 탐사선이 두 번째 지구 중력 도움 비행을 수행했습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "사건의 날짜와 내용은 해당 기관의 공식 연표·설명에 근거합니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유럽우주국(ESA)",
+        "source_url": "https://www.esa.int/nb/missions/about-us/directorates/science/rosetta/rosetta-2-2",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2009,
+        "country": "🇪🇺 유럽",
+        "title": "로제타 탐사선 세 번째 지구 근접 통과",
+        "description": "로제타 탐사선이 세 번째 지구 중력 도움 비행을 수행했습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "사건의 날짜와 내용은 해당 기관의 공식 연표·설명에 근거합니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유럽우주국(ESA)",
+        "source_url": "https://www.esa.int/nb/missions/about-us/directorates/science/rosetta/rosetta-2-2",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "7-10": [
+      {
+        "year": 2010,
+        "country": "🇪🇺 유럽",
+        "title": "로제타 탐사선 소행성 루테티아 근접 통과",
+        "description": "로제타 탐사선이 소행성 루테티아를 근접 관측했습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "사건의 날짜와 내용은 해당 기관의 공식 연표·설명에 근거합니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유럽우주국(ESA)",
+        "source_url": "https://www.esa.int/nb/missions/about-us/directorates/science/rosetta/rosetta-2-2",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "6-8": [
+      {
+        "year": 2011,
+        "country": "🇪🇺 유럽",
+        "title": "로제타 탐사선 심우주 동면 시작",
+        "description": "로제타 탐사선이 장거리 비행 중 전력 절약을 위한 동면에 들어갔습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "사건의 날짜와 내용은 해당 기관의 공식 연표·설명에 근거합니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유럽우주국(ESA)",
+        "source_url": "https://www.esa.int/nb/missions/about-us/directorates/science/rosetta/rosetta-2-2",
+        "verified": true,
+        "review_status": "source_checked"
       }
     ],
     "1-20": [
       {
-        "year": 1942,
-        "country": "🇩🇪 나치 독일",
-        "title": "반제 회의",
-        "description": "나치 고위 관리들이 베를린 근교 반제에서 유럽 유대인 학살 정책의 실행을 조정하기 위한 회의를 열었습니다.",
-        "importance": 3,
-        "category": "홀로코스트",
-        "why": "홀로코스트가 국가 관료조직을 통해 체계적으로 추진된 과정을 이해하는 핵심 사건입니다."
+        "year": 2014,
+        "country": "🇪🇺 유럽",
+        "title": "로제타 탐사선 심우주 동면 종료",
+        "description": "로제타 탐사선이 혜성 접근을 준비하며 동면에서 깨어났습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "사건의 날짜와 내용은 해당 기관의 공식 연표·설명에 근거합니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유럽우주국(ESA)",
+        "source_url": "https://www.esa.int/nb/missions/about-us/directorates/science/rosetta/rosetta-2-2",
+        "verified": true,
+        "review_status": "source_checked"
       }
     ],
-    "8-14": [
+    "8-6": [
+      {
+        "year": 2014,
+        "country": "🇪🇺 유럽",
+        "title": "로제타 탐사선 혜성 67P 도착",
+        "description": "로제타 탐사선이 혜성 67P에 도착해 근접 탐사를 시작했습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "사건의 날짜와 내용은 해당 기관의 공식 연표·설명에 근거합니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유럽우주국(ESA)",
+        "source_url": "https://www.esa.int/nb/missions/about-us/directorates/science/rosetta/rosetta-2-2",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "8-13": [
+      {
+        "year": 2015,
+        "country": "🇪🇺 유럽",
+        "title": "로제타 탐사 혜성 근일점 통과",
+        "description": "로제타가 관측하던 혜성 67P가 태양에 가장 가까워지는 근일점을 통과했습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "사건의 날짜와 내용은 해당 기관의 공식 연표·설명에 근거합니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유럽우주국(ESA)",
+        "source_url": "https://www.esa.int/nb/missions/about-us/directorates/science/rosetta/rosetta-2-2",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "9-30": [
+      {
+        "year": 2016,
+        "country": "🇪🇺 유럽",
+        "title": "로제타 탐사 임무 종료",
+        "description": "유럽우주국 로제타 탐사선의 혜성 탐사 임무가 종료되었습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "사건의 날짜와 내용은 해당 기관의 공식 연표·설명에 근거합니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유럽우주국(ESA)",
+        "source_url": "https://www.esa.int/nb/missions/about-us/directorates/science/rosetta/rosetta-2-2",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "1-30": [
+      {
+        "year": 2020,
+        "country": "🌍 세계",
+        "title": "WHO 코로나19 국제적 공중보건 비상사태 선포",
+        "description": "세계보건기구가 코로나19 발생을 국제적 공중보건 비상사태로 선언했습니다.",
+        "importance": 2,
+        "category": "보건·현대사",
+        "why": "사건의 날짜와 내용은 해당 기관의 공식 연표·설명에 근거합니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "세계보건기구(WHO)",
+        "source_url": "https://www.who.int/europe/emergencies/situations/CoVid-19",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "3-11": [
+      {
+        "year": 2020,
+        "country": "🌍 세계",
+        "title": "WHO 코로나19 팬데믹 평가",
+        "description": "세계보건기구가 코로나19의 확산을 팬데믹으로 특징지을 수 있다고 평가했습니다.",
+        "importance": 2,
+        "category": "보건·현대사",
+        "why": "사건의 날짜와 내용은 해당 기관의 공식 연표·설명에 근거합니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "세계보건기구(WHO)",
+        "source_url": "https://www.who.int/europe/emergencies/situations/CoVid-19",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "5-5": [
+      {
+        "year": 2023,
+        "country": "🌍 세계",
+        "title": "WHO 코로나19 국제적 공중보건 비상사태 종료",
+        "description": "세계보건기구가 코로나19의 국제적 공중보건 비상사태 종료를 발표했습니다. 팬데믹 자체가 종료됐다는 선언은 아니었습니다.",
+        "importance": 2,
+        "category": "보건·현대사",
+        "why": "사건의 날짜와 내용은 해당 기관의 공식 연표·설명에 근거합니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "세계보건기구(WHO)",
+        "source_url": "https://www.who.int/europe/emergencies/situations/CoVid-19",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "4-27": [
+      {
+        "year": 1994,
+        "country": "🇿🇦 남아프리카공화국",
+        "title": "남아프리카공화국 첫 보통선거의 역사적 투표일",
+        "description": "인종 구분 없이 시민들이 참여한 첫 민주적 총선의 역사적 투표일입니다. 선거는 여러 날에 걸쳐 진행되었으며 4월 27일은 자유의 날로 기념됩니다.",
+        "importance": 3,
+        "category": "민주주의·아프리카",
+        "why": "공식 기관 자료에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "남아프리카공화국 정부",
+        "source_url": "https://www.gov.za/issues/20years/milestones-20-years-freedom",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "5-10": [
+      {
+        "year": 1994,
+        "country": "🇿🇦 남아프리카공화국",
+        "title": "넬슨 만델라 대통령 취임",
+        "description": "넬슨 만델라가 남아프리카공화국의 첫 민주적으로 선출된 대통령으로 취임했습니다.",
+        "importance": 3,
+        "category": "민주주의·아프리카",
+        "why": "공식 기관 자료에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "남아프리카공화국 정부",
+        "source_url": "https://www.gov.za/issues/20years/milestones-20-years-freedom",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "2-14": [
+      {
+        "year": 1995,
+        "country": "🇿🇦 남아프리카공화국",
+        "title": "남아프리카공화국 헌법재판소 공식 개원",
+        "description": "넬슨 만델라 대통령이 남아프리카공화국 헌법재판소의 공식 개원을 선언했습니다.",
+        "importance": 3,
+        "category": "헌정사·아프리카",
+        "why": "공식 기관 자료에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "남아프리카공화국 정부",
+        "source_url": "https://www.gov.za/issues/milestones-20-years-freedom",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "12-14": [
+      {
+        "year": 1960,
+        "country": "🌐 국제연합",
+        "title": "유엔 총회 탈식민화 선언 채택",
+        "description": "유엔 총회가 식민지 국가와 민족에 대한 독립 부여 선언(결의 1514(XV))을 채택했습니다.",
+        "importance": 3,
+        "category": "탈식민화·국제사회",
+        "why": "공식 기관 자료에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 디지털도서관",
+        "source_url": "https://digitallibrary.un.org/record/206145?ln=en",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "11-16": [
+      {
+        "year": 1972,
+        "country": "🌐 유네스코",
+        "title": "세계유산협약 채택",
+        "description": "유네스코 총회에서 세계 문화유산과 자연유산의 보호를 위한 협약을 채택했습니다.",
+        "importance": 3,
+        "category": "문화·국제사회",
+        "why": "공식 기관 자료에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유네스코",
+        "source_url": "https://www.unesco.org/en/legal-affairs/convention-concerning-protection-world-cultural-and-natural-heritage",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1994,
+        "country": "🌊 국제사회",
+        "title": "유엔 해양법협약 발효",
+        "description": "해양의 이용과 자원 등에 관한 포괄적 국제법 체계인 유엔 해양법협약이 발효되었습니다.",
+        "importance": 3,
+        "category": "국제법·해양사",
+        "why": "공식 기관의 사건 날짜 및 설명을 대조해 등록했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 해양법 사무국",
+        "source_url": "https://www.un.org/depts/los/LEGISLATIONANDTREATIES/status.htm",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "11-1": [
+      {
+        "year": 1994,
+        "country": "🌐 국제연합",
+        "title": "유엔 신탁통치이사회 활동 중단",
+        "description": "유엔 신탁통치이사회가 담당 신탁통치 지역의 종료에 따라 정기적인 활동을 중단했습니다. 기구 자체가 폐지된 것은 아닙니다.",
+        "importance": 3,
+        "category": "국제사회·탈식민화",
+        "why": "공식 기관 자료에 사건 날짜가 명시되어 있습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔",
+        "source_url": "https://www.un.org/en/global-issues/decolonization",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1993,
+        "country": "🇪🇺 유럽",
+        "title": "마스트리흐트 조약 발효·EU 출범",
+        "description": "마스트리흐트 조약이 발효되며 유럽연합이 공식 출범했습니다.",
+        "importance": 3,
+        "category": "국제관계·경제",
+        "why": "유럽의 경제·정치 협력 체제가 새로운 단계로 발전했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 이사회 공식 연표",
+        "source_url": "https://www.consilium.europa.eu/en/history/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "6-21": [
+      {
+        "year": 1946,
+        "country": "🇺🇳 국제연합",
+        "title": "유엔 인권위원회 설치",
+        "description": "유엔 경제사회이사회 결의 9(II)로 인권위원회가 설치되었습니다.",
+        "importance": 2,
+        "category": "인권·국제기구",
+        "why": "공식 국제기구 기록에서 채택·설치·발효 날짜를 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "UN Digital Library",
+        "source_url": "https://digitallibrary.un.org/record/205690/files/%5EST_%5EDPI_1676-EN.pdf",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1946,
+        "country": "🇺🇳 국제연합",
+        "title": "유엔 여성지위위원회 설치",
+        "description": "유엔 경제사회이사회 결의 11(II)로 여성지위위원회가 설치되었습니다.",
+        "importance": 2,
+        "category": "여성권리·국제기구",
+        "why": "공식 국제기구 기록에서 채택·설치·발효 날짜를 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "UN Digital Library",
+        "source_url": "https://digitallibrary.un.org/record/205690/files/%5EST_%5EDPI_1676-EN.pdf",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "12-9": [
+      {
+        "year": 1948,
+        "country": "🇺🇳 국제연합",
+        "title": "집단살해죄 방지 및 처벌 협약 채택",
+        "description": "유엔 총회가 집단살해죄의 방지와 처벌에 관한 협약을 채택했습니다.",
+        "importance": 2,
+        "category": "인권·국제법",
+        "why": "공식 국제기구 기록에서 채택·설치·발효 날짜를 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "UN Digital Library",
+        "source_url": "https://digitallibrary.un.org/record/205690/files/%5EST_%5EDPI_1676-EN.pdf",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "12-2": [
+      {
+        "year": 1949,
+        "country": "🇺🇳 국제연합",
+        "title": "인신매매 및 타인 매춘 착취 금지 협약 채택",
+        "description": "유엔 총회가 인신매매 및 타인의 매춘 착취 금지에 관한 협약을 채택했습니다.",
+        "importance": 2,
+        "category": "인권·국제법",
+        "why": "공식 국제기구 기록에서 채택·설치·발효 날짜를 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "UN Digital Library",
+        "source_url": "https://digitallibrary.un.org/record/205690/files/%5EST_%5EDPI_1676-EN.pdf",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "11-2": [
+      {
+        "year": 2001,
+        "country": "🌍 세계",
+        "title": "수중문화유산 보호 협약 채택",
+        "description": "유네스코가 수중문화유산 보호를 위한 국제협약을 채택했습니다.",
+        "importance": 2,
+        "category": "문화유산·국제협약",
+        "why": "공식 국제기구 기록에서 채택·설치·발효 날짜를 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "UNESCO Conventions",
+        "source_url": "https://www.unesco.org/en/legal-affairs/standard-setting/conventions",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "10-17": [
+      {
+        "year": 2003,
+        "country": "🌍 세계",
+        "title": "무형문화유산 보호 협약 채택",
+        "description": "유네스코 총회에서 무형문화유산 보호 협약이 채택되었습니다.",
+        "importance": 2,
+        "category": "문화유산·국제협약",
+        "why": "공식 국제기구 기록에서 채택·설치·발효 날짜를 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "UNESCO Legal Affairs",
+        "source_url": "https://www.unesco.org/en/legal-affairs/convention-safeguarding-intangible-cultural-heritage",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "10-20": [
+      {
+        "year": 2005,
+        "country": "🌍 세계",
+        "title": "문화적 표현 다양성 보호·증진 협약 채택",
+        "description": "유네스코가 문화적 표현의 다양성 보호 및 증진 협약을 채택했습니다.",
+        "importance": 2,
+        "category": "문화·국제협약",
+        "why": "공식 국제기구 기록에서 채택·설치·발효 날짜를 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "UNESCO Conventions",
+        "source_url": "https://www.unesco.org/en/legal-affairs/standard-setting/conventions",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1066,
+        "country": "🇬🇧 잉글랜드",
+        "title": "헤이스팅스 전투",
+        "description": "노르망디 공 윌리엄의 군대가 잉글랜드 왕 해럴드 2세의 군대를 격파했습니다. 당시 기록의 날짜는 율리우스력 10월 14일입니다.",
+        "importance": 3,
+        "category": "중세·세계사",
+        "why": "사건의 원문 날짜를 기관 자료와 대조하고 율리우스력을 역산 그레고리력으로 변환했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "julian",
+        "original_date": "1066-10-14",
+        "date_conversion": "proleptic_gregorian_from_julian",
+        "source_name": "잉글리시 헤리티지",
+        "source_url": "https://www.english-heritage.org.uk/visit/places/1066-battle-of-hastings-abbey-and-battlefield/history-and-stories/history/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "4-20": [
+      {
+        "year": 2006,
+        "country": "🌍 세계",
+        "title": "무형문화유산 보호 협약 발효",
+        "description": "2003년 채택된 유네스코 무형문화유산 보호 협약이 발효되었습니다.",
+        "importance": 2,
+        "category": "문화유산·국제협약",
+        "why": "공식 국제기구 기록에서 채택·설치·발효 날짜를 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "UNESCO Legal Affairs",
+        "source_url": "https://www.unesco.org/en/legal-affairs/convention-safeguarding-intangible-cultural-heritage",
+        "verified": true,
+        "review_status": "source_checked"
+      },
       {
         "year": 1947,
-        "country": "🇮🇳 인도·🇵🇰 파키스탄",
-        "title": "파키스탄 독립",
-        "description": "영국령 인도가 분할되면서 파키스탄이 독립국가로 출범했습니다.",
+        "country": "🇯🇵 일본",
+        "title": "일본 참의원 첫 선거",
+        "description": "일본국 헌법 시행을 앞두고 첫 참의원 선거가 실시되었습니다.",
         "importance": 2,
-        "category": "탈식민화",
-        "why": "인도 독립과 함께 남아시아의 현대 국경과 정치질서를 형성한 중요한 사건입니다."
+        "category": "민주주의",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "일본 국립국회도서관",
+        "source_url": "https://www.ndl.go.jp/constitution/e/etc/history05.html",
+        "verified": true,
+        "review_status": "source_checked"
       }
     ],
-    "7-23": [
+    "4-18": [
       {
-        "year": 1952,
-        "country": "🇪🇬 이집트",
-        "title": "이집트 자유장교단 혁명",
-        "description": "가말 압델 나세르 등이 이끄는 자유장교단이 쿠데타를 일으켜 이집트 왕정을 무너뜨렸습니다.",
+        "year": 1955,
+        "country": "🌏 아시아·아프리카",
+        "title": "반둥 아시아·아프리카 회의 개막",
+        "description": "인도네시아 반둥에서 아시아·아프리카 29개국 대표가 회의를 시작했습니다.",
+        "importance": 3,
+        "category": "탈식민화·국제관계",
+        "why": "탈식민화 시대 아시아·아프리카 협력의 중요한 전환점입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 국제법 자료집",
+        "source_url": "https://digitallibrary.un.org/record/860963/files/1955-E.pdf#page=349",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "4-24": [
+      {
+        "year": 1955,
+        "country": "🌏 아시아·아프리카",
+        "title": "반둥 회의 폐막과 최종 공동성명",
+        "description": "반둥 회의가 최종 공동성명을 발표하며 7일간의 일정을 마쳤습니다.",
+        "importance": 3,
+        "category": "탈식민화·국제관계",
+        "why": "평화공존과 아시아·아프리카 협력을 강조했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 국제법 자료집",
+        "source_url": "https://digitallibrary.un.org/record/860963/files/1955-E.pdf#page=349",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1990,
+        "country": "🌍 국제",
+        "title": "허블 우주망원경 발사",
+        "description": "디스커버리 우주왕복선이 허블 우주망원경을 싣고 발사됐습니다.",
+        "importance": 3,
+        "category": "우주·과학",
+        "why": "공식 기관의 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "ESA",
+        "source_url": "https://www.esa.int/ga/articles/space-shuttle-timeline",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "12-16": [
+      {
+        "year": 1966,
+        "country": "🌍 국제",
+        "title": "경제적·사회적·문화적 권리에 관한 국제규약 채택",
+        "description": "유엔 총회가 경제적·사회적·문화적 권리에 관한 국제규약을 채택했습니다.",
+        "importance": 3,
+        "category": "인권·국제법",
+        "why": "교육·건강·노동 등 권리의 국제법적 기준을 마련했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 법률국",
+        "source_url": "https://legal.un.org/avl/ha/icescr/icescr.html",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1966,
+        "country": "🌍 국제",
+        "title": "시민적·정치적 권리에 관한 국제규약 채택",
+        "description": "유엔 총회가 시민적·정치적 권리에 관한 국제규약을 채택했습니다.",
+        "importance": 3,
+        "category": "인권·국제법",
+        "why": "표현·신앙·정치 참여 등 기본권을 다루는 핵심 국제조약입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 법률국",
+        "source_url": "https://legal.un.org/avl/ha/iccpr/iccpr.html",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1966,
+        "country": "🌍 국제",
+        "title": "시민적·정치적 권리규약 선택의정서 채택",
+        "description": "유엔 총회가 시민적·정치적 권리규약의 제1선택의정서를 채택했습니다.",
+        "importance": 3,
+        "category": "인권·국제법",
+        "why": "개인이 국제 인권기구에 진정을 제기할 수 있는 제도의 토대입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 조약집",
+        "source_url": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=4&mtdsg_no=IV-5&src=TREATY",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1972,
+        "country": "🇧🇩 방글라데시",
+        "title": "방글라데시 헌법 시행",
+        "description": "방글라데시 헌법이 시행되었습니다. 채택일인 11월 4일과 시행일인 12월 16일을 구분해 기록합니다.",
+        "importance": 3,
+        "category": "헌정·아시아사",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "방글라데시 법무부 헌법 원문",
+        "source_url": "https://bdlaws.minlaw.gov.bd/act-details-367.html",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "1-3": [
+      {
+        "year": 1976,
+        "country": "🌍 국제",
+        "title": "경제적·사회적·문화적 권리규약 발효",
+        "description": "경제적·사회적·문화적 권리에 관한 국제규약이 발효됐습니다.",
+        "importance": 3,
+        "category": "인권·국제법",
+        "why": "사회권을 국제조약의 의무로 규정하는 체계가 발효되었습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 조약집",
+        "source_url": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=4&mtdsg_no=IV-3&src=IND",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "3-23": [
+      {
+        "year": 1976,
+        "country": "🌍 국제",
+        "title": "시민적·정치적 권리규약 발효",
+        "description": "시민적·정치적 권리에 관한 국제규약이 발효됐습니다.",
+        "importance": 3,
+        "category": "인권·국제법",
+        "why": "국제적 자유권 보호 체계의 핵심 조약이 발효되었습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 조약집",
+        "source_url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=0800000280004bf5",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1976,
+        "country": "🌍 국제",
+        "title": "시민적·정치적 권리규약 제1선택의정서 발효",
+        "description": "시민적·정치적 권리규약 제1선택의정서가 발효됐습니다.",
+        "importance": 3,
+        "category": "인권·국제법",
+        "why": "개인 진정 절차의 국제조약상 기반이 발효되었습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 조약집",
+        "source_url": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=4&mtdsg_no=IV-5&src=TREATY",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "11-20": [
+      {
+        "year": 1989,
+        "country": "🌍 국제",
+        "title": "유엔 아동권리협약 채택",
+        "description": "유엔 총회가 아동권리협약을 채택했습니다.",
+        "importance": 3,
+        "category": "아동·인권",
+        "why": "아동을 권리의 주체로 인정하는 국제적 기준을 정립했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 디지털도서관",
+        "source_url": "https://digitallibrary.un.org/record/80135?ln=en&v=pdf",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "5-14": [
+      {
+        "year": 1954,
+        "country": "🇳🇱 네덜란드",
+        "title": "무력충돌 시 문화재 보호를 위한 헤이그협약 채택",
+        "description": "무력충돌 시 문화재를 보호하기 위한 국제협약이 헤이그에서 채택되었습니다.",
         "importance": 2,
-        "category": "탈식민화·중동",
-        "why": "중동의 반제국주의와 아랍 민족주의가 성장하는 데 큰 영향을 준 사건입니다."
+        "category": "문화유산·국제법",
+        "why": "전쟁 중 문화재 보호를 위한 국제법적 틀을 마련했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유네스코",
+        "source_url": "https://www.unesco.org/en/legal-affairs/convention-protection-cultural-property-event-armed-conflict-regulations-execution-convention",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1954,
+        "country": "🇳🇱 네덜란드",
+        "title": "헤이그 문화재 보호협약 제1의정서 채택",
+        "description": "점령지에서 문화재의 불법 반출을 방지하는 내용을 담은 제1의정서가 채택되었습니다.",
+        "importance": 2,
+        "category": "문화유산·국제법",
+        "why": "문화재의 불법 반출과 반환 문제를 국제적으로 다뤘습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유네스코",
+        "source_url": "https://www.unesco.org/en/legal-affairs/protocol-convention-protection-cultural-property-event-armed-conflict",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "8-7": [
+      {
+        "year": 1956,
+        "country": "🌐 국제",
+        "title": "헤이그 문화재 보호협약 발효",
+        "description": "1954년에 채택된 무력충돌 시 문화재 보호를 위한 헤이그협약이 발효되었습니다.",
+        "importance": 2,
+        "category": "문화유산·국제법",
+        "why": "문화재 보호를 위한 국제적 의무가 발효되었습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유네스코",
+        "source_url": "https://www.unesco.org/en/legal-affairs/convention-protection-cultural-property-event-armed-conflict-regulations-execution-convention",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1956,
+        "country": "🌐 국제",
+        "title": "헤이그 문화재 보호협약 제1의정서 발효",
+        "description": "헤이그협약 제1의정서가 발효되었습니다.",
+        "importance": 2,
+        "category": "문화유산·국제법",
+        "why": "점령지 문화재 반출 방지에 관한 국제 규범이 발효되었습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유네스코",
+        "source_url": "https://www.unesco.org/en/legal-affairs/protocol-convention-protection-cultural-property-event-armed-conflict",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "12-13": [
+      {
+        "year": 2006,
+        "country": "🌐 국제",
+        "title": "유엔 장애인권리협약 채택",
+        "description": "유엔 총회가 장애인의 권리와 존엄성을 보장하기 위한 장애인권리협약을 채택했습니다.",
+        "importance": 2,
+        "category": "인권·국제법",
+        "why": "장애인의 평등한 권리 보장을 국제 인권규범으로 명확히 했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 조약집",
+        "source_url": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=4&mtdsg_no=IV-15&src=TREATY",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2006,
+        "country": "🌐 국제",
+        "title": "유엔 장애인권리협약 선택의정서 채택",
+        "description": "유엔 총회가 장애인권리협약의 개인 진정 절차 등을 정한 선택의정서를 채택했습니다.",
+        "importance": 2,
+        "category": "인권·국제법",
+        "why": "협약 이행을 위한 국제적 진정 절차의 근거를 마련했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 조약집",
+        "source_url": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=4&mtdsg_no=IV-15-a&src=TREATY",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "3-30": [
+      {
+        "year": 2007,
+        "country": "🌐 국제",
+        "title": "장애인권리협약 서명 개방",
+        "description": "장애인권리협약과 선택의정서가 뉴욕 유엔 본부에서 서명을 위해 개방되었습니다.",
+        "importance": 2,
+        "category": "인권·국제법",
+        "why": "국가들의 협약 참여 절차가 본격화되었습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 장애인권리협약 안내",
+        "source_url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities-html",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "4-3": [
+      {
+        "year": 2008,
+        "country": "🌐 국제",
+        "title": "장애인권리협약 20번째 비준 달성",
+        "description": "장애인권리협약이 20번째 비준을 받아 발효 요건을 충족했습니다.",
+        "importance": 2,
+        "category": "인권·국제법",
+        "why": "국제 인권협약 발효의 전환점이 되었습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 장애인권리협약 연표",
+        "source_url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/timeline-of-events.html",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "5-3": [
+      {
+        "year": 2008,
+        "country": "🌐 국제",
+        "title": "유엔 장애인권리협약 발효",
+        "description": "장애인권리협약이 정식으로 발효되었습니다.",
+        "importance": 2,
+        "category": "인권·국제법",
+        "why": "장애인의 권리 보장에 관한 국제적 의무가 발효되었습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 조약집",
+        "source_url": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=4&mtdsg_no=IV-15&src=TREATY",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2008,
+        "country": "🌐 국제",
+        "title": "장애인권리협약 선택의정서 발효",
+        "description": "장애인권리협약 선택의정서가 발효되었습니다.",
+        "importance": 2,
+        "category": "인권·국제법",
+        "why": "협약 관련 개인 진정 절차가 적용될 수 있는 법적 기반이 마련되었습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 조약집",
+        "source_url": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=4&mtdsg_no=IV-15-a&src=TREATY",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1947,
+        "country": "🇯🇵 일본",
+        "title": "일본국 헌법 시행",
+        "description": "전후 일본의 새 헌법이 시행되었습니다.",
+        "importance": 2,
+        "category": "헌정사",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "일본 중의원",
+        "source_url": "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/guide/dietfun.htm",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "7-18": [
+      {
+        "year": 1947,
+        "country": "🇮🇳 인도",
+        "title": "인도 독립법 제정",
+        "description": "영국 의회가 인도 독립법을 제정하여 영국령 인도의 분할과 독립을 위한 법적 틀을 마련했습니다.",
+        "importance": 3,
+        "category": "독립·아시아사",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국무부 역사국",
+        "source_url": "https://history.state.gov/countries/india",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "8-15": [
+      {
+        "year": 1947,
+        "country": "🇮🇳 인도",
+        "title": "인도 독립",
+        "description": "영국령 인도에서 인도 자치령이 독립했습니다. 같은 날 파키스탄의 성립도 이루어진 분할 과정의 일부였습니다.",
+        "importance": 3,
+        "category": "독립·아시아사",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국무부 역사국",
+        "source_url": "https://history.state.gov/countries/india",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1945,
+        "country": "🇯🇵 일본",
+        "title": "일본의 종전 방송",
+        "description": "일본 천황의 종전 조서가 라디오로 방송되어 일본의 항복 수용이 국민에게 알려졌습니다.",
+        "importance": 2,
+        "category": "제2차 세계대전",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "일본 국립국회도서관",
+        "source_url": "https://www.ndl.go.jp/constitution/e/etc/history.html",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "3-26": [
+      {
+        "year": 1971,
+        "country": "🇧🇩 방글라데시",
+        "title": "방글라데시 독립 선언",
+        "description": "방글라데시 헌법 전문에 명시된 독립 선언일입니다. 이후 독립전쟁을 거쳐 국가가 수립되었습니다.",
+        "importance": 3,
+        "category": "독립·아시아사",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "방글라데시 법무부 헌법 원문",
+        "source_url": "https://bdlaws.minlaw.gov.bd/act-details-367.html",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1995,
+        "country": "🇪🇺 유럽",
+        "title": "솅겐 지역 국경검사 폐지 시작",
+        "description": "7개 유럽 국가 사이에서 솅겐 체계에 따른 내부 국경검사 폐지가 시작됐습니다.",
+        "importance": 2,
+        "category": "국제관계·경제",
+        "why": "유럽의 국경 없는 이동을 현실화한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 1990년대 공식 역사",
+        "source_url": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_en",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "11-4": [
+      {
+        "year": 1972,
+        "country": "🇧🇩 방글라데시",
+        "title": "방글라데시 헌법 채택",
+        "description": "방글라데시 제헌의회가 헌법을 채택했습니다. 헌법 원문은 벵골력 날짜와 대응하는 1972년 11월 4일을 함께 명시합니다.",
+        "importance": 3,
+        "category": "헌정·아시아사",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "방글라데시 법무부 헌법 원문",
+        "source_url": "https://bdlaws.minlaw.gov.bd/act-367/section-24547.html?lang=en",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1216,
+        "country": "🇬🇧 잉글랜드",
+        "title": "헨리 3세의 첫 대관식",
+        "description": "어린 헨리 3세가 글로스터에서 잉글랜드 왕으로 대관식을 치렀습니다.",
+        "importance": 2,
+        "category": "중세·정치사",
+        "why": "원문에 기재된 역사적 날짜를 확인하고, 율리우스력 날짜는 역산 그레고리력 날짜로 변환하여 달력에 배치했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "julian",
+        "original_date": "1216-10-28",
+        "date_conversion": "proleptic_gregorian_from_julian",
+        "source_name": "영국 국립문서보관소",
+        "source_url": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "11-28": [
+      {
+        "year": 1975,
+        "country": "🇹🇱 동티모르",
+        "title": "동티모르 독립 선포",
+        "description": "동티모르 독립혁명전선(FRETILIN)이 포르투갈로부터 독립을 선포했습니다. 2002년 국제적으로 인정된 독립 회복과는 구분됩니다.",
+        "importance": 3,
+        "category": "독립·동남아시아사",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "동티모르 정부 헌법",
+        "source_url": "https://timor-leste.gov.tl/?cat=37&lang=en",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "3-22": [
+      {
+        "year": 2002,
+        "country": "🇹🇱 동티모르",
+        "title": "동티모르 제헌의회 헌법 서명",
+        "description": "동티모르 제헌의회가 독립을 앞두고 헌법에 서명했습니다.",
+        "importance": 3,
+        "category": "헌정·동남아시아사",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 동티모르 임무 연표",
+        "source_url": "https://unmit.unmissions.org/en/timeline-of-un-missions-in-timor-leste",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2004,
+        "country": "🇺🇸 미국",
+        "title": "오퍼튜니티 이글 충돌구 탈출",
+        "description": "화성 탐사차 오퍼튜니티가 이글 충돌구를 벗어나 본격적인 추가 탐사에 나섰습니다.",
+        "importance": 3,
+        "category": "과학·우주",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 오퍼튜니티 임무 연표",
+        "source_url": "https://science.nasa.gov/mission/mer-opportunity/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "5-20": [
+      {
+        "year": 2002,
+        "country": "🇹🇱 동티모르",
+        "title": "동티모르 독립 회복",
+        "description": "동티모르가 유엔 과도행정에서 벗어나 독립 국가로 출범했습니다. 1975년 독립 선포와 별개로 기록합니다.",
+        "importance": 3,
+        "category": "독립·동남아시아사",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 평화유지활동 동티모르 기록",
+        "source_url": "https://peacekeeping.un.org/sites/default/files/past/unmiset/index.html",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1947,
+        "country": "🇯🇵 일본",
+        "title": "일본 국회 첫 회기 소집",
+        "description": "새 헌법 아래 일본 국회의 첫 회기가 소집되었습니다.",
+        "importance": 2,
+        "category": "헌정사",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "일본 중의원",
+        "source_url": "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/guide/dietfun.htm",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "9-27": [
+      {
+        "year": 2002,
+        "country": "🇹🇱 동티모르",
+        "title": "동티모르 유엔 가입",
+        "description": "동티모르가 국제연합의 191번째 회원국이 되었습니다.",
+        "importance": 3,
+        "category": "국제기구·동남아시아사",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 동티모르 임무 연표",
+        "source_url": "https://unmit.unmissions.org/en/timeline-of-un-missions-in-timor-leste",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "11-10": [
+      {
+        "year": 2009,
+        "country": "🇿🇦 남아프리카공화국",
+        "title": "유엔 넬슨 만델라 국제의 날 지정 결의",
+        "description": "유엔 총회가 매년 7월 18일을 넬슨 만델라 국제의 날로 지정하는 결의를 채택했습니다. 결의 채택일과 기념일을 구분했습니다.",
+        "importance": 3,
+        "category": "인권·아프리카사",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 디지털 도서관 결의 A/RES/64/13",
+        "source_url": "https://digitallibrary.un.org/record/670781",
+        "verified": true,
+        "review_status": "source_checked"
       }
     ],
     "7-26": [
       {
-        "year": 1956,
-        "country": "🇪🇬 이집트",
-        "title": "수에즈 운하 국유화",
-        "description": "이집트 대통령 나세르가 수에즈 운하의 국유화를 선언했습니다.",
+        "year": 1945,
+        "country": "🇯🇵 일본",
+        "title": "포츠담 선언 발표",
+        "description": "미국·영국·중국이 일본에 항복 조건을 제시하는 포츠담 선언을 발표했습니다.",
+        "importance": 2,
+        "category": "제2차 세계대전",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "일본 국립국회도서관",
+        "source_url": "https://www.ndl.go.jp/constitution/e/etc/history.html",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1971,
+        "country": "🇺🇸 미국",
+        "title": "아폴로 15호 발사",
+        "description": "아폴로 15호가 달 탐사 임무를 위해 발사됐습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "달 표면에서의 과학 탐사를 확대했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 아폴로 프로그램 공식 개요",
+        "source_url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-apollo-program/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "9-2": [
+      {
+        "year": 1945,
+        "country": "🇯🇵 일본",
+        "title": "일본 항복 문서 조인",
+        "description": "도쿄만의 미주리함에서 일본의 공식 항복 문서가 조인되었습니다.",
+        "importance": 2,
+        "category": "제2차 세계대전",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "일본 국립국회도서관",
+        "source_url": "https://www.ndl.go.jp/constitution/e/etc/history.html",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1990,
+        "country": "🌍 국제",
+        "title": "유엔 아동권리협약 발효",
+        "description": "1989년 채택된 유엔 아동권리협약이 국제적으로 발효됐습니다.",
         "importance": 3,
-        "category": "냉전·탈식민화",
-        "why": "수에즈 위기로 이어졌으며 유럽 제국주의 세력의 약화와 중동 민족주의의 성장을 상징했습니다."
+        "category": "인권·국제법",
+        "why": "아동의 권리를 국제조약으로 보장하는 체계가 효력을 갖게 됐습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 조약집 아동권리협약",
+        "source_url": "https://treaties.un.org/pages/viewdetails.aspx?chapter=4&clang=_en&mtdsg_no=iv-11&src=treaty",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "11-3": [
+      {
+        "year": 1946,
+        "country": "🇯🇵 일본",
+        "title": "일본국 헌법 공포",
+        "description": "일본국 헌법이 공포되었습니다. 시행은 이듬해 5월 3일이었습니다.",
+        "importance": 2,
+        "category": "헌정사",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "일본 중의원",
+        "source_url": "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/guide/dietfun.htm",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1415,
+        "country": "🇫🇷 프랑스",
+        "title": "아쟁쿠르 전투",
+        "description": "백년전쟁 중 잉글랜드의 헨리 5세가 이끄는 군대가 프랑스군을 상대로 승리했습니다. 당시 기록의 날짜는 율리우스력 10월 25일입니다.",
+        "importance": 3,
+        "category": "중세·세계사",
+        "why": "사건의 원문 날짜를 기관 자료와 대조하고 율리우스력을 역산 그레고리력으로 변환했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "julian",
+        "original_date": "1415-10-25",
+        "date_conversion": "proleptic_gregorian_from_julian",
+        "source_name": "영국 문장원",
+        "source_url": "https://www.college-of-arms.gov.uk/news-grants/news/item/119-the-battle-of-agincourt",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1957,
+        "country": "🇷🇺 소련",
+        "title": "스푸트니크 2호 발사",
+        "description": "소련이 개 라이카를 태운 스푸트니크 2호를 발사했습니다. 라이카는 귀환하지 못했습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "우주 생명과학 연구의 초기 역사와 동물 실험의 윤리적 문제를 함께 보여줍니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 우주시대 연표",
+        "source_url": "https://www.nasa.gov/history/dawn-of-the-space-age/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "1-9": [
+      {
+        "year": 1822,
+        "country": "🇧🇷 브라질",
+        "title": "브라질 디아 두 피쿠",
+        "description": "브라질의 섭정 페드루가 포르투갈로 돌아가지 않고 브라질에 남겠다고 결정했습니다.",
+        "importance": 2,
+        "category": "독립운동",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "브라질 정부 통신",
+        "source_url": "https://agenciagov.ebc.com.br/noticias/202609/conheca-a-historia-da-independencia-do-brasil",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2007,
+        "country": "🇺🇸 미국",
+        "title": "애플, 첫 아이폰 공개",
+        "description": "애플이 샌프란시스코 맥월드 행사에서 첫 아이폰을 발표했습니다. 멀티터치 기반 스마트폰 대중화의 전환점으로 평가됩니다.",
+        "importance": 3,
+        "category": "인터넷·기술",
+        "why": "공식 기관의 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "Apple Newsroom",
+        "source_url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "9-7": [
+      {
+        "year": 1822,
+        "country": "🇧🇷 브라질",
+        "title": "브라질 독립 선언의 상징적 날",
+        "description": "페드루가 이피랑가 강변에서 포르투갈과의 결별을 선언한 날로 기념됩니다. 독립은 더 긴 역사적 과정이었습니다.",
+        "importance": 2,
+        "category": "독립운동",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "브라질 정부 통신",
+        "source_url": "https://agenciagov.ebc.com.br/noticias/202609/conheca-a-historia-da-independencia-do-brasil",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "3-8": [
+      {
+        "year": 1957,
+        "country": "🇬🇭 가나",
+        "title": "가나 유엔 가입",
+        "description": "독립 직후 가나가 유엔 회원국으로 가입했습니다.",
+        "importance": 2,
+        "category": "탈식민화·외교",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "국제연합",
+        "source_url": "https://www.un.org/about-us/member-states",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "9-28": [
+      {
+        "year": 1950,
+        "country": "🇮🇩 인도네시아",
+        "title": "인도네시아 유엔 가입",
+        "description": "인도네시아가 유엔 회원국으로 가입했습니다.",
+        "importance": 2,
+        "category": "탈식민화·외교",
+        "why": "공식 기관의 날짜 기록을 근거로 확인한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "국제연합",
+        "source_url": "https://www.un.org/about-us/member-states",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "10-1": [
+      {
+        "year": 1949,
+        "country": "🇨🇳 중국",
+        "title": "중화인민공화국 중앙인민정부 수립",
+        "description": "중화인민공화국 중앙인민정부가 수립되었습니다. 유엔 조약집의 역사 설명에도 1949년 10월 1일 수립 사실이 기록되어 있습니다.",
+        "importance": 3,
+        "category": "중국 현대사",
+        "why": "공식 기관의 사건 날짜 및 설명을 대조해 등록했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 조약집",
+        "source_url": "https://treaties.un.org/pages/HistoricalInfo.aspx",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1862,
+        "country": "🇭🇹 아이티",
+        "title": "미국과 아이티 외교관계 수립",
+        "description": "미국 대표가 아이티 정부에 신임장을 제출하며 양국 외교관계가 수립되었습니다.",
+        "importance": 3,
+        "category": "독립·외교사",
+        "why": "미국 국무부 역사국의 사료 또는 국가별 외교사 연표에서 날짜를 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국무부 역사국",
+        "source_url": "https://history.state.gov/countries/haiti",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1958,
+        "country": "🇺🇸 미국",
+        "title": "NASA 공식 출범",
+        "description": "미국 항공우주국 NASA가 공식적으로 업무를 시작했습니다.",
+        "importance": 3,
+        "category": "과학·우주",
+        "why": "현대 우주 탐사와 항공우주 연구를 이끈 기관이 출범했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 우주시대 연표",
+        "source_url": "https://www.nasa.gov/history/dawn-of-the-space-age/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "10-25": [
+      {
+        "year": 1971,
+        "country": "🇨🇳 중국·🇺🇳 유엔",
+        "title": "유엔 총회 결의 2758호 채택",
+        "description": "유엔 총회가 중화인민공화국 정부 대표를 유엔에서 중국의 유일한 합법적 대표로 인정하는 결의 2758호를 채택했습니다.",
+        "importance": 3,
+        "category": "국제정치·중국 현대사",
+        "why": "공식 기관의 사건 날짜 및 설명을 대조해 등록했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 디지털도서관",
+        "source_url": "https://digitallibrary.un.org/record/192054",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "11-23": [
+      {
+        "year": 1971,
+        "country": "🇨🇳 중국·🇺🇳 유엔",
+        "title": "중화인민공화국 대표의 첫 유엔 안보리 회의 참석",
+        "description": "중화인민공화국 대표가 처음으로 유엔 안전보장이사회 회의에 참석했습니다.",
+        "importance": 3,
+        "category": "국제정치·중국 현대사",
+        "why": "공식 기관의 사건 날짜 및 설명을 대조해 등록했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 국제협력 75대 이정표",
+        "source_url": "https://www.un.org/en/whyitmatters/Why-It-Matters_75-Milestones-in-International-Cooperation.pdf",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "4-4": [
+      {
+        "year": 1990,
+        "country": "🇭🇰 홍콩",
+        "title": "홍콩특별행정구 설치 결정 채택",
+        "description": "중국 전국인민대표대회가 홍콩특별행정구를 1997년 7월 1일 설치하기로 결정했습니다.",
+        "importance": 3,
+        "category": "아시아·헌정사",
+        "why": "공식 기관의 사건 날짜 및 설명을 대조해 등록했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "홍콩 입법회 기본법 부속 문서",
+        "source_url": "https://www.legco.gov.hk/general/english/procedur/companion/chapter_15/mcp-part3-ch15-n1-e.pdf",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "7-1": [
+      {
+        "year": 1997,
+        "country": "🇭🇰 홍콩",
+        "title": "홍콩특별행정구 출범",
+        "description": "홍콩이 중국의 특별행정구로 공식 출범했습니다. 영국 통치 종료와 주권 이양에 따른 행정 체제 변화입니다.",
+        "importance": 3,
+        "category": "아시아·현대사",
+        "why": "공식 기관의 사건 날짜 및 설명을 대조해 등록했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "홍콩 정부 경제무역대표부",
+        "source_url": "https://www.hketosf.gov.hk/facts-and-figures.html",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1986,
+        "country": "🇪🇺 유럽",
+        "title": "단일유럽의정서 발효",
+        "description": "유럽공동체의 제도 개혁을 담은 단일유럽의정서가 발효됐습니다.",
+        "importance": 2,
+        "category": "국제관계·경제",
+        "why": "유럽 단일시장 추진을 위한 제도적 토대가 강화됐습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 창설 조약 공식 기록",
+        "source_url": "https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_en",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2013,
+        "country": "🇭🇷 크로아티아",
+        "title": "크로아티아 유럽연합 가입",
+        "description": "크로아티아가 유럽연합의 28번째 회원국으로 가입했습니다.",
+        "importance": 3,
+        "category": "국제관계·경제",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유럽연합 공식 역사",
+        "source_url": "https://european-union.europa.eu/principles-countries-history/history-eu/2010-19_en",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "7-28": [
+      {
+        "year": 1994,
+        "country": "🌊 국제사회",
+        "title": "해양법협약 제11부 이행협정 채택",
+        "description": "유엔 총회가 심해저 제도와 관련된 해양법협약 제11부 이행협정을 채택했습니다.",
+        "importance": 3,
+        "category": "국제법·해양사",
+        "why": "공식 기관의 사건 날짜 및 설명을 대조해 등록했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 조약집",
+        "source_url": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=21&clang=_en&mtdsg_no=XXI-6-a&src=TREATY",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1996,
+        "country": "🌊 국제사회",
+        "title": "해양법협약 제11부 이행협정 정식 발효",
+        "description": "해양법협약 제11부 이행협정이 잠정 적용 단계를 거쳐 정식 발효되었습니다.",
+        "importance": 3,
+        "category": "국제법·해양사",
+        "why": "공식 기관의 사건 날짜 및 설명을 대조해 등록했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유엔 조약집",
+        "source_url": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=21&clang=_en&mtdsg_no=XXI-6-a&src=TREATY",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "12-18": [
+      {
+        "year": 1956,
+        "country": "🇯🇵 일본",
+        "title": "일본 유엔 가입",
+        "description": "일본 유엔 가입이(가) 이루어졌습니다. 유엔 회원국 명부의 공식 가입 날짜를 기준으로 기록했습니다.",
+        "importance": 2,
+        "category": "국제관계·현대사",
+        "why": "유엔 가입은 해당 국가가 국제연합 회원국으로 참여하게 된 시점을 보여줍니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "국제연합(UN) 회원국 공식 명부",
+        "source_url": "https://www.un.org/en/about-us/member-states",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "9-18": [
+      {
+        "year": 1973,
+        "country": "🇩🇪 독일",
+        "title": "동독과 서독 유엔 가입",
+        "description": "동독과 서독 유엔 가입이(가) 이루어졌습니다. 유엔 회원국 명부의 공식 가입 날짜를 기준으로 기록했습니다.",
+        "importance": 2,
+        "category": "국제관계·현대사",
+        "why": "유엔 가입은 해당 국가가 국제연합 회원국으로 참여하게 된 시점을 보여줍니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "국제연합(UN) 회원국 공식 명부",
+        "source_url": "https://www.un.org/en/about-us/member-states",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2014,
+        "country": "🏴 스코틀랜드",
+        "title": "스코틀랜드 독립 국민투표",
+        "description": "스코틀랜드 독립 여부를 묻는 국민투표에서 독립 반대가 다수를 차지했습니다.",
+        "importance": 3,
+        "category": "정치·선거",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 법률 공식 해설 연표",
+        "source_url": "https://op.europa.eu/webpub/com/abc-of-eu-law/en/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "9-20": [
+      {
+        "year": 1977,
+        "country": "🇻🇳 베트남",
+        "title": "베트남 유엔 가입",
+        "description": "베트남 유엔 가입이(가) 이루어졌습니다. 유엔 회원국 명부의 공식 가입 날짜를 기준으로 기록했습니다.",
+        "importance": 2,
+        "category": "국제관계·현대사",
+        "why": "유엔 가입은 해당 국가가 국제연합 회원국으로 참여하게 된 시점을 보여줍니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "국제연합(UN) 회원국 공식 명부",
+        "source_url": "https://www.un.org/en/about-us/member-states",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "4-23": [
+      {
+        "year": 1990,
+        "country": "🇳🇦 나미비아",
+        "title": "나미비아 유엔 가입",
+        "description": "나미비아 유엔 가입이(가) 이루어졌습니다. 유엔 회원국 명부의 공식 가입 날짜를 기준으로 기록했습니다.",
+        "importance": 2,
+        "category": "국제관계·현대사",
+        "why": "유엔 가입은 해당 국가가 국제연합 회원국으로 참여하게 된 시점을 보여줍니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "국제연합(UN) 회원국 공식 명부",
+        "source_url": "https://www.un.org/en/about-us/member-states",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "7-14": [
+      {
+        "year": 2011,
+        "country": "🇸🇸 남수단",
+        "title": "남수단 유엔 가입",
+        "description": "남수단 유엔 가입이(가) 이루어졌습니다. 유엔 회원국 명부의 공식 가입 날짜를 기준으로 기록했습니다.",
+        "importance": 2,
+        "category": "국제관계·현대사",
+        "why": "유엔 가입은 해당 국가가 국제연합 회원국으로 참여하게 된 시점을 보여줍니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "국제연합(UN) 회원국 공식 명부",
+        "source_url": "https://www.un.org/en/about-us/member-states",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "9-10": [
+      {
+        "year": 2002,
+        "country": "🇨🇭 스위스",
+        "title": "스위스 유엔 가입",
+        "description": "스위스 유엔 가입이(가) 이루어졌습니다. 유엔 회원국 명부의 공식 가입 날짜를 기준으로 기록했습니다.",
+        "importance": 2,
+        "category": "국제관계·현대사",
+        "why": "유엔 가입은 해당 국가가 국제연합 회원국으로 참여하게 된 시점을 보여줍니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "국제연합(UN) 회원국 공식 명부",
+        "source_url": "https://www.un.org/en/about-us/member-states",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "6-28": [
+      {
+        "year": 2006,
+        "country": "🇲🇪 몬테네그로",
+        "title": "몬테네그로 유엔 가입",
+        "description": "몬테네그로 유엔 가입이(가) 이루어졌습니다. 유엔 회원국 명부의 공식 가입 날짜를 기준으로 기록했습니다.",
+        "importance": 2,
+        "category": "국제관계·현대사",
+        "why": "유엔 가입은 해당 국가가 국제연합 회원국으로 참여하게 된 시점을 보여줍니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "국제연합(UN) 회원국 공식 명부",
+        "source_url": "https://www.un.org/en/about-us/member-states",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "9-16": [
+      {
+        "year": 1975,
+        "country": "🇲🇿 모잠비크",
+        "title": "모잠비크 유엔 가입",
+        "description": "모잠비크 유엔 가입이(가) 이루어졌습니다. 유엔 회원국 명부의 공식 가입 날짜를 기준으로 기록했습니다.",
+        "importance": 2,
+        "category": "국제관계·현대사",
+        "why": "유엔 가입은 해당 국가가 국제연합 회원국으로 참여하게 된 시점을 보여줍니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "국제연합(UN) 회원국 공식 명부",
+        "source_url": "https://www.un.org/en/about-us/member-states",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "12-1": [
+      {
+        "year": 1976,
+        "country": "🇦🇴 앙골라",
+        "title": "앙골라 유엔 가입",
+        "description": "앙골라 유엔 가입이(가) 이루어졌습니다. 유엔 회원국 명부의 공식 가입 날짜를 기준으로 기록했습니다.",
+        "importance": 2,
+        "category": "국제관계·현대사",
+        "why": "유엔 가입은 해당 국가가 국제연합 회원국으로 참여하게 된 시점을 보여줍니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "국제연합(UN) 회원국 공식 명부",
+        "source_url": "https://www.un.org/en/about-us/member-states",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2009,
+        "country": "🇪🇺 유럽",
+        "title": "리스본 조약 발효",
+        "description": "EU의 제도와 의사결정 체계를 개편한 리스본 조약이 발효됐습니다.",
+        "importance": 2,
+        "category": "국제관계·경제",
+        "why": "현대 유럽연합의 제도적 운영 체계를 형성했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 이사회 조약사",
+        "source_url": "https://www.consilium.europa.eu/en/policies/how-eu-treaties-shaped-the-council-of-the-eu-and-the-european-council/",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2019,
+        "country": "🇪🇺 유럽",
+        "title": "샤를 미셸 유럽이사회 상임의장 취임",
+        "description": "샤를 미셸이 도날트 투스크의 뒤를 이어 유럽이사회 상임의장에 취임했습니다.",
+        "importance": 2,
+        "category": "정치·국제관계",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 이사회 역사 연표",
+        "source_url": "https://www.consilium.europa.eu/en/history/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "6-7": [
+      {
+        "year": 1776,
+        "country": "🇺🇸 미국",
+        "title": "미국 독립 결의안 최초 제안",
+        "description": "리처드 헨리 리가 대륙회의에서 영국으로부터 독립할 것을 제안하는 결의안을 제출했습니다.",
+        "importance": 3,
+        "category": "독립·헌정사",
+        "why": "미국 국립문서기록관리청의 공식 역사 연표 또는 원문 기록에서 날짜를 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국립문서기록관리청",
+        "source_url": "https://www.archives.gov/founding-docs/timeline",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1453,
+        "country": "🇹🇷 오스만 제국",
+        "title": "콘스탄티노폴리스 함락",
+        "description": "메흐메트 2세가 이끄는 오스만군이 콘스탄티노폴리스를 함락하여 비잔티움 제국이 종말을 맞았습니다. 당시 기록의 날짜는 율리우스력 5월 29일입니다.",
+        "importance": 3,
+        "category": "중세·세계사",
+        "why": "사건의 원문 날짜를 기관 자료와 대조하고 율리우스력을 역산 그레고리력으로 변환했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "julian",
+        "original_date": "1453-05-29",
+        "date_conversion": "proleptic_gregorian_from_julian",
+        "source_name": "영국도서관",
+        "source_url": "https://www.bl.uk/stories/blogs/posts/the-last-day-of-constantinople",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "6-11": [
+      {
+        "year": 1776,
+        "country": "🇺🇸 미국",
+        "title": "미국 독립선언문 초안 작성 위원회 구성",
+        "description": "대륙회의가 독립선언문의 작성 이유를 설명할 5인 위원회를 임명했습니다.",
+        "importance": 3,
+        "category": "독립·헌정사",
+        "why": "미국 국립문서기록관리청의 공식 역사 연표 또는 원문 기록에서 날짜를 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국립문서기록관리청",
+        "source_url": "https://www.archives.gov/founding-docs/timeline",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "7-5": [
+      {
+        "year": 1776,
+        "country": "🇺🇸 미국",
+        "title": "미국 독립선언문 인쇄본 배포 시작",
+        "description": "독립선언문 채택 다음 날, 던랩 인쇄본이 각 의회와 군 지휘관 등에게 전달되기 시작했습니다.",
+        "importance": 3,
+        "category": "독립·헌정사",
+        "why": "미국 국립문서기록관리청의 공식 역사 연표 또는 원문 기록에서 날짜를 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국립문서기록관리청",
+        "source_url": "https://www.archives.gov/founding-docs/timeline",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "7-19": [
+      {
+        "year": 1776,
+        "country": "🇺🇸 미국",
+        "title": "미국 독립선언문 양피지 정서 결정",
+        "description": "대륙회의가 독립선언문을 공식 제목으로 양피지에 정서하도록 결의했습니다.",
+        "importance": 3,
+        "category": "독립·헌정사",
+        "why": "미국 국립문서기록관리청의 공식 역사 연표 또는 원문 기록에서 날짜를 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국립문서기록관리청",
+        "source_url": "https://www.archives.gov/founding-docs/timeline",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "11-15": [
+      {
+        "year": 1777,
+        "country": "🇺🇸 미국",
+        "title": "미국 연합규약 대륙회의 채택",
+        "description": "대륙회의가 미국 최초의 헌정 체제 문서인 연합규약을 채택했습니다. 비준 완료와 발효는 이후의 일입니다.",
+        "importance": 3,
+        "category": "독립·헌정사",
+        "why": "미국 국립문서기록관리청의 공식 역사 연표 또는 원문 기록에서 날짜를 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국립문서기록관리청",
+        "source_url": "https://www.archives.gov/milestone-documents/articles-of-confederation",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "2-27": [
+      {
+        "year": 1844,
+        "country": "🇩🇴 도미니카공화국",
+        "title": "도미니카공화국 독립 선언",
+        "description": "도미니카 지도자들이 아이티의 통치에서 벗어나 독립을 선언했습니다.",
+        "importance": 3,
+        "category": "독립·외교사",
+        "why": "미국 국무부 역사국의 사료 또는 국가별 외교사 연표에서 날짜를 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국무부 역사국",
+        "source_url": "https://history.state.gov/historicaldocuments/frus1906p1/d501",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "7-12": [
+      {
+        "year": 1862,
+        "country": "🇭🇹 아이티",
+        "title": "미국, 아이티 독립 공식 승인",
+        "description": "미국이 아이티의 독립을 공식 승인했습니다. 아이티의 독립 선언은 1804년이었습니다.",
+        "importance": 3,
+        "category": "독립·외교사",
+        "why": "미국 국무부 역사국의 사료 또는 국가별 외교사 연표에서 날짜를 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국무부 역사국",
+        "source_url": "https://history.state.gov/countries/haiti",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "12-12": [
+      {
+        "year": 1822,
+        "country": "🇲🇽 멕시코",
+        "title": "미국, 멕시코 독립 공식 승인",
+        "description": "미국 대통령이 멕시코 외교사절을 접견하며 멕시코 독립을 공식 승인했습니다.",
+        "importance": 3,
+        "category": "독립·외교사",
+        "why": "미국 국무부 역사국의 사료 또는 국가별 외교사 연표에서 날짜를 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국무부 역사국",
+        "source_url": "https://history.state.gov/countries/mexico",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2015,
+        "country": "🌍 세계",
+        "title": "파리기후협정 채택",
+        "description": "파리에서 열린 기후변화협약 당사국총회에서 지구 온난화 대응을 위한 파리협정이 채택됐습니다.",
+        "importance": 3,
+        "category": "환경·기후",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유럽연합 공식 역사",
+        "source_url": "https://european-union.europa.eu/principles-countries-history/history-eu/2010-19_en",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "6-1": [
+      {
+        "year": 1825,
+        "country": "🇲🇽 멕시코",
+        "title": "멕시코 주재 미국 공사관 설치",
+        "description": "미국 외교사절 조엘 로버츠 포인셋이 멕시코 대통령에게 신임장을 제출했습니다.",
+        "importance": 3,
+        "category": "독립·외교사",
+        "why": "미국 국무부 역사국의 사료 또는 국가별 외교사 연표에서 날짜를 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국무부 역사국",
+        "source_url": "https://history.state.gov/countries/mexico",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "2-2": [
+      {
+        "year": 1848,
+        "country": "🇲🇽 멕시코",
+        "title": "과달루페 이달고 조약 체결",
+        "description": "미국과 멕시코가 전쟁을 끝내는 과달루페 이달고 조약에 서명했습니다.",
+        "importance": 3,
+        "category": "독립·외교사",
+        "why": "미국 국무부 역사국의 사료 또는 국가별 외교사 연표에서 날짜를 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국무부 역사국",
+        "source_url": "https://history.state.gov/countries/mexico",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "2-12": [
+      {
+        "year": 1818,
+        "country": "🇨🇱 칠레",
+        "title": "칠레 독립 선언",
+        "description": "칠레의 독립 선언이 발표되었습니다. 이후에도 독립전쟁은 계속되었습니다.",
+        "importance": 3,
+        "category": "독립·외교사",
+        "why": "미국 국무부 역사국의 사료 또는 국가별 외교사 연표에서 날짜를 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국무부 역사 문서",
+        "source_url": "https://history.state.gov/historicaldocuments/frus1865p1/d353",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "9-15": [
+      {
+        "year": 1821,
+        "country": "🇬🇹 과테말라",
+        "title": "과테말라의 스페인으로부터 독립 선언",
+        "description": "과테말라에서 스페인으로부터의 독립을 선언했습니다. 이후 중미의 정치적 재편이 이어졌습니다.",
+        "importance": 3,
+        "category": "독립·외교사",
+        "why": "미국 국무부 역사국의 사료 또는 국가별 외교사 연표에서 날짜를 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "미국 국무부 역사 문서",
+        "source_url": "https://history.state.gov/historicaldocuments/frus1865p1/d353",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "5-24": [
+      {
+        "year": 1215,
+        "country": "🇬🇧 잉글랜드",
+        "title": "반란 귀족 세력의 런던 장악",
+        "description": "반란에 참여한 잉글랜드 귀족들이 런던을 장악하며 존 왕과의 협상에서 우위를 확보했습니다.",
+        "importance": 2,
+        "category": "중세·정치사",
+        "why": "원문에 기재된 역사적 날짜를 확인하고, 율리우스력 날짜는 역산 그레고리력 날짜로 변환하여 달력에 배치했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "julian",
+        "original_date": "1215-05-17",
+        "date_conversion": "proleptic_gregorian_from_julian",
+        "source_name": "영국 국립문서보관소",
+        "source_url": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "6-17": [
+      {
+        "year": 1215,
+        "country": "🇬🇧 잉글랜드",
+        "title": "존 왕과 반란 귀족의 러니미드 협상",
+        "description": "잉글랜드 존 왕이 러니미드에서 반란 귀족 지도자들과 협상을 시작했습니다.",
+        "importance": 2,
+        "category": "중세·정치사",
+        "why": "원문에 기재된 역사적 날짜를 확인하고, 율리우스력 날짜는 역산 그레고리력 날짜로 변환하여 달력에 배치했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "julian",
+        "original_date": "1215-06-10",
+        "date_conversion": "proleptic_gregorian_from_julian",
+        "source_name": "영국 국립문서보관소",
+        "source_url": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "6-22": [
+      {
+        "year": 1215,
+        "country": "🇬🇧 잉글랜드",
+        "title": "마그나 카르타 승인",
+        "description": "잉글랜드 존 왕이 러니미드에서 마그나 카르타에 인장을 찍어 그 조항을 수용했습니다. 당시의 날짜는 율리우스력 6월 15일입니다.",
+        "importance": 3,
+        "category": "중세·정치사",
+        "why": "원문에 기재된 역사적 날짜를 확인하고, 율리우스력 날짜는 역산 그레고리력 날짜로 변환하여 달력에 배치했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "julian",
+        "original_date": "1215-06-15",
+        "date_conversion": "proleptic_gregorian_from_julian",
+        "source_name": "영국 국립문서보관소",
+        "source_url": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "8-31": [
+      {
+        "year": 1215,
+        "country": "🇬🇧 잉글랜드",
+        "title": "교황의 마그나 카르타 무효 선언",
+        "description": "교황 인노첸시오 3세가 마그나 카르타를 무효화하는 교황 문서를 발행했습니다.",
+        "importance": 2,
+        "category": "중세·정치사",
+        "why": "원문에 기재된 역사적 날짜를 확인하고, 율리우스력 날짜는 역산 그레고리력 날짜로 변환하여 달력에 배치했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "julian",
+        "original_date": "1215-08-24",
+        "date_conversion": "proleptic_gregorian_from_julian",
+        "source_name": "영국 국립문서보관소",
+        "source_url": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "11-19": [
+      {
+        "year": 1216,
+        "country": "🇬🇧 잉글랜드",
+        "title": "헨리 3세 명의의 마그나 카르타 재발행",
+        "description": "헨리 3세의 왕실 정부가 마그나 카르타를 수정해 다시 발행했습니다.",
+        "importance": 2,
+        "category": "중세·정치사",
+        "why": "원문에 기재된 역사적 날짜를 확인하고, 율리우스력 날짜는 역산 그레고리력 날짜로 변환하여 달력에 배치했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "julian",
+        "original_date": "1216-11-12",
+        "date_conversion": "proleptic_gregorian_from_julian",
+        "source_name": "영국 국립문서보관소",
+        "source_url": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "5-27": [
+      {
+        "year": 1217,
+        "country": "🇬🇧 잉글랜드",
+        "title": "제2차 링컨 전투",
+        "description": "잉글랜드 왕당파가 링컨에서 프랑스 루이 왕자와 반란 귀족 연합군을 격파했습니다.",
+        "importance": 2,
+        "category": "중세·정치사",
+        "why": "원문에 기재된 역사적 날짜를 확인하고, 율리우스력 날짜는 역산 그레고리력 날짜로 변환하여 달력에 배치했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "julian",
+        "original_date": "1217-05-20",
+        "date_conversion": "proleptic_gregorian_from_julian",
+        "source_name": "예일대학교 경제성장센터",
+        "source_url": "https://egc.yale.edu/sites/default/files/2023-11/MagnaCarta_30.pdf",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "10-15": [
+      {
+        "year": 1582,
+        "country": "🌍 유럽",
+        "title": "그레고리력 도입 첫날",
+        "description": "교황령 등 일부 유럽 지역에서 1582년 10월 4일(율리우스력) 다음 날을 10월 15일(그레고리력)로 정해 새 달력을 시행했습니다. 모든 나라가 동시에 전환한 것은 아닙니다.",
+        "importance": 3,
+        "category": "과학·달력사",
+        "why": "기관 자료의 날짜 및 달력 개혁 설명을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "original_date": "1582-10-15",
+        "date_conversion": "none",
+        "source_name": "미국 해군천문대",
+        "source_url": "https://aa.usno.navy.mil/data/JulianDate",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "9-14": [
+      {
+        "year": 1752,
+        "country": "🇬🇧 영국",
+        "title": "영국의 그레고리력 전환",
+        "description": "영국과 그 지배 지역에서는 1752년 9월 2일(율리우스력) 다음 날을 9월 14일(그레고리력)로 정해 날짜 체계를 전환했습니다.",
+        "importance": 2,
+        "category": "과학·달력사",
+        "why": "기관 자료의 날짜 및 달력 개혁 설명을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "original_date": "1752-09-14",
+        "date_conversion": "none",
+        "source_name": "노팅엄대학교",
+        "source_url": "https://www.nottingham.ac.uk/manuscriptsandspecialcollections/researchguidance/datingdocuments/juliangregorian.aspx",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "12-29": [
+      {
+        "year": 800,
+        "country": "🇫🇷 프랑크 왕국",
+        "title": "샤를마뉴의 로마 황제 대관식",
+        "description": "교황 레오 3세가 로마에서 프랑크 왕 샤를마뉴에게 황제의 관을 씌웠습니다. 당시 기록의 날짜는 율리우스력 12월 25일입니다.",
+        "importance": 3,
+        "category": "중세·세계사",
+        "why": "사건의 원문 날짜를 기관 자료와 대조하고 율리우스력을 역산 그레고리력으로 변환했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "julian",
+        "original_date": "0800-12-25",
+        "date_conversion": "proleptic_gregorian_from_julian",
+        "source_name": "독일 역사박물관",
+        "source_url": "https://www.deutschlandmuseum.de/en/history/calendar/800-12-25-coronation-of-charlemagne/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "12-31": [
+      {
+        "year": 1066,
+        "country": "🇬🇧 잉글랜드",
+        "title": "윌리엄 1세의 잉글랜드 왕 대관식",
+        "description": "헤이스팅스 전투에서 승리한 노르망디 공 윌리엄이 잉글랜드 왕으로 대관했습니다. 당시 기록의 날짜는 율리우스력 12월 25일입니다.",
+        "importance": 3,
+        "category": "중세·세계사",
+        "why": "사건의 원문 날짜를 기관 자료와 대조하고 율리우스력을 역산 그레고리력으로 변환했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "julian",
+        "original_date": "1066-12-25",
+        "date_conversion": "proleptic_gregorian_from_julian",
+        "source_name": "바이외 박물관",
+        "source_url": "https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/discover-the-bayeux-tapestry/the_battle_of_hastings/",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2020,
+        "country": "🌍 국제",
+        "title": "WHO, 코로나19 백신 첫 긴급사용목록 등재",
+        "description": "세계보건기구가 화이자·바이오엔테크의 코로나19 백신을 처음으로 긴급사용목록에 등재했습니다.",
+        "importance": 3,
+        "category": "보건·과학",
+        "why": "공식 기관의 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "WHO",
+        "source_url": "https://www.who.int/news/item/31-12-2020-who-issues-its-first-emergency-use-validation-for-a-covid-19-vaccine-and-emphasizes-need-for-equitable-global-access",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "4-30": [
+      {
+        "year": 1993,
+        "country": "🌍 국제",
+        "title": "월드와이드웹 소프트웨어 공개",
+        "description": "유럽입자물리연구소(CERN)가 월드와이드웹 소프트웨어를 공개 영역에 제공했습니다. 웹의 확산에 중요한 전환점이 됐습니다.",
+        "importance": 3,
+        "category": "인터넷·기술",
+        "why": "공식 기관의 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "CERN",
+        "source_url": "https://home.cern/science/computing/the-birth-of-the-web/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "4-12": [
+      {
+        "year": 1981,
+        "country": "🇺🇸 미국",
+        "title": "최초의 우주왕복선 컬럼비아호 발사",
+        "description": "미국의 우주왕복선 컬럼비아호가 STS-1 임무로 첫 궤도 비행에 나섰습니다.",
+        "importance": 3,
+        "category": "우주·과학",
+        "why": "공식 기관의 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA",
+        "source_url": "https://www.nasa.gov/mission/sts-1/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "1-28": [
+      {
+        "year": 1986,
+        "country": "🇺🇸 미국",
+        "title": "우주왕복선 챌린저호 사고",
+        "description": "챌린저호가 발사 73초 뒤 공중 분해되어 승무원 7명이 숨졌습니다.",
+        "importance": 3,
+        "category": "우주·과학",
+        "why": "공식 기관의 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "ESA",
+        "source_url": "https://www.esa.int/ga/articles/space-shuttle-timeline",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "12-4": [
+      {
+        "year": 1998,
+        "country": "🌍 국제",
+        "title": "국제우주정거장 최초 우주왕복선 임무",
+        "description": "엔데버호가 국제우주정거장을 향한 첫 우주왕복선 임무로 발사됐습니다.",
+        "importance": 3,
+        "category": "우주·과학",
+        "why": "공식 기관의 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "ESA",
+        "source_url": "https://www.esa.int/ga/articles/space-shuttle-timeline",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "9-29": [
+      {
+        "year": 1988,
+        "country": "🇺🇸 미국",
+        "title": "챌린저 사고 후 우주왕복선 비행 재개",
+        "description": "디스커버리호가 챌린저 사고 이후 처음으로 우주왕복선 비행을 재개했습니다.",
+        "importance": 3,
+        "category": "우주·과학",
+        "why": "공식 기관의 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "ESA",
+        "source_url": "https://www.esa.int/ga/articles/space-shuttle-timeline",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "5-4": [
+      {
+        "year": 1989,
+        "country": "🇺🇸 미국",
+        "title": "금성 탐사선 마젤란 발사",
+        "description": "미국의 금성 탐사선 마젤란이 우주왕복선 아틀란티스호에 실려 발사됐습니다.",
+        "importance": 3,
+        "category": "우주·과학",
+        "why": "공식 기관의 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "ESA",
+        "source_url": "https://www.esa.int/ga/articles/space-shuttle-timeline",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "11-11": [
+      {
+        "year": 1982,
+        "country": "🇺🇸 미국",
+        "title": "우주왕복선 첫 실용 임무 STS-5",
+        "description": "컬럼비아호가 첫 실용 우주왕복선 임무 STS-5를 시작했습니다.",
+        "importance": 3,
+        "category": "우주·과학",
+        "why": "공식 기관의 사건 날짜와 내용을 확인했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "ESA",
+        "source_url": "https://www.esa.int/ga/articles/space-shuttle-timeline",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "10-4": [
+      {
+        "year": 1957,
+        "country": "🇷🇺 소련",
+        "title": "스푸트니크 1호 발사",
+        "description": "소련이 세계 최초의 인공위성 스푸트니크 1호를 궤도에 올렸습니다.",
+        "importance": 3,
+        "category": "과학·우주",
+        "why": "인류가 인공위성을 지구 궤도에 올린 우주시대의 출발점입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 우주시대 연표",
+        "source_url": "https://www.nasa.gov/history/dawn-of-the-space-age/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "1-31": [
+      {
+        "year": 1958,
+        "country": "🇺🇸 미국",
+        "title": "미국 최초 인공위성 익스플로러 1호 발사",
+        "description": "미국이 첫 인공위성 익스플로러 1호를 발사했습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "미국 우주개발의 시작과 밴앨런 방사선대 발견으로 이어진 임무입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 우주시대 연표",
+        "source_url": "https://www.nasa.gov/history/dawn-of-the-space-age/",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 2020,
+        "country": "🇬🇧 영국",
+        "title": "영국 유럽연합 공식 탈퇴",
+        "description": "영국이 유럽연합 회원국 지위를 공식적으로 종료했습니다. 전환기간은 같은 해 말까지 이어졌습니다.",
+        "importance": 3,
+        "category": "정치·국제관계",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 이사회 역사 연표",
+        "source_url": "https://www.consilium.europa.eu/en/history/",
+        "verified": true,
+        "review_status": "source_checked"
+      },
+      {
+        "year": 1971,
+        "country": "🇺🇸 미국",
+        "title": "아폴로 14호 발사",
+        "description": "아폴로 14호가 달 탐사 임무를 위해 발사됐습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "아폴로 13호 사고 이후 유인 달 탐사가 재개됐습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 아폴로 프로그램 공식 개요",
+        "source_url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-apollo-program/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "3-17": [
+      {
+        "year": 1958,
+        "country": "🇺🇸 미국",
+        "title": "뱅가드 1호 궤도 진입",
+        "description": "미국의 뱅가드 1호 위성이 지구 궤도 진입에 성공했습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "초기 위성으로 지구 형태 측정과 우주환경 관측에 기여했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 우주시대 연표",
+        "source_url": "https://www.nasa.gov/history/dawn-of-the-space-age/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "7-29": [
+      {
+        "year": 1958,
+        "country": "🇺🇸 미국",
+        "title": "미국 항공우주법 서명",
+        "description": "아이젠하워 미국 대통령이 1958년 국가항공우주법에 서명했습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "NASA 설립의 법적 기반을 마련한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 우주시대 연표",
+        "source_url": "https://www.nasa.gov/history/dawn-of-the-space-age/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "11-9": [
+      {
+        "year": 1989,
+        "country": "🇩🇪 독일",
+        "title": "베를린 장벽 개방",
+        "description": "동독의 여행 규정 발표 이후 베를린 장벽의 국경 통과 지점이 열렸습니다.",
+        "importance": 3,
+        "category": "정치·현대사",
+        "why": "냉전 체제 붕괴를 상징하는 세계사적 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 유럽 통합 역사 연표",
+        "source_url": "https://www.eeas.europa.eu/sites/default/files/europe_in_12_lessons_eng.pdf",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "10-3": [
+      {
+        "year": 1990,
+        "country": "🇩🇪 독일",
+        "title": "독일 재통일",
+        "description": "동독 지역이 독일연방공화국에 편입되며 독일이 재통일됐습니다.",
+        "importance": 3,
+        "category": "정치·현대사",
+        "why": "유럽 냉전 질서가 재편되는 결정적인 전환점이었습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 통합 역사 연표",
+        "source_url": "https://europa.eu/abc/12lessons/key_dates_en.htm",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "2-7": [
+      {
+        "year": 1992,
+        "country": "🇪🇺 유럽",
+        "title": "마스트리흐트 조약 서명",
+        "description": "유럽 국가들이 네덜란드 마스트리흐트에서 유럽연합 조약에 서명했습니다.",
+        "importance": 2,
+        "category": "국제관계·경제",
+        "why": "유럽연합 창설과 유로화 도입의 제도적 토대가 됐습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 창설 조약 공식 기록",
+        "source_url": "https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_en",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "10-2": [
+      {
+        "year": 1997,
+        "country": "🇪🇺 유럽",
+        "title": "암스테르담 조약 서명",
+        "description": "EU 회원국들이 암스테르담 조약에 서명했습니다.",
+        "importance": 2,
+        "category": "국제관계·경제",
+        "why": "EU의 제도와 협력 영역을 확대하기 위한 조약입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 창설 조약 공식 기록",
+        "source_url": "https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_en",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "5-1": [
+      {
+        "year": 1999,
+        "country": "🇪🇺 유럽",
+        "title": "암스테르담 조약 발효",
+        "description": "암스테르담 조약이 발효됐습니다.",
+        "importance": 2,
+        "category": "국제관계·경제",
+        "why": "유럽연합의 자유·안보·사법 분야 협력이 강화됐습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 창설 조약 공식 기록",
+        "source_url": "https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_en",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "2-1": [
+      {
+        "year": 2003,
+        "country": "🇪🇺 유럽",
+        "title": "니스 조약 발효",
+        "description": "EU 기관 개혁을 위한 니스 조약이 발효됐습니다.",
+        "importance": 2,
+        "category": "국제관계·경제",
+        "why": "유럽연합의 대규모 확대에 대비한 제도 개편이었습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 창설 조약 공식 기록",
+        "source_url": "https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_en",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "6-23": [
+      {
+        "year": 2016,
+        "country": "🇬🇧 영국",
+        "title": "영국 브렉시트 국민투표",
+        "description": "영국의 유럽연합 탈퇴 여부를 묻는 국민투표에서 탈퇴 찬성이 다수를 차지했습니다. 실제 탈퇴는 2020년에 이루어졌습니다.",
+        "importance": 3,
+        "category": "정치·국제관계",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "유럽연합 공식 역사",
+        "source_url": "https://european-union.europa.eu/principles-countries-history/history-eu/2010-19_en",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "3-29": [
+      {
+        "year": 2017,
+        "country": "🇬🇧 영국",
+        "title": "영국 EU 탈퇴 의사 공식 통보",
+        "description": "영국 정부가 유럽연합조약 제50조에 따른 탈퇴 의사를 유럽이사회에 공식 통보했습니다.",
+        "importance": 3,
+        "category": "정치·국제관계",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 이사회 브렉시트 공식 자료",
+        "source_url": "https://www.consilium.europa.eu/en/policies/the-eu-uk-withdrawal-agreement/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "6-19": [
+      {
+        "year": 2017,
+        "country": "🇪🇺 유럽",
+        "title": "영국과 EU 탈퇴 협상 개시",
+        "description": "영국과 유럽연합이 브렉시트 탈퇴 조건을 둘러싼 공식 협상을 시작했습니다.",
+        "importance": 3,
+        "category": "정치·국제관계",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 이사회 브렉시트 공식 자료",
+        "source_url": "https://www.consilium.europa.eu/en/policies/the-eu-uk-withdrawal-agreement/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "12-24": [
+      {
+        "year": 2020,
+        "country": "🇪🇺 유럽",
+        "title": "영국·EU 무역협력협정 합의",
+        "description": "영국과 유럽연합이 탈퇴 이후 양측 관계를 규율할 무역협력협정에 합의했습니다.",
+        "importance": 3,
+        "category": "경제·국제관계",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 법률 포털 브렉시트 연표",
+        "source_url": "https://eur-lex.europa.eu/content/news/Brexit-UK-withdrawal-from-the-eu.html?locale=en",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "3-24": [
+      {
+        "year": 2022,
+        "country": "🇪🇺 유럽",
+        "title": "샤를 미셸 유럽이사회 의장 재선",
+        "description": "샤를 미셸이 유럽이사회 상임의장 두 번째 임기로 재선됐습니다.",
+        "importance": 2,
+        "category": "정치·국제관계",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 이사회 역사 연표",
+        "source_url": "https://www.consilium.europa.eu/en/history/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "12-5": [
+      {
+        "year": 2022,
+        "country": "🇪🇺 유럽",
+        "title": "파스칼 도노후 유로그룹 의장 재선",
+        "description": "유로그룹이 파스칼 도노후를 두 번째 임기 의장으로 재선했습니다.",
+        "importance": 2,
+        "category": "경제·금융",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "EU 이사회 역사 연표",
+        "source_url": "https://www.consilium.europa.eu/en/history/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "7-7": [
+      {
+        "year": 2003,
+        "country": "🇺🇸 미국",
+        "title": "화성 탐사차 오퍼튜니티 발사",
+        "description": "NASA의 화성 탐사차 오퍼튜니티가 케이프커내버럴에서 발사됐습니다.",
+        "importance": 3,
+        "category": "과학·우주",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 오퍼튜니티 임무 연표",
+        "source_url": "https://science.nasa.gov/mission/mer-opportunity/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "1-25": [
+      {
+        "year": 2004,
+        "country": "🇺🇸 미국",
+        "title": "화성 탐사차 오퍼튜니티 착륙(UTC)",
+        "description": "오퍼튜니티가 화성 메리디아니 평원에 착륙했습니다. 날짜는 UTC 기준으로, 미국 태평양시간으로는 1월 24일입니다.",
+        "importance": 3,
+        "category": "과학·우주",
+        "why": "공식 기관의 날짜별 역사 자료에 근거해 선정한 사건입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 오퍼튜니티 임무 연표",
+        "source_url": "https://science.nasa.gov/mission/mer-opportunity/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "10-11": [
+      {
+        "year": 1968,
+        "country": "🇺🇸 미국",
+        "title": "아폴로 7호 발사",
+        "description": "미국의 아폴로 7호가 발사돼 유인 아폴로 우주선의 지구 궤도 시험 비행을 시작했습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "유인 달 탐사를 위한 비행 시험의 이정표입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 아폴로 프로그램 공식 개요",
+        "source_url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-apollo-program/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "3-3": [
+      {
+        "year": 1969,
+        "country": "🇺🇸 미국",
+        "title": "아폴로 9호 발사",
+        "description": "아폴로 9호가 발사돼 지구 궤도에서 달 착륙선의 유인 시험을 시작했습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "달 착륙선의 우주 비행 성능을 검증했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 아폴로 프로그램 공식 개요",
+        "source_url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-apollo-program/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "5-18": [
+      {
+        "year": 1969,
+        "country": "🇺🇸 미국",
+        "title": "아폴로 10호 발사",
+        "description": "아폴로 10호가 달 착륙 직전 단계의 유인 시험 임무를 위해 발사됐습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "아폴로 11호 달 착륙을 앞둔 최종 준비 단계였습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 아폴로 프로그램 공식 개요",
+        "source_url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-apollo-program/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "4-11": [
+      {
+        "year": 1970,
+        "country": "🇺🇸 미국",
+        "title": "아폴로 13호 발사",
+        "description": "아폴로 13호가 달 착륙을 목표로 발사됐으나 비행 중 사고로 착륙 계획을 취소했습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "우주 비행에서 위기 대응과 승무원 구조의 중요성을 보여준 임무입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 아폴로 13호 임무 기록",
+        "source_url": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "4-13": [
+      {
+        "year": 1970,
+        "country": "🇺🇸 미국",
+        "title": "아폴로 13호 산소탱크 폭발",
+        "description": "아폴로 13호 서비스 모듈의 산소탱크가 폭발해 달 착륙이 취소되고 승무원 귀환이 최우선 목표가 됐습니다.",
+        "importance": 3,
+        "category": "과학·우주",
+        "why": "우주탐사 역사상 대표적인 비상 대응 사례입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 아폴로 13호 임무 기록",
+        "source_url": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "4-17": [
+      {
+        "year": 1970,
+        "country": "🇺🇸 미국",
+        "title": "아폴로 13호 지구 귀환",
+        "description": "아폴로 13호 승무원 세 명이 사고를 극복하고 태평양에 안전하게 귀환했습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "우주비행사와 지상 관제팀의 협업으로 이뤄낸 구조 사례입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 아폴로 13호 임무 기록",
+        "source_url": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "4-16": [
+      {
+        "year": 1972,
+        "country": "🇺🇸 미국",
+        "title": "아폴로 16호 발사",
+        "description": "아폴로 16호가 달 착륙 탐사 임무를 위해 발사됐습니다.",
+        "importance": 2,
+        "category": "과학·우주",
+        "why": "달의 고지대 지질 탐사에 기여했습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "NASA 아폴로 프로그램 공식 개요",
+        "source_url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-apollo-program/",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "2-3": [
+      {
+        "year": 2020,
+        "country": "🌍 국제",
+        "title": "WHO 코로나19 국제 대응계획 발표",
+        "description": "WHO가 보건체계가 취약한 국가의 대응을 지원하기 위한 코로나19 전략적 대비·대응 계획을 발표했습니다.",
+        "importance": 2,
+        "category": "보건·국제사회",
+        "why": "국제 보건 대응의 체계적인 준비가 확대됐습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "WHO 코로나19 대응 공식 연표",
+        "source_url": "https://www.who.int/news-room/detail/27-04-2020-who-timeline---covid-19",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "3-6": [
+      {
+        "year": 2020,
+        "country": "🌍 국제",
+        "title": "WHO 코로나19 세계 연구 로드맵 발표",
+        "description": "WHO가 코로나19에 관한 국제 연구 우선순위를 정리한 연구 로드맵을 발표했습니다.",
+        "importance": 2,
+        "category": "보건·과학",
+        "why": "진단·치료·역학 연구를 국제적으로 조율하는 계기가 됐습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "WHO 코로나19 대응 공식 연표",
+        "source_url": "https://www.who.int/news/item/29-06-2020-covidtimeline",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "3-13": [
+      {
+        "year": 2020,
+        "country": "🌍 국제",
+        "title": "코로나19 연대 대응 기금 출범",
+        "description": "WHO와 협력기관들이 코로나19 대응을 지원하는 연대 대응 기금을 출범시켰습니다.",
+        "importance": 2,
+        "category": "보건·국제사회",
+        "why": "국제 보건위기 대응을 위한 민간 기부 통로가 마련됐습니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "WHO 코로나19 대응 공식 연표",
+        "source_url": "https://www.who.int/news-room/detail/27-04-2020-who-timeline---covid-19",
+        "verified": true,
+        "review_status": "source_checked"
+      }
+    ],
+    "3-18": [
+      {
+        "year": 2020,
+        "country": "🌍 국제",
+        "title": "WHO 코로나19 연대 임상시험 출범",
+        "description": "WHO와 협력기관들이 코로나19 치료법의 효과를 평가하기 위한 국제 연대 임상시험을 시작했습니다.",
+        "importance": 2,
+        "category": "보건·과학",
+        "why": "국가 간 공동 임상 연구를 추진한 사례입니다.",
+        "calendar_system": "gregorian",
+        "original_calendar": "gregorian",
+        "source_name": "WHO 코로나19 대응 공식 연표",
+        "source_url": "https://www.who.int/news-room/detail/27-04-2020-who-timeline---covid-19",
+        "verified": true,
+        "review_status": "source_checked"
       }
     ]
   },
