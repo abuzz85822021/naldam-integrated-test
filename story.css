@@ -861,3 +861,7 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 
 /* V162 detailed story view */
 .st-v162-article{padding:16px 0;border-bottom:1px solid #e5ded4}.st-v162-article:last-child{border-bottom:0}.st-v162-article h2{font-size:1.1rem;line-height:1.55;margin:4px 0 8px;color:#27344a}.st-v162-meta{font-size:.79rem;color:#827768;margin:5px 0 16px;line-height:1.65}.st-v162-section{margin:15px 0;padding:15px 16px;background:#fffdf8;border:1px solid #e9e1d6;border-radius:15px}.st-v162-section h3{font-size:1rem;margin:0 0 10px;color:#27344a}.st-v162-section p{white-space:pre-line;line-height:1.85;margin:0;overflow-wrap:anywhere;color:#38465a}.st-v162-source{display:inline-block;margin:12px 0;color:#376a82;text-decoration:underline;text-underline-offset:3px}.st-v162-caveat{display:block;margin:10px 0;color:#8a8074;line-height:1.65}
+/* V164: constellation detail illustration */
+.st-constellation-figure{margin:12px 0 20px;padding:0;overflow:hidden;border-radius:18px;background:#101b3c}
+.st-constellation-figure img{display:block;width:100%;max-height:540px;object-fit:contain}
+.st-constellation-figure figcaption{padding:10px 14px;font-size:12px;line-height:1.55;color:#d6dded}

@@ -250,7 +250,37 @@ function storyHistoryDetail(host,key){const date=selected instanceof Date?select
  }
  if(!ev.background&&!ev.aftermath&&!(key==='world'&&ev.year===1968&&/아폴로 8호/.test(ev.title||''))){const note=document.createElement('small');note.className='st-v162-caveat';note.textContent='배경과 후속 경과는 아직 검증된 상세 자료가 없어 표시하지 않았어요.';card.append(note)}storyLink(card,ev);host.append(card)})}
 function storyNatureDetail(host){const date=selected instanceof Date?selected:new Date();const part=date.getDate()<11?'early':date.getDate()<21?'mid':'late';const month=date.getMonth()+1;const season=window.__v162NatureData?.[month+'-'+part];const title=season?.title||textOf('natureTitle');storyMeta(host,month+'월 · '+(season?.season||'계절의 이야기'));storySection(host,'이 무렵 자연에서는 어떤 일이 일어나나요?',title+(season?.landscape?'\n'+season.landscape:''));[['flowers','🌸 꽃과 식물'],['fruits','🍎 제철 과일'],['fields','🌾 들판과 농작물'],['animals','🦋 동물과 자연']].forEach(([k,label])=>{if(season?.[k]?.length)storySection(host,label,season[k].join('\n'))});storySection(host,'관찰해 보세요','같은 계절이라도 지역과 그해 날씨에 따라 꽃이 피는 시기와 동물의 활동은 달라질 수 있어요. 주변에서 실제로 보이는 변화를 기록해 보세요.');storyMeta(host,'계절 안내는 일반적인 경향이며 지역별 실시간 관측 정보가 아닙니다.')}
-function storySkyDetail(host,stars){const d=selected instanceof Date?selected:new Date();const k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');const info=window.__v162SkyData?.[k];if(stars){const c=info?.season_constellation;const m=info?.meteor_shower;storySection(host,'이 계절에 볼 만한 별자리',c?`${c.season}철 대표 별자리 · ${c.name}\n${c.description}\n대표 밝은 별 · ${c.bright_star}`:'이 날짜에 연결된 별자리 상세 자료가 아직 없습니다.');if(m)storySection(host,'오늘의 유성우',`${m.name}${m.is_peak?' · 극대일':''}\n${m.description}\n관찰 기간: ${m.start[0]}월 ${m.start[1]}일 ~ ${m.end[0]}월 ${m.end[1]}일`);storySection(host,'관측할 때 알아두세요','도시의 밝은 조명을 피하고 시야가 넓은 곳을 선택하세요. 실제 관측 가능 여부는 날씨·달빛·지역·시간에 따라 달라집니다.');}else{const moon=info?.moon;storySection(host,'오늘 달은 어떤 모습인가요?',moon?`${moon.icon} ${moon.name}\n${moon.description}`:textOf('skyMoon')+'\n'+textOf('skyDescription'));if(info){storySection(host,'달의 변화',`달의 밝기 약 ${Math.round(info.illumination)}%\n다음 보름달까지 약 ${Math.round(info.full_moon_days)}일\n다음 신월까지 약 ${Math.round(info.new_moon_days)}일`)}storySection(host,'달은 왜 모양이 바뀔까요?','달이 지구 주위를 공전하면서 태양빛을 받은 면 가운데 지구에서 보이는 부분이 달라지기 때문입니다. 달 자체가 빛을 내는 것은 아닙니다.')}storyMeta(host,'천문 수치는 계산상 근삿값입니다. 관측 지역·시각에 따라 달라질 수 있습니다.')}
+function storySkyDetail(host,stars){
+ const d=selected instanceof Date?selected:new Date();
+ const k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+ const info=window.__v162SkyData?.[k];
+ if(stars){
+  const c=info?.season_constellation;
+  if(!c){storySection(host,'오늘의 별하늘','이 날짜에 연결된 별자리 상세 자료가 아직 없습니다.');return;}
+  if(c.name==='오리온자리'){
+   const figure=document.createElement('figure');figure.className='st-constellation-figure';
+   const img=document.createElement('img');img.src='./assets/orion-myth-constellation.webp';img.alt='신화 속 사냥꾼의 모습과 밝은 별들을 선으로 연결해 표현한 오리온자리 예술 그림';img.loading='lazy';
+   const cap=document.createElement('figcaption');cap.textContent='오리온자리의 신화적 모습을 표현한 창작 일러스트 · 실제 천문 관측용 성도는 아닙니다.';
+   figure.append(img,cap);host.append(figure);
+   storySection(host,'오리온자리는 어떤 별자리일까요?','오리온자리는 겨울철 밤하늘에서 쉽게 알아볼 수 있는 대표적인 별자리입니다. 가운데 나란히 늘어선 세 별이 오리온의 허리띠처럼 보여 특히 유명합니다. 고대 그리스 신화 속 사냥꾼 오리온의 모습을 본떠 이름 붙였습니다.');
+   storySection(host,'대표적인 별들','⭐ 베텔게우스: 오리온의 어깨 부근에서 붉은빛을 띠는 적색초거성입니다.\n⭐ 리겔: 오리온의 발 부근에서 푸른빛으로 빛나는 밝은 별입니다.\n⭐ 삼태성: 알니타크·알닐람·민타카, 세 별이 오리온의 허리띠를 이룹니다.');
+   storySection(host,'별이 태어나는 오리온 성운','오리온의 허리띠 아래쪽에는 오리온 성운(M42)이 있습니다. 가스와 먼지가 모여 새로운 별들이 형성되는 곳으로, 별의 탄생을 연구하는 데 중요한 천체입니다.');
+   storySection(host,'신화 속 사냥꾼 오리온','그리스 신화에서 오리온은 뛰어난 사냥꾼으로 등장합니다. 그의 죽음과 별자리가 된 사연은 여러 가지 전승으로 전해지며, 하나의 이야기로만 정해져 있지는 않습니다.');
+   storyMeta(host,'참고: NASA의 오리온 성운 자료 및 국제천문연맹(IAU)의 별자리 체계. 그림은 신화적 상상도를 표현한 것으로 실제 별의 위치·밝기·연결 관계와 다를 수 있습니다.');
+  }else{
+   storySection(host,c.name+'는 어떤 별자리일까요?',c.description||c.season+'철 밤하늘을 대표하는 별자리입니다.');
+   if(c.bright_star)storySection(host,'대표적인 밝은 별',c.bright_star);
+   storySection(host,'별자리 이야기','별자리는 지구에서 바라볼 때 별들이 일정한 모양을 이루는 것처럼 보여 이름을 붙인 하늘의 영역입니다. 같은 별자리의 별들도 실제로는 서로 다른 거리에 있을 수 있습니다.');
+   storyMeta(host,'별자리별 신화와 천문학 해설은 출처를 확인하면서 계속 보강할 예정입니다.');
+  }
+ }else{
+  const moon=info?.moon;
+  storySection(host,'오늘 달은 어떤 모습인가요?',moon?`${moon.icon} ${moon.name}\n${moon.description}`:textOf('skyMoon')+'\n'+textOf('skyDescription'));
+  if(info)storySection(host,'달의 변화',`달의 밝기 약 ${Math.round(info.illumination)}%\n다음 보름달까지 약 ${Math.round(info.full_moon_days)}일\n다음 신월까지 약 ${Math.round(info.new_moon_days)}일`);
+  storySection(host,'달은 왜 모양이 바뀔까요?','달이 지구 주위를 공전하면서 태양빛을 받은 면 가운데 지구에서 보이는 부분이 달라지기 때문입니다. 달 자체가 빛을 내는 것은 아닙니다.');
+  storyMeta(host,'천문 수치는 계산상 근삿값입니다. 관측 지역·시각에 따라 달라질 수 있습니다.');
+ }
+}
 function storyAnniversaryDetail(host){const d=selected instanceof Date?selected:new Date();const items=(window.__v162ExtraData?.terms||[]).filter(x=>x.month===d.getMonth()+1&&x.day===d.getDate()).map(x=>({...x,term:true})).concat((window.__v162ExtraData?.anniversaries||[]).filter(x=>x.month===d.getMonth()+1&&x.day===d.getDate()));if(!items.length){storySection(host,'오늘의 기념일과 절기','이 날짜에 등록된 기념일이나 24절기 자료가 없어요.');return}items.forEach(x=>{const card=document.createElement('article');card.className='st-v162-article';const h=document.createElement('h2');h.textContent=(x.emoji||'🎗️')+' '+x.name;card.append(h);storyMeta(card,x.term?'24절기':x.category||'기념일');storySection(card,x.term?'어떤 절기인가요?':'무엇을 기념하는 날인가요?',x.description);if(x.story)storySection(card,'조금 더 알아보기',x.story);if(x.term)storySection(card,'계절을 관찰해 보세요','절기는 태양의 움직임을 기준으로 나눈 계절의 이정표입니다. 실제 기온과 날씨는 해마다 달라집니다.');if(!x.story&&!x.term)storyMeta(card,'추가 역사적 배경은 출처 검증 후 보강할 예정입니다.');card&&host.append(card)})}
 function showContent(key){const item=sections.find(x=>x[0]===key);if(!item)return;const [,title,main,sub]=item;const dlg=$('storyContentDialog');$('storyContentTitle').textContent=title;const body=$('storyContentBody');body.replaceChildren();if(key==='korea'||key==='world')storyHistoryDetail(body,key);else if(key==='nature')storyNatureDetail(body);else if(key==='sky'||key==='stars')storySkyDetail(body,key==='stars');else if(key==='anniv')storyAnniversaryDetail(body);else{const intro=document.createElement('div');intro.className='st-story-intro';intro.textContent=[textOf(main),textOf(sub)].filter(Boolean).join('\n\n')||'이 날짜에 표시할 이야기가 아직 없어요.';body.append(intro);const guide=explainStory(key);if(guide)guide.parts.forEach(([heading,content])=>storySection(body,heading,content))}dlg.showModal()}
 // Load read-only source data independently. Never modify diary or personal records.
