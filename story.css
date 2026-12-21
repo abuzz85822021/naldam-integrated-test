@@ -903,3 +903,8 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 .v169-month-select label{font-size:12px;font-weight:700;color:#243247!important}
 .v169-month-select input{min-height:39px;max-width:165px;padding:5px 8px;border:1px solid #9ca7b2;border-radius:9px;background:#fff;color:#182b42;font-size:14px;color-scheme:light}
 .v169-shortcuts{display:flex;gap:7px;width:100%;justify-content:center}.v169-shortcuts button{border-radius:9px;padding:7px 12px;font-size:12px;min-height:34px}
+
+/* V170: higher-specificity monthly report text contrast across legacy theme variants */
+#storyMonthSummary .v168-report, #storyMonthSummary .v168-report :is(h3,h4,p,span,strong,b,figcaption,blockquote,label,div,section){color:#1c2e45!important;opacity:1!important;text-shadow:none!important}
+#storyMonthSummary .v168-report :is(small,.v168-empty){color:#40516a!important;opacity:1!important;text-shadow:none!important}
+#storyMonthSummary .v168-report :is(button,textarea,input){color:#172a40!important;opacity:1!important;text-shadow:none!important}

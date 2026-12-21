@@ -120,6 +120,21 @@ const noteKey='naldam-monthly-note-v168-'+monthKey;
 let note='';try{note=localStorage.getItem(noteKey)||''}catch(e){}
 const summary=days.size?`${monthDate.getMonth()+1}월에는 ${days.size}일의 기록과 ${photos.length}장의 사진이 남았어요.${topMood?' 가장 많이 남긴 기분은 '+topMood[0]+'이에요.':''}`:'아직 이 달에 남긴 기록이 없어요. 기록이 생기면 이곳에 모아 보여드릴게요.';
 $('storyMonthSummary').innerHTML=`<div class="v168-report"><div class="v168-head"><button type="button" id="v168Prev" aria-label="이전 달">‹</button><div><small>🌷 MONTHLY MEMORIES</small><h3>${monthDate.getFullYear()}년 ${monthDate.getMonth()+1}월의 이야기</h3></div><button type="button" id="v168Next" aria-label="다음 달">›</button></div><div class="v169-month-select"><label for="v169MonthPicker">📅 원하는 달 바로 선택</label><input type="month" id="v169MonthPicker" value="${monthKey}" aria-label="조회할 연도와 월 선택"><div class="v169-shortcuts"><button type="button" id="v169CurrentMonth">이번 달</button><button type="button" id="v169NextMonth">다음 달 →</button></div></div><p class="v168-intro">${esc(summary)}</p><div class="v168-photos">${chosenPhotos.length?chosenPhotos.map(r=>`<figure><img data-photo="${esc(r.photoLocalId)}" alt="${esc(r.date)}의 추억 사진" hidden><figcaption>${esc(r.date.slice(5).replace('-','월 '))}일</figcaption></figure>`).join(''):'<div class="v168-empty">📷 이 달에 저장한 사진이 없어요.<br><small>다른 달의 사진은 대신 표시하지 않아요.</small></div>'}</div><div class="v168-stats"><div><strong>${days.size}일</strong><small>기록한 날</small></div><div><strong>${photos.length}장</strong><small>남긴 사진</small></div><div><strong>${moods.length}개</strong><small>감정 기록</small></div></div><section><h4>💛 이번 달의 마음</h4><p>${topMood?`가장 많이 기록한 감정은 <b>${esc(topMood[0])}</b> (${topMood[1]}회)예요.`:'이 달에 기록된 감정이 아직 없어요.'}</p></section><section><h4>📖 이번 달의 일상</h4><p>일기 ${diaries.length}편 · 식사 ${mealCount}회 · 활동 ${activityCount}회</p>${diaries.length?`<blockquote>${esc(diaries[diaries.length-1].memo.slice(0,130))}</blockquote>`:''}<small>지난달 기록한 날 ${prevDays}일 · 이번 달 ${days.size}일</small></section><section><h4>✍️ 한 달을 마무리하는 한마디</h4><textarea id="v168Note" maxlength="500" placeholder="이 달을 떠올리며 남기고 싶은 한마디를 적어 보세요.">${esc(note)}</textarea><button type="button" id="v168Save" class="st-primary">💛 한마디 저장</button><p id="v168Status" role="status" aria-live="polite"></p><small>직접 쓴 한마디는 이 달에만 저장돼요. 자동 요약은 실제 기록만 사용해요.</small></section></div>`;
+// V170: force readable text colors at element level, including when legacy theme CSS overrides the stylesheet.
+const reportRoot=document.querySelector('#storyMonthSummary .v168-report');
+if(reportRoot){
+ reportRoot.style.setProperty('color','#1c2e45','important');
+ reportRoot.style.setProperty('background-color','#fffaf0','important');
+ reportRoot.querySelectorAll('*').forEach(el=>{
+   if(el.matches('img'))return;
+   const muted=el.matches('small,.v168-empty');
+   const isButton=el.matches('button');
+   el.style.setProperty('color',isButton?'#172a40':muted?'#40516a':'#1c2e45','important');
+   el.style.setProperty('opacity','1','important');
+   if(el.matches('.v168-stats > div,.v169-month-select,blockquote'))el.style.setProperty('background-color','#f2e9dc','important');
+   if(el.matches('textarea,input[type="month"]'))el.style.setProperty('background-color','#ffffff','important');
+ });
+}
 $('v168Prev').onclick=()=>{monthDate=new Date(monthDate.getFullYear(),monthDate.getMonth()-1,1);render()};
 $('v168Next').onclick=()=>{monthDate=new Date(monthDate.getFullYear(),monthDate.getMonth()+1,1);render()};
 $('v169MonthPicker').onchange=e=>{if(!/^\d{4}-(0[1-9]|1[0-2])$/.test(e.target.value))return;const [y,m]=e.target.value.split('-').map(Number);monthDate=new Date(y,m-1,1);render()};
