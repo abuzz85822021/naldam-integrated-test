@@ -196,7 +196,34 @@ function koreaDetailedView(body){
  });
  const note=document.createElement('small');note.className='st-muted';note.textContent='날담에 수록된 역사 자료를 바탕으로 표시합니다. 사건별 원전 검증과 상세 해설은 계속 보완할 예정이에요.';body.append(note);
 }
-function discovery(){const host=$('storyDiscoverCards');if(!host)return;const saved=new Set(favoriteItems().map(x=>x.id));host.innerHTML='<button type="button" class="st-fav-open">♡ 마음에 담은 문장 보기 ›</button>'+sections.map(([key,title,main,sub])=>{const canSave=['quote','creative','literature'].includes(key);const current=canSave?favoriteCurrent(key):null;const isSaved=current&&saved.has(current.id);return `<div class="st-discovery-wrap"><button type="button" class="st-discovery st-story-item" data-content="${key}"><b>${title}</b><span>${esc(key==='korea'?koreaPreview():textOf(main)||'오늘의 내용을 준비하고 있어요.')}</span><small>${esc(textOf(sub)).slice(0,180)}</small><em>자세히 보기 ›</em></button>${canSave&&current?`<button type="button" class="st-fav-save ${isSaved?'is-saved':''}" data-favorite="${key}" aria-pressed="${isSaved?'true':'false'}">${isSaved?'♥ 담았어요':'♡ 담기'}</button>`:''}</div>`}).join('');host.querySelector('.st-fav-open').onclick=openFavorites;host.querySelectorAll('[data-content]').forEach(b=>b.onclick=()=>showContent(b.dataset.content));host.querySelectorAll('[data-favorite]').forEach(b=>b.onclick=()=>toggleFavorite(b.dataset.favorite))}
+// V163: concise discovery cards. Full detail remains available only in the modal.
+function conciseStoryPreview(key,main,sub){
+ const date=selected instanceof Date?selected:new Date();
+ const fallback='오늘의 이야기를 준비하고 있어요.';
+ if(key==='korea'||key==='world'){
+  const events=historyEvents(date)[key]||[];
+  if(!events.length)return {title:'이 날짜의 역사 기록이 없어요',subtitle:''};
+  const first=events[0];
+  return {title:(first.year?first.year+'년 · ':'')+(first.title||'역사 이야기'),subtitle:events.length>1?'외 '+(events.length-1)+'건의 역사 이야기':''};
+ }
+ if(key==='nature'){
+  const title=textOf('natureTitle')||'계절의 이야기';
+  return {title,subtitle:textOf('natureSeason')||''};
+ }
+ if(key==='sky')return {title:textOf('skyMoon')||'오늘의 달',subtitle:''};
+ if(key==='stars'){
+  const d=date,k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+  const star=window.__v162SkyData?.[k]?.season_constellation;
+  return {title:star?star.season+'철 대표 별자리 · '+star.name:'오늘의 별하늘',subtitle:''};
+ }
+ if(key==='anniv'){
+  const d=date,m=d.getMonth()+1,day=d.getDate(),x=window.__v162ExtraData||{};
+  const items=[...(x.terms||[]),...(x.anniversaries||[])].filter(e=>e.month===m&&e.day===day);
+  return {title:items.length?items[0].name:'오늘의 기념일·절기',subtitle:items.length>1?'외 '+(items.length-1)+'건':''};
+ }
+ return {title:textOf(main)||fallback,subtitle:textOf(sub).slice(0,70)};
+}
+function discovery(){const host=$('storyDiscoverCards');if(!host)return;const saved=new Set(favoriteItems().map(x=>x.id));host.innerHTML='<button type="button" class="st-fav-open">♡ 마음에 담은 문장 보기 ›</button>'+sections.map(([key,title,main,sub])=>{const canSave=['quote','creative','literature'].includes(key);const current=canSave?favoriteCurrent(key):null;const isSaved=current&&saved.has(current.id);return `<div class="st-discovery-wrap"><button type="button" class="st-discovery st-story-item" data-content="${key}"><b>${title}</b><span>${esc(conciseStoryPreview(key,main,sub).title)}</span>${conciseStoryPreview(key,main,sub).subtitle?`<small>${esc(conciseStoryPreview(key,main,sub).subtitle)}</small>`:''}<em>자세히 보기 ›</em></button>${canSave&&current?`<button type="button" class="st-fav-save ${isSaved?'is-saved':''}" data-favorite="${key}" aria-pressed="${isSaved?'true':'false'}">${isSaved?'♥ 담았어요':'♡ 담기'}</button>`:''}</div>`}).join('');host.querySelector('.st-fav-open').onclick=openFavorites;host.querySelectorAll('[data-content]').forEach(b=>b.onclick=()=>showContent(b.dataset.content));host.querySelectorAll('[data-favorite]').forEach(b=>b.onclick=()=>toggleFavorite(b.dataset.favorite))}
 function explainStory(key){
  const plain=(id)=>textOf(id).replace(/\s+/g,' ').trim();
  if(key==='quote'){
