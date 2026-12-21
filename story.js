@@ -155,8 +155,31 @@ function renderHistoryCalendar(){
  }
  const d=viewDate,events=historyEvents(d);$('historySelectedTitle').textContent=`📜 ${d.getMonth()+1}월 ${d.getDate()}일의 역사${events.lunar?' · 음력 '+events.lunar[0]+'월 '+events.lunar[1]+'일'+(events.lunar[2]?'(윤달)':''):''}`;
  if(!historyData){$('historySelectedEvents').innerHTML='<p class="st-muted">역사 자료를 불러오는 중이에요.</p>';return}
- const eventCard=(ev)=>`<details class="st-history-event"><summary><strong>${ev.record_kind==='commemoration'?'기념일':esc(String(ev.year||'연도 미상'))+'년'} · ${esc(ev.title||'제목 없음')}</strong><span>자세히 알아보기 ›</span></summary><p>${esc(ev.description||'등록된 설명이 없어요.')}</p>${ev.why?`<p class="st-history-why">💡 왜 중요할까요? ${esc(ev.why)}</p>`:''}<small>날짜 기준: ${esc(historyDateLabel(ev))}</small>${historySourceHtml(ev)}</details>`;
- $('historySelectedEvents').innerHTML=[['🇰🇷 한국사',events.korea],['🌍 세계사',events.world]].map(([title,items])=>`<section class="st-history-section"><h3>${title}</h3>${items.length?items.map(eventCard).join(''):'<p class="st-muted">이 날짜에 등록된 역사 이야기가 없어요.</p>'}</section>`).join('')+'<p class="st-history-source">자료: 날담에 포함된 역사 데이터(data.json). 사건별 추가 출처 검증은 추후 진행할 예정이에요.</p>';
+ const eventCard=(ev,kind,idx)=>`<article class="st-history-event st-v165-event"><div class="st-v165-event-head"><strong>${ev.record_kind==='commemoration'?'기념일':esc(String(ev.year||'연도 미상'))+'년'} · ${esc(ev.title||'제목 없음')}</strong><button type="button" class="st-v165-detail-open" data-history-kind="${kind}" data-history-idx="${idx}">자세히 알아보기 ›</button></div><p class="st-v165-summary">${esc(ev.description||'이 사건의 설명을 준비하고 있어요.')}</p></article>`;
+ $('historySelectedEvents').innerHTML=[['🇰🇷 한국사',events.korea],['🌍 세계사',events.world]].map(([title,items])=>`<section class="st-history-section"><h3>${title}</h3>${items.length?items.map((ev,i)=>eventCard(ev,title.startsWith('🇰🇷')?'korea':'world',i)).join(''):'<p class="st-muted">이 날짜에 등록된 역사 이야기가 없어요.</p>'}</section>`).join('')+'<p class="st-history-source">자료: 날담에 포함된 역사 데이터(data.json). 사건별 추가 출처 검증은 추후 진행할 예정이에요.</p>';
+ $('historySelectedEvents').querySelectorAll('[data-history-kind]').forEach(btn=>btn.addEventListener('click',()=>openHistoryStoryModal(btn.dataset.historyKind,Number(btn.dataset.historyIdx))));
+}
+function openHistoryStoryModal(kind,idx){
+ const ev=(historyEvents(viewDate)[kind]||[])[idx];if(!ev)return;
+ const backdrop=document.createElement('div');backdrop.className='st-v165-backdrop';backdrop.setAttribute('role','presentation');
+ const modal=document.createElement('section');modal.className='st-v165-modal';modal.setAttribute('role','dialog');modal.setAttribute('aria-modal','true');modal.setAttribute('aria-label','역사 자세히 보기');
+ const head=document.createElement('div');head.className='st-v165-modal-head';const h=document.createElement('h2');h.textContent=kind==='korea'?'🇰🇷 한국의 역사':'🌍 세계의 역사';
+ const close=document.createElement('button');close.type='button';close.className='st-v165-close';close.textContent='✕ 닫기';head.append(h,close);modal.append(head);
+ const article=document.createElement('article');article.className='st-v162-article';const title=document.createElement('h2');title.textContent=(ev.year?ev.year+'년 · ':'')+(ev.title||'역사 이야기');article.append(title);
+ storyMeta(article,[ev.country,ev.category,historyDateLabel(ev)].filter(Boolean).join(' · '));
+ storySection(article,'무슨 일이 있었나요?',ev.detail||ev.description||'상세 설명을 준비하고 있습니다.');
+ if(ev.background)storySection(article,'왜 이런 일이 일어났나요?',ev.background);
+ if(ev.aftermath)storySection(article,'그 후 어떻게 되었나요?',ev.aftermath);
+ if(ev.why&&!/공식 기관의 날짜|날짜별 역사 자료|사료 또는 국가별 외교사/.test(ev.why))storySection(article,'역사적으로 왜 중요한가요?',ev.why);
+ if(kind==='world'&&ev.year===1968&&/아폴로 8호/.test(ev.title||'')){
+ storySection(article,'왜 이런 일이 일어났나요?','미국은 사람을 달에 착륙시키기 전에 달까지의 비행과 귀환이 가능한지 확인해야 했습니다. 아폴로 8호는 미국과 소련의 우주개발 경쟁 속에서 달 궤도 비행을 목표로 했습니다.');
+ storySection(article,'그 후 어떻게 되었나요?','1968년 12월 24일 달 궤도에 진입해 달을 열 바퀴 돌았습니다. 승무원들은 달에서 바라본 지구의 모습을 촬영했고 12월 27일 지구로 무사히 귀환했습니다.');
+ storySection(article,'역사적으로 왜 중요한가요?','사람이 탑승한 우주선이 처음으로 다른 천체의 궤도를 비행한 임무였습니다. 이 경험은 이듬해 아폴로 11호의 달 착륙에 중요한 기반이 됐습니다.');
+ }
+ if(!ev.background&&!ev.aftermath&&!(kind==='world'&&ev.year===1968&&/아폴로 8호/.test(ev.title||''))){const note=document.createElement('small');note.className='st-v162-caveat';note.textContent='검증된 배경·후속 경과 자료는 아직 준비 중입니다.';article.append(note)}
+ storyLink(article,ev);modal.append(article);backdrop.append(modal);document.body.append(backdrop);
+ const prev=document.activeElement;const onKey=e=>{if(e.key==='Escape')dismiss()};const dismiss=()=>{document.removeEventListener('keydown',onKey);backdrop.remove();prev?.focus?.()};
+ close.addEventListener('click',dismiss);backdrop.addEventListener('click',e=>{if(e.target===backdrop)dismiss()});document.addEventListener('keydown',onKey);close.focus();
 }
 async function loadHistoryData(){if(historyData||historyLoading)return;historyLoading=true;try{const res=await fetch('./data.json');if(!res.ok)throw Error('history fetch');const data=await res.json();historyData={korea:data.korea||{},korea_lunar:data.korea_lunar||{},world:data.world||{}}}catch(e){historyData={korea:{},world:{}};$('historySelectedEvents')?.replaceChildren()}finally{historyLoading=false;renderHistoryCalendar();discovery();renderHome()}}
 fetch('./lunar.json').then(r=>r.ok?r.json():null).then(x=>{historyLunarMap=x;renderHistoryCalendar();if(active==='discover')discovery()}).catch(()=>{});

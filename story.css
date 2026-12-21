@@ -865,3 +865,22 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 .st-constellation-figure{margin:12px 0 20px;padding:0;overflow:hidden;border-radius:18px;background:#101b3c}
 .st-constellation-figure img{display:block;width:100%;max-height:540px;object-fit:contain}
 .st-constellation-figure figcaption{padding:10px 14px;font-size:12px;line-height:1.55;color:#d6dded}
+
+/* V165: history calendar detail modal with readable warm paper background */
+.st-v165-event{padding:15px 0;border-top:1px solid #ffffff2b}
+.st-v165-event-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.st-v165-event-head strong{color:#ffe5b5;font-size:16px}
+.st-v165-detail-open{border:0;background:transparent;color:#f8dba4;font-size:13px;padding:8px 0;cursor:pointer}
+.st-v165-summary{font-size:14px;line-height:1.65;color:#f3e9d9;margin:8px 0 0}
+.st-v165-backdrop{position:fixed;inset:0;z-index:999999;background:rgba(4,15,35,.75);display:flex;align-items:center;justify-content:center;padding:18px}
+.st-v165-modal{box-sizing:border-box;width:min(100%,600px);max-height:min(86vh,900px);overflow:auto;overscroll-behavior:contain;background:#fffaf0;color:#27334a;border:3px solid #91d5f1;border-radius:23px;padding:20px;box-shadow:0 18px 65px #0009}
+.st-v165-modal-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}
+.st-v165-modal-head h2{font-size:21px;color:#27334a;margin:0}
+.st-v165-close{border:0;border-radius:14px;background:#eee4f3;color:#18223a;padding:11px 14px;font-size:16px;white-space:nowrap;cursor:pointer}
+.st-v165-modal .st-v162-article{background:transparent;color:#27334a;border:0;padding:0;margin:0}
+.st-v165-modal .st-v162-article>h2{color:#263550;font-size:20px;line-height:1.45}
+.st-v165-modal .st-v162-section{background:#fffdf8;border:1px solid #e9e0d1;border-radius:14px;padding:14px;margin:12px 0}
+.st-v165-modal .st-v162-section h3{color:#303a52;font-size:16px}
+.st-v165-modal .st-v162-section p{color:#303a52;font-size:15px;line-height:1.85;white-space:pre-wrap}
+.st-v165-modal .st-v162-meta,.st-v165-modal .st-v162-caveat{color:#687185}
+.st-v165-modal .st-v162-source{color:#1957a1}
