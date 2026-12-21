@@ -2,3 +2,6 @@
 
 /* V111: persistent, viewport-centered save confirmation */
 .nd-food-toast{position:fixed;z-index:2147483647;left:50%;top:50%;transform:translate(-50%,-50%) scale(.96);max-width:min(90vw,380px);width:max-content;padding:20px 24px;background:#fff9e9;border:2px solid #d5a54b;border-radius:18px;box-shadow:0 14px 50px #0005;color:#604113;font-size:16px;font-weight:800;line-height:1.6;text-align:center;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s,transform .2s,visibility .2s}.nd-food-toast.is-visible{opacity:1;visibility:visible;transform:translate(-50%,-50%) scale(1)}.nd-food-toast.is-warning{background:#fff3ef;border-color:#d39b88;color:#87422f}
+
+/* V167: readable two-line empty state on narrow mobile screens */
+.nd-food-empty{max-width:100%;margin:8px auto 14px;padding:16px 8px;line-height:1.75;word-break:keep-all;overflow-wrap:break-word;text-wrap:balance}
