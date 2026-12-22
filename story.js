@@ -135,14 +135,14 @@ async function exportMonthlyImage(report,button){
   const month=Number(report.monthKey.split('-')[1]);
   const season=month>=3&&month<=5?'spring':month>=6&&month<=8?'summer':month>=9&&month<=11?'autumn':'winter';
   const palette={spring:{paper:'#fff9f5',accent:'#bc7188',soft:'#f8e5e8',ink:'#594452',decor:'#e8a4b8'},summer:{paper:'#f8fcf4',accent:'#578c78',soft:'#e2f2e5',ink:'#345c50',decor:'#8ac9a3'},autumn:{paper:'#fff8ed',accent:'#a56c42',soft:'#f5e7d2',ink:'#624a37',decor:'#d6a56b'},winter:{paper:'#f9f6ee',accent:'#71879a',soft:'#e7eef0',ink:'#394b5b',decor:'#a9c5d2'}}[season];
-  const ink=palette.ink,accent=palette.accent;
+  const ink=season==='winter'?'#4a2b23':palette.ink,accent=season==='winter'?'#c9953b':palette.accent;
   const font=(size,bold=false,serif=false)=>`${bold?'700':'400'} ${size}px ${serif?'Georgia, "Nanum Myeongjo", "Batang", serif':'"Malgun Gothic", "Apple SD Gothic Neo", sans-serif'}`;
   function wrap(str,size,width,bold=false){c.font=font(size,bold);const out=[];for(const p of String(str||'').split('\n')){let line='';for(const ch of Array.from(p)){if(line&&c.measureText(line+ch).width>width){out.push(line);line=ch}else line+=ch}out.push(line)}return out}
   const note=report.note||report.diary||'평범한 하루들이 모여 소중한 한 달이 되었어요.';
   const noteLines=wrap(note,30,790).slice(0,9),summaryLines=wrap(report.summary,27,820).slice(0,4);
   const photoHeight=loaded.length?(loaded.length===1?565:loaded.length<=2?480:680):195;
-  const noteHeight=Math.max(225,120+noteLines.length*46);
-  cv.height=440+photoHeight+265+265+noteHeight+170;
+  const noteHeight=Math.max(235,125+noteLines.length*46);
+  cv.height=440+photoHeight+255+240+noteHeight+160;
   function fill(x,y,w,h,color){c.fillStyle=color;c.fillRect(x,y,w,h)}
   function rounded(x,y,w,h,r,color){c.beginPath();c.roundRect(x,y,w,h,r);c.fillStyle=color;c.fill()}
   function text(t,x,y,size=28,bold=false,color=ink,align='left',serif=false){c.font=font(size,bold,serif);c.textAlign=align;c.fillStyle=color;c.fillText(String(t),x,y)}
@@ -157,6 +157,7 @@ async function exportMonthlyImage(report,button){
   rounded(26,26,1028,cv.height-52,35,'#ffffff');rounded(39,39,1002,cv.height-78,30,palette.paper);
   // The same real winter penguin artwork used by the in-app album is painted into the PNG.
   if(winterArt){c.save();c.beginPath();c.roundRect(40,40,1000,320,[28,28,0,0]);c.clip();c.drawImage(winterArt,40,40,1000,320);c.restore()}
+  if(season==='winter'){try{const art=new Image();art.src='./assets/v179-penguin.webp';await art.decode();c.drawImage(art,740,38,300,280)}catch(e){console.warn('V179 illustration',e)}}
   for(let i=0;i<19;i++){const x=80+(i*193)%925;const y=i%2?cv.height-105-(i%4)*14:95+(i%4)*20;seasonal(x,y,i)}
   text('날담  ·  MONTHLY MEMORIES',370,115,22,true,ink,'center');
   line(230,160,560,160,palette.decor,2);
@@ -182,17 +183,19 @@ async function exportMonthlyImage(report,button){
   }
   else{rounded(100,y+20,880,145,25,palette.soft);text('📷 이 달에 남긴 사진이 아직 없어요.',540,y+102,29,false,ink,'center')}
   y+=photoHeight+20;
-  text('✧  OUR LITTLE MOMENTS  ✧',540,y,23,true,'#b88a42','center',true);y+=35;
-  const stats=[[report.days+'일','기록한 날'],[report.photoCount+'장','남긴 사진'],[report.moodCount+'개','마음 기록']];
-  stats.forEach(([num,label],i)=>{const x=80+i*313;c.shadowColor='rgba(134,98,49,.12)';c.shadowBlur=13;c.shadowOffsetY=5;rounded(x,y,295,155,27,'#fff3d4');c.shadowColor='transparent';c.strokeStyle='#e7c98a';c.lineWidth=2;c.strokeRect(x+5,y+5,285,145);text(['▦','▧','♡'][i],x+147,y+39,33,true,'#c48b22','center');text(num,x+147,y+98,46,true,'#4a2c22','center',true);text(label,x+147,y+137,24,false,'#5b4131','center')});
-  y+=206;
-  y+=38;
-  c.shadowColor='rgba(122,78,41,.12)';c.shadowBlur=13;c.shadowOffsetY=6;rounded(80,y-32,450,208,30,'#fffaf3');rounded(550,y-32,450,208,30,'#fffaf3');c.shadowColor='transparent';text('♡  이번 달의 마음',109,y+14,31,true,'#4b3026');text('▤  이번 달의 일상',578,y+14,31,true,'#4b3026');y+=58;
-  const mood=report.topMood?`${report.topMood[0]} · ${report.topMood[1]}번의 순간`:'기록된 감정이 아직 없어요.';
-  rounded(110,y-16,78,78,39,'#ffdc70');text('☺',149,y+43,60,true,'#95671e','center');text(mood,206,y+25,27,true,'#654021');y+=55;
-  text(`일기 ${report.diaryCount}편 · 식사 ${report.mealCount}회`,580,y-37,25,false,ink);text(`활동 ${report.activityCount}회`,580,y+8,25,false,ink);
-  y+=75;
-  c.shadowColor='rgba(97,65,40,.17)';c.shadowBlur=18;c.shadowOffsetY=10;rounded(126,y,828,noteHeight,8,'#fff9ee');c.shadowColor='transparent';for(let j=1;j<Math.floor(noteHeight/44);j++)line(160,y+90+j*44,916,y+90+j*44,'#ead9cc',1);
+  // V179: approved design proportions, coordinated with the live scrapbook cards.
+  const stats=[[report.days+'일','기록한 날'],[report.photoCount+'장','남긴 사진'],[report.moodCount+'개','감정 기록']];
+  stats.forEach(([num,label],i)=>{const x=80+i*313;c.shadowColor='rgba(134,98,49,.15)';c.shadowBlur=15;c.shadowOffsetY=6;rounded(x,y,295,150,28,'#fff7e7');c.shadowColor='transparent';c.strokeStyle='#e8bd69';c.lineWidth=3;c.beginPath();c.roundRect(x+5,y+5,285,140,24);c.stroke();text(['▦','▧','♡'][i],x+147,y+39,33,true,'#d79521','center');text(num,x+147,y+94,46,true,'#4a261d','center',true);text(label,x+147,y+130,24,true,'#50352c','center')});
+  y+=181;
+  c.shadowColor='rgba(122,78,41,.13)';c.shadowBlur=14;c.shadowOffsetY=6;rounded(80,y,450,186,34,'#fffaf0');rounded(550,y,450,186,34,'#fffaf0');c.shadowColor='transparent';
+  c.strokeStyle='#edd9bb';c.lineWidth=2;for(const xx of [80,550]){c.beginPath();c.roundRect(xx+4,y+4,442,178,30);c.stroke()}
+  text('♡  이번 달의 마음',105,y+47,31,true,'#4b3026');text('▤  이번 달의 일상',575,y+47,31,true,'#4b3026');
+  rounded(109,y+71,78,78,39,'#ffdc70');text('☺',148,y+128,60,true,'#95671e','center');
+  const mood=report.topMood?String(report.topMood[0]):'기록 없음';
+  text(mood,211,y+112,Math.min(30,Math.max(22,380/(mood.length||1)*2)),true,'#654021');text(report.topMood?`(${report.topMood[1]}회 기록)`:'',211,y+145,22,false,'#745743');
+  text(`일기 ${report.diaryCount}편 · 식사 ${report.mealCount}회`,575,y+95,24,true,'#4d3329');text(`활동 ${report.activityCount}회`,575,y+132,24,false,'#5c4636');
+  y+=218;
+  c.shadowColor='rgba(97,65,40,.19)';c.shadowBlur=20;c.shadowOffsetY=10;rounded(126,y,828,noteHeight,8,'#fff9ee');c.shadowColor='transparent';for(let j=1;j<Math.floor(noteHeight/44);j++)line(160,y+90+j*44,916,y+90+j*44,'#ead9cc',1);
   c.save();c.translate(150,y-12);c.rotate(-.13);rounded(0,0,138,30,3,'#e9d3a8');c.restore();
   text('♡   한 달의 한마디',540,y+61,36,true,'#56362b','center');
   let ny=y+118;noteLines.forEach(t=>{text(t,180,ny,30,false,ink);ny+=46});
@@ -226,7 +229,7 @@ const noteKey='naldam-monthly-note-v168-'+monthKey;
 let note='';try{note=localStorage.getItem(noteKey)||''}catch(e){}
 const summary=days.size?`${monthDate.getMonth()+1}월에는 ${days.size}일의 기록과 ${photos.length}장의 사진이 남았어요.`:'아직 이 달에 남긴 기록이 없어요. 기록이 생기면 이곳에 모아 보여드릴게요.';
 const moodLine=topMood?monthlyMoodSentence(topMood[0]):'';
-$('storyMonthSummary').innerHTML=`<div class="v168-report v173-seasonal" data-season="${[12,1,2].includes(monthDate.getMonth()+1)?'winter':[3,4,5].includes(monthDate.getMonth()+1)?'spring':[6,7,8].includes(monthDate.getMonth()+1)?'summer':'autumn'}"><div class="v173-illustration" aria-hidden="true"></div><div class="v168-head"><button type="button" id="v168Prev" aria-label="이전 달">‹</button><div><small>🌷 MONTHLY MEMORIES</small><h3>${monthDate.getFullYear()}년 ${monthDate.getMonth()+1}월의 이야기</h3></div><button type="button" id="v168Next" aria-label="다음 달">›</button></div><div class="v169-month-select"><label for="v169MonthPicker">📅 원하는 달 바로 선택</label><input type="month" id="v169MonthPicker" value="${monthKey}" aria-label="조회할 연도와 월 선택"></div><p class="v168-intro">${esc(summary)}${moodLine?`<br><span class="v171-mood-line">${esc(moodLine)}</span>`: ''}</p><div class="v168-photos">${chosenPhotos.length?chosenPhotos.map(r=>`<figure><img data-photo="${esc(r.photoLocalId)}" alt="${esc(r.date)}의 추억 사진" hidden><figcaption>♡ ${esc(r.date.slice(5).replace('-','월 '))}일</figcaption></figure>`).join(''):'<div class="v168-empty">📷 이 달에 저장한 사진이 없어요.<br><small>다른 달의 사진은 대신 표시하지 않아요.</small></div>'}</div><div class="v171-actions"><button type="button" id="v171Choose" aria-expanded="false" aria-controls="v171Picker" ${candidates.length?'':'disabled'}>🖼️ 대표 사진 변경</button><button type="button" id="v171Export">⬇ 이미지 저장</button></div><div id="v171Picker" class="v171-picker" hidden></div><div class="v168-stats"><div><span class="v177-stat-icon">▦</span><strong>${days.size}일</strong><small>기록한 날</small></div><div><span class="v177-stat-icon">▧</span><strong>${photos.length}장</strong><small>남긴 사진</small></div><div><span class="v177-stat-icon">♡</span><strong>${moods.length}개</strong><small>감정 기록</small></div></div><div class="v178-paired"><section class="v178-mood"><h4>💛 이번 달의 마음</h4><p>${topMood?`<span class="v177-mood-face">☺</span> <b>${esc(topMood[0])}</b> <small>(${topMood[1]}회 기록)</small>`:'이 달에 기록된 감정이 아직 없어요.'}</p></section><section class="v178-life"><h4>📋 이번 달의 일상</h4><p>일기 ${diaries.length}편 · 식사 ${mealCount}회 · 활동 ${activityCount}회</p>${diaries.length?`<blockquote>${esc(diaries[diaries.length-1].memo.slice(0,130))}</blockquote>`:''}<small>지난달 기록한 날 ${prevDays}일 · 이번 달 ${days.size}일</small></section></div><section class="v178-letter"><h4>💌 한 달의 한마디</h4><textarea id="v168Note" maxlength="500" placeholder="이 달을 떠올리며 남기고 싶은 한마디를 적어 보세요.">${esc(note)}</textarea><button type="button" id="v168Save" class="st-primary">💛 한마디 저장</button><p id="v168Status" role="status" aria-live="polite"></p><small>직접 쓴 한마디는 이 달에만 저장돼요. 자동 요약은 실제 기록만 사용해요.</small></section></div>`;
+$('storyMonthSummary').innerHTML=`<div class="v168-report v173-seasonal" data-season="${[12,1,2].includes(monthDate.getMonth()+1)?'winter':[3,4,5].includes(monthDate.getMonth()+1)?'spring':[6,7,8].includes(monthDate.getMonth()+1)?'summer':'autumn'}"><div class="v173-illustration" aria-hidden="true"></div><div class="v168-head"><button type="button" id="v168Prev" aria-label="이전 달">‹</button><div><small>🌷 MONTHLY MEMORIES</small><h3>${monthDate.getFullYear()}년 ${monthDate.getMonth()+1}월의 이야기</h3></div><button type="button" id="v168Next" aria-label="다음 달">›</button></div><div class="v169-month-select"><label for="v169MonthPicker">📅 원하는 달 바로 선택</label><input type="month" id="v169MonthPicker" value="${monthKey}" aria-label="조회할 연도와 월 선택"></div><p class="v168-intro">${esc(summary)}${moodLine?`<br><span class="v171-mood-line">${esc(moodLine)}</span>`: ''}</p><div class="v168-photos">${chosenPhotos.length?chosenPhotos.map(r=>`<figure><img data-photo="${esc(r.photoLocalId)}" alt="${esc(r.date)}의 추억 사진" hidden><figcaption>♡ ${esc(r.date.slice(5).replace('-','월 '))}일</figcaption></figure>`).join(''):'<div class="v168-empty">📷 이 달에 저장한 사진이 없어요.<br><small>다른 달의 사진은 대신 표시하지 않아요.</small></div>'}</div><div class="v171-actions"><button type="button" id="v171Choose" aria-expanded="false" aria-controls="v171Picker" ${candidates.length?'':'disabled'}>🖼️ 대표 사진 변경</button><button type="button" id="v171Export">⬇ 이미지 저장</button></div><div id="v171Picker" class="v171-picker" hidden></div><div class="v168-stats v179-stats"><div><span class="v177-stat-icon">▦</span><strong>${days.size}일</strong><small>기록한 날</small></div><div><span class="v177-stat-icon">▧</span><strong>${photos.length}장</strong><small>남긴 사진</small></div><div><span class="v177-stat-icon">♡</span><strong>${moods.length}개</strong><small>감정 기록</small></div></div><div class="v178-paired"><section class="v178-mood"><h4>💛 이번 달의 마음</h4><p>${topMood?`<span class="v177-mood-face">☺</span> <b>${esc(topMood[0])}</b> <small>(${topMood[1]}회 기록)</small>`:'이 달에 기록된 감정이 아직 없어요.'}</p></section><section class="v178-life"><h4>📋 이번 달의 일상</h4><p>일기 ${diaries.length}편 · 식사 ${mealCount}회 · 활동 ${activityCount}회</p>${diaries.length?`<blockquote>${esc(diaries[diaries.length-1].memo.slice(0,130))}</blockquote>`:''}<small>지난달 기록한 날 ${prevDays}일 · 이번 달 ${days.size}일</small></section></div><section class="v178-letter"><h4>💌 한 달의 한마디</h4><textarea id="v168Note" maxlength="500" placeholder="이 달을 떠올리며 남기고 싶은 한마디를 적어 보세요.">${esc(note)}</textarea><button type="button" id="v168Save" class="st-primary">💛 한마디 저장</button><p id="v168Status" role="status" aria-live="polite"></p><small>직접 쓴 한마디는 이 달에만 저장돼요. 자동 요약은 실제 기록만 사용해요.</small></section></div>`;
 // V170: force readable text colors at element level, including when legacy theme CSS overrides the stylesheet.
 const reportRoot=document.querySelector('#storyMonthSummary .v168-report');
 if(reportRoot){
