@@ -926,3 +926,38 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 #storyMonthSummary .v171-order{position:absolute;top:4px;right:4px;border-radius:50%;width:23px;height:23px;background:#f3d58b!important;display:grid;place-items:center;font-size:13px;font-weight:700}
 #storyMonthSummary .v171-order:empty{display:none}
 #storyMonthSummary .v171-picker-grid small{display:block;font-size:11px;margin-top:4px}
+
+/* V173: in-app seasonal memory scrapbook. Existing data/selection controls are untouched. */
+#storyApp .st-month-card{padding:8px;background:transparent;border:0;box-shadow:none}
+#storyApp .st-month-card>h2{padding:8px 10px;color:#38405c}
+#storyApp #storyMonthSummary{padding:0;background:none;white-space:normal;overflow:visible}
+#storyApp #storyMonthSummary .v173-seasonal{position:relative;isolation:isolate;overflow:hidden;padding:235px 18px 28px!important;border-radius:26px!important;border:1px solid #dfd4dc;background:#fffaf1!important;box-shadow:0 14px 34px #29375520;color:#283449!important}
+#storyApp .v173-seasonal .v173-illustration{position:absolute;z-index:-1;inset:0 0 auto;height:270px;background:linear-gradient(180deg,#e9e9f5,#fff8ef);background-size:cover;background-position:center top;pointer-events:none}
+#storyApp .v173-seasonal[data-season="winter"] .v173-illustration{background-image:url('./assets/v173-winter-penguin.png')}
+#storyApp .v173-seasonal[data-season="spring"] .v173-illustration{background-image:radial-gradient(circle at 80% 34%,#f5a8bf 0 10px,transparent 11px),radial-gradient(circle at 70% 50%,#f9c2d4 0 14px,transparent 15px),radial-gradient(circle at 90% 70%,#ffdce8 0 17px,transparent 18px),linear-gradient(125deg,#fff4df,#f8d9e9)}
+#storyApp .v173-seasonal[data-season="summer"] .v173-illustration{background-image:radial-gradient(circle at 85% 38%,#fff4a0 0 42px,transparent 43px),linear-gradient(145deg,#d4f5e4,#e6f5fc 65%,#fff7df)}
+#storyApp .v173-seasonal[data-season="autumn"] .v173-illustration{background-image:radial-gradient(ellipse at 84% 25%,#d88443 0 28px,transparent 29px),radial-gradient(ellipse at 75% 60%,#e7ae58 0 23px,transparent 24px),linear-gradient(145deg,#f8e4c7,#f4d9bd 60%,#fff5e6)}
+#storyApp .v173-seasonal .v168-head{position:relative;z-index:1;display:flex;align-items:center;gap:7px;margin:0 0 14px;text-align:center}
+#storyApp .v173-seasonal .v168-head h3{font-size:clamp(19px,5vw,27px);line-height:1.35;letter-spacing:-.7px;color:#333a54!important}
+#storyApp .v173-seasonal .v168-head small{font-size:10px;letter-spacing:2px;color:#8c7690!important}
+#storyApp .v173-seasonal .v169-month-select{background:#fffaf3dd!important;border:1px solid #e7ddd6;border-radius:15px;padding:10px;margin-bottom:13px}
+#storyApp .v173-seasonal .v168-intro{font-size:13px;line-height:1.7;text-align:center;background:#fff9f2c9;border-radius:15px;padding:13px 8px}
+#storyApp .v173-seasonal .v168-photos{display:grid;grid-template-columns:1fr 1fr;gap:17px 12px;align-items:start;padding:16px 8px 19px}
+#storyApp .v173-seasonal .v168-photos figure{position:relative;margin:0!important;background:white;padding:9px 9px 18px;border-radius:3px;box-shadow:0 5px 12px #493c3c30;transform:rotate(-3deg);min-width:0}
+#storyApp .v173-seasonal .v168-photos figure:nth-child(even){transform:rotate(4deg)}
+#storyApp .v173-seasonal .v168-photos figure:first-child{grid-column:1/-1;width:82%;justify-self:center;transform:rotate(-2deg)}
+#storyApp .v173-seasonal .v168-photos figure:before{content:'';position:absolute;z-index:2;top:-9px;left:37%;width:65px;height:19px;background:#e6cba7a8;transform:rotate(-4deg);box-shadow:0 1px 2px #99856a24}
+#storyApp .v173-seasonal .v168-photos figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px}
+#storyApp .v173-seasonal .v168-photos figure img[hidden]{display:none}
+#storyApp .v173-seasonal .v168-photos figcaption{text-align:center;font-size:12px;color:#6d5d60!important;padding-top:8px}
+#storyApp .v173-seasonal .v168-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0}
+#storyApp .v173-seasonal .v168-stats>div{min-width:0;padding:13px 3px!important;background:#f2e9e1!important;border-radius:14px;text-align:center}
+#storyApp .v173-seasonal .v168-stats strong{display:block;font-size:21px;color:#34415b!important}
+#storyApp .v173-seasonal .v168-stats small{font-size:11px}
+#storyApp .v173-seasonal section{background:#fff7ed;border:1px solid #eadcd0;border-radius:18px;padding:16px;margin:14px 0}
+#storyApp .v173-seasonal section:last-child{background:repeating-linear-gradient(#fffaf3,#fffaf3 29px,#e8e0d7 30px);border-color:#ead4bc}
+#storyApp .v173-seasonal section h4{font-size:15px;color:#4e536a!important}
+#storyApp .v173-seasonal textarea{background:#fffdf8!important}
+#storyApp .v173-seasonal .v171-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+#storyApp .v173-seasonal .v171-actions button{border-radius:12px;padding:10px}
+@media(max-width:390px){#storyApp #storyMonthSummary .v173-seasonal{padding:195px 12px 20px!important}#storyApp .v173-seasonal .v173-illustration{height:228px}}
