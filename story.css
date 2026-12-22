@@ -1097,3 +1097,22 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 #storyApp #storyMonthSummary .v173-seasonal .v180-note-editor textarea{background:#fffdf9f0!important;border:1px solid #ddcbb3!important;border-radius:10px!important;min-height:85px!important;transform:none!important;font-size:13px!important;line-height:1.7!important}
 #storyApp #storyMonthSummary .v173-seasonal .v180-note-editor #v168Save{min-height:34px!important;margin:7px 0!important;font-size:12px!important;padding:7px!important}
 @media(max-width:360px){#storyApp #storyMonthSummary .v173-seasonal[data-season="winter"] .v178-paired section{padding:9px 6px!important}}
+
+/* V181 — shared diary + memory-calendar meal-photo collage. */
+#storyApp .st-page-meals{align-items:start!important;grid-auto-flow:row!important}
+#storyApp .st-page-meal{min-width:0;align-self:start!important}
+#storyApp .st-page-meal.st-meal-collage{grid-column:1/-1;padding:12px!important}
+#storyApp .st-meal-items{min-width:0}
+#storyApp .st-meal-collage .st-meal-items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;align-items:start}
+#storyApp .st-meal-collage .st-page-meal-item{min-width:0;overflow:hidden;margin:0;padding:4px;background:rgba(255,255,255,.065);border-radius:12px}
+#storyApp .st-meal-collage .st-page-meal-item img,
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-meal-collage .st-page-meal-item img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;max-height:none;border-radius:9px;margin:0;box-sizing:border-box}
+#storyApp .st-meal-collage .st-page-meal-item img[hidden],
+#storyApp[data-page="calendar"] #storyMemoryDetail .st-meal-collage .st-page-meal-item img[hidden]{display:none}
+#storyApp .st-meal-collage .st-page-meal-item p{font-size:12px!important;line-height:1.4!important;margin:5px 3px 3px!important;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+#storyApp .st-photo-count{float:right;font-size:11px;font-weight:700;opacity:.78}
+#storyApp .st-meal-collage .st-page-meal-item:first-child:nth-last-child(odd):not(:only-child){grid-column:1/-1}
+#storyApp .st-meal-collage .st-page-meal-item:first-child:nth-last-child(odd):not(:only-child) img{aspect-ratio:1.7/1}
+#storyApp .st-memory-photos{align-items:start}
+#storyApp .st-memory-photos figure{overflow:hidden}
+#storyApp .st-memory-photos img{aspect-ratio:1/1;height:auto;object-fit:cover}
