@@ -1,5 +1,5 @@
 // Naldam V79: prevent legacy screens from being served from old app caches.
-const CACHE = 'naldam-v174-penguin-album-20261222';
+const CACHE = 'naldam-v175-compact-penguin-20261222';
 const OFFLINE = ['./index.html'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(OFFLINE)));
