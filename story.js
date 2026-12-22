@@ -130,7 +130,7 @@ async function exportMonthlyImage(report,button){
  try{
   for(const rec of report.chosenPhotos){const blob=await photo(rec.photoLocalId);if(!blob)throw Error('대표 사진을 불러오지 못했어요. 사진 백업·복원 상태를 확인해 주세요.');const u=URL.createObjectURL(blob);try{const img=new Image();img.src=u;await img.decode();loaded.push({img,rec,u})}catch(e){URL.revokeObjectURL(u);throw e}}
   const cv=document.createElement('canvas'),c=cv.getContext('2d');if(!c)throw Error('이미지 생성이 지원되지 않습니다.');
-  let winterArt=null; if(Number(report.monthKey.split('-')[1])===12||[1,2].includes(Number(report.monthKey.split('-')[1]))){try{winterArt=new Image();winterArt.src='./assets/v175-winter-header.webp';await winterArt.decode()}catch(e){console.warn('겨울 앨범 배경 로드 실패',e);winterArt=null}}
+  let winterArt=null; if(Number(report.monthKey.split('-')[1])===12||[1,2].includes(Number(report.monthKey.split('-')[1]))){try{winterArt=new Image();winterArt.src='./assets/v176-winter-banner.webp';await winterArt.decode()}catch(e){console.warn('겨울 앨범 배경 로드 실패',e);winterArt=null}}
   cv.width=1080;
   const month=Number(report.monthKey.split('-')[1]);
   const season=month>=3&&month<=5?'spring':month>=6&&month<=8?'summer':month>=9&&month<=11?'autumn':'winter';
@@ -140,7 +140,7 @@ async function exportMonthlyImage(report,button){
   function wrap(str,size,width,bold=false){c.font=font(size,bold);const out=[];for(const p of String(str||'').split('\n')){let line='';for(const ch of Array.from(p)){if(line&&c.measureText(line+ch).width>width){out.push(line);line=ch}else line+=ch}out.push(line)}return out}
   const note=report.note||report.diary||'평범한 하루들이 모여 소중한 한 달이 되었어요.';
   const noteLines=wrap(note,30,790).slice(0,9),summaryLines=wrap(report.summary,27,820).slice(0,4);
-  const photoHeight=loaded.length?(loaded.length===1?565:loaded.length<=2?480:loaded.length<=4?680:680):195;
+  const photoHeight=loaded.length?(loaded.length===1?565:loaded.length<=2?480:680):195;
   const noteHeight=Math.max(200,105+noteLines.length*46);
   cv.height=440+photoHeight+265+265+noteHeight+170;
   function fill(x,y,w,h,color){c.fillStyle=color;c.fillRect(x,y,w,h)}
@@ -158,12 +158,12 @@ async function exportMonthlyImage(report,button){
   // The same real winter penguin artwork used by the in-app album is painted into the PNG.
   if(winterArt){c.save();c.beginPath();c.roundRect(40,40,1000,320,[28,28,0,0]);c.clip();c.drawImage(winterArt,40,40,1000,320);c.restore()}
   for(let i=0;i<19;i++){const x=80+(i*193)%925;const y=i%2?cv.height-105-(i%4)*14:95+(i%4)*20;seasonal(x,y,i)}
-  text('날담  ·  M O N T H L Y   M E M O R I E S',385,125,22,true,ink,'center');
+  text('날담  ·  MONTHLY MEMORIES',370,115,22,true,ink,'center');
   line(230,160,560,160,palette.decor,2);
-  text(report.title,385,215,53,true,ink,'center',true);
-  text(({spring:'꽃피는 계절, 마음에 남은 우리의 날들',summer:'햇살처럼 반짝인 우리의 날들',autumn:'차곡차곡 물든 우리의 날들',winter:'포근하게 쌓인 우리의 날들'})[season],385,268,25,false,accent,'center');
-  let y=310;
-  summaryLines.forEach((t,i)=>text(t,385,y+i*34,25,false,ink,'center'));
+  text(report.title,370,192,48,true,ink,'center',true);
+  text(({spring:'꽃피는 계절, 마음에 남은 우리의 날들',summer:'햇살처럼 반짝인 우리의 날들',autumn:'차곡차곡 물든 우리의 날들',winter:'포근하게 쌓인 우리의 날들'})[season],370,243,23,false,accent,'center');
+  let y=290;
+  summaryLines.forEach((t,i)=>text(t,370,y+i*34,25,false,ink,'center'));
   y=445;
   // A large hero Polaroid and up to three smaller keepsakes. The original image pixels are used.
   function polaroid(item,x,yy,w,h,angle=0){
