@@ -961,3 +961,14 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 #storyApp .v173-seasonal .v171-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
 #storyApp .v173-seasonal .v171-actions button{border-radius:12px;padding:10px}
 @media(max-width:390px){#storyApp #storyMonthSummary .v173-seasonal{padding:195px 12px 20px!important}#storyApp .v173-seasonal .v173-illustration{height:228px}}
+
+/* V174: the same winter scrapbook treatment on-screen and in the saved image. */
+#storyApp .v173-seasonal[data-season="winter"]{background:linear-gradient(180deg,#e9eaf5 0,#fffaf1 320px,#fffaf1 100%)!important}
+#storyApp .v173-seasonal[data-season="winter"] .v173-illustration{height:320px;background-size:cover;background-position:center 39%}
+#storyApp .v173-seasonal[data-season="winter"] .v168-photos{background:#fff9f0c7;border-radius:20px;padding:20px 12px 23px;grid-template-columns:repeat(2,minmax(0,1fr));gap:19px 12px}
+#storyApp .v173-seasonal[data-season="winter"] .v168-photos figure:first-child{grid-column:auto;width:100%;justify-self:stretch}
+#storyApp .v173-seasonal[data-season="winter"] .v168-photos figure{padding:8px 8px 18px;border-radius:5px}
+#storyApp .v173-seasonal[data-season="winter"] .v168-photos figure img{aspect-ratio:1.25/1}
+#storyApp .v173-seasonal[data-season="winter"] .v168-head h3{font-family:'Nanum Myeongjo','Batang',serif;font-weight:800;color:#42362f!important}
+#storyApp .v173-seasonal[data-season="winter"] .v168-stats>div{background:#fff3d7!important;border:1px solid #e7d7b4}
+#storyApp .v173-seasonal[data-season="winter"] section{background:#fffaf3e8}
