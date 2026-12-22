@@ -908,3 +908,21 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 #storyMonthSummary .v168-report, #storyMonthSummary .v168-report :is(h3,h4,p,span,strong,b,figcaption,blockquote,label,div,section){color:#1c2e45!important;opacity:1!important;text-shadow:none!important}
 #storyMonthSummary .v168-report :is(small,.v168-empty){color:#40516a!important;opacity:1!important;text-shadow:none!important}
 #storyMonthSummary .v168-report :is(button,textarea,input){color:#172a40!important;opacity:1!important;text-shadow:none!important}
+
+/* V171 monthly representative photo selection and PNG download */
+#storyMonthSummary .v171-mood-line{display:inline-block;margin-top:4px}
+#storyMonthSummary .v171-actions{display:flex;gap:8px;margin:10px 0;flex-wrap:wrap}
+#storyMonthSummary .v171-actions button{flex:1 1 110px;min-height:42px;border:1px solid #cbb58d!important;border-radius:10px;background:#ead9b9!important;font-size:13px;font-weight:700;padding:8px}
+#storyMonthSummary .v171-actions button:disabled{opacity:.55!important}
+#storyMonthSummary .v171-picker[hidden]{display:none!important}
+#storyMonthSummary .v171-picker{background:#f2e9dc!important;border:1px solid #d5c4a8;border-radius:13px;padding:10px;margin:10px 0}
+#storyMonthSummary .v171-picker p{font-size:13px;margin:4px 0 8px;line-height:1.5}
+#storyMonthSummary .v171-picker-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;max-height:360px;overflow:auto}
+#storyMonthSummary .v171-picker-grid button{background:#fffaf0!important;border:2px solid transparent;border-radius:10px;padding:3px;min-width:0;overflow:hidden;text-align:center}
+#storyMonthSummary .v171-picker-grid button[aria-pressed="true"]{border-color:#9d7435!important;box-shadow:0 0 0 1px #9d7435 inset}
+#storyMonthSummary .v171-picker-img{display:block;position:relative;aspect-ratio:1;background:#e1d7c6!important;border-radius:6px;overflow:hidden}
+#storyMonthSummary .v171-picker-img img{width:100%;height:100%;object-fit:cover;display:block}
+#storyMonthSummary .v171-picker-img img[hidden]{display:none!important}
+#storyMonthSummary .v171-order{position:absolute;top:4px;right:4px;border-radius:50%;width:23px;height:23px;background:#f3d58b!important;display:grid;place-items:center;font-size:13px;font-weight:700}
+#storyMonthSummary .v171-order:empty{display:none}
+#storyMonthSummary .v171-picker-grid small{display:block;font-size:11px;margin-top:4px}
