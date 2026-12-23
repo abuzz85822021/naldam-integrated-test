@@ -14,7 +14,14 @@ function records(date){return (state().records||[]).filter(r=>r.date===date).sor
 function manageEntries(date){
  const rs=records(date).filter(r=>['breakfast','lunch','dinner','snack','exercise'].includes(r.category));
  if(!rs.length)return '<p class="st-muted">아직 식사나 활동 기록이 없어요.</p>';
- return rs.map(r=>`<div class="st-manage-entry"><div><strong>${esc(label[r.category]||r.category)}</strong><p>${esc(r.memo||'내용 없음')}</p>${r.photoLocalId?`<img data-photo="${esc(r.photoLocalId)}" hidden alt="기록 사진" style="width:90px;max-height:90px;object-fit:cover;border-radius:9px">`:''}</div><div class="st-manage-actions"><button type="button" data-record-edit="${esc(r.id)}">수정</button><button type="button" data-record-delete="${esc(r.id)}">삭제</button></div></div>`).join('');
+ const groups=[['breakfast','☀️ 아침'],['lunch','🍱 점심'],['dinner','🌙 저녁'],['snack','🍎 간식'],['exercise','🚶 활동']];
+ return groups.map(([cat,title])=>{
+  const items=rs.filter(r=>r.category===cat);
+  if(!items.length)return '';
+  const photos=items.filter(r=>r.photoLocalId);
+  const tiles=items.map(r=>`<div class="st-diary-photo-tile${r.photoLocalId?' has-photo':' no-photo'}">${r.photoLocalId?`<img data-photo="${esc(r.photoLocalId)}" hidden alt="${esc(title)} 기록 사진">`:''}<p>${esc(r.memo||'사진으로 남긴 순간')}</p><div class="st-manage-actions"><button type="button" data-record-edit="${esc(r.id)}">수정</button><button type="button" data-record-delete="${esc(r.id)}">삭제</button></div></div>`).join('');
+  return `<section class="st-diary-meal-group"><div class="st-diary-meal-heading"><strong>${title}</strong>${photos.length>1?`<small>📷 ${photos.length}장</small>`:''}</div><div class="st-diary-photo-grid${photos.length>1?' is-collage':''}${photos.length%2===1&&photos.length>1?' odd-count':''}">${tiles}</div></section>`;
+ }).join('');
 }
 function updateEntry(id,remove){
  const ds=fmt(viewDate),s=state(),r=(s.records||[]).find(x=>x.id===id&&x.date===ds);

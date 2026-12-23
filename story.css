@@ -1116,3 +1116,19 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 #storyApp .st-memory-photos{align-items:start}
 #storyApp .st-memory-photos figure{overflow:hidden}
 #storyApp .st-memory-photos img{aspect-ratio:1/1;height:auto;object-fit:cover}
+
+/* V182 — diary saved meal photos: same compact collage as memory calendar. */
+#storyApp #storyManageEntries .st-diary-meal-group{margin:14px 0 18px;padding:12px;border:1px solid rgba(220,185,120,.36);border-radius:16px;background:rgba(255,255,255,.035)}
+#storyApp #storyManageEntries .st-diary-meal-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;font-size:16px}
+#storyApp #storyManageEntries .st-diary-meal-heading small{font-size:12px;opacity:.8}
+#storyApp #storyManageEntries .st-diary-photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;align-items:start}
+#storyApp #storyManageEntries .st-diary-photo-tile{min-width:0;overflow:hidden;border-radius:12px;background:rgba(255,255,255,.06);padding:5px;box-sizing:border-box}
+#storyApp #storyManageEntries .st-diary-photo-tile.has-photo img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:9px}
+#storyApp #storyManageEntries .st-diary-photo-tile img[hidden]{display:none!important}
+#storyApp #storyManageEntries .st-diary-photo-tile p{font-size:12px;line-height:1.45;margin:7px 3px;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+#storyApp #storyManageEntries .st-diary-photo-tile .st-manage-actions{display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap}
+#storyApp #storyManageEntries .st-diary-photo-tile .st-manage-actions button{font-size:12px;padding:6px 9px;min-height:30px}
+#storyApp #storyManageEntries .st-diary-photo-grid.odd-count>.st-diary-photo-tile:first-child{grid-column:1/-1}
+#storyApp #storyManageEntries .st-diary-photo-grid.odd-count>.st-diary-photo-tile:first-child img{aspect-ratio:1.7/1}
+#storyApp #storyManageEntries .st-diary-photo-grid:not(.is-collage)>.st-diary-photo-tile{grid-column:1/-1}
+#storyApp #storyManageEntries .st-diary-photo-grid:not(.is-collage)>.st-diary-photo-tile img{max-height:280px;aspect-ratio:1.5/1}
