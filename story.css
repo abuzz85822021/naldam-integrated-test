@@ -1176,3 +1176,26 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 #storyApp #storyMonthSummary .v183-album .v180-note-editor textarea{box-sizing:border-box!important;width:100%!important;min-height:100px!important;background:#fffcf7!important;border:1px solid #e0cdb2!important;border-radius:8px!important}
 #storyApp #storyMonthSummary .v183-album .v180-note-editor #v168Save{width:100%!important}
 @media(min-width:700px){#storyApp #storyMonthSummary .v183-album{max-width:760px!important;margin:auto!important;padding-left:40px!important;padding-right:40px!important}#storyApp #storyMonthSummary .v183-album .v168-photos{gap:28px 25px!important}#storyApp #storyMonthSummary .v183-album .v168-stats{gap:12px!important}}
+
+/* V184 — approved-reference canvas album. All artwork and contents are one real
+   canvas shared by screen and PNG; no legacy scrapbook card style can override it. */
+#storyApp #storyMonthSummary{padding:0!important;background:transparent!important;white-space:normal!important}
+#storyApp #storyMonthSummary .v184-monthly{display:block!important;width:100%!important;max-width:100%!important;overflow:visible!important;background:none!important;color:#543527!important;line-height:1.35!important}
+#storyApp #storyMonthSummary .v184-art{width:100%;background:#f8f1e7;border-radius:17px;overflow:hidden;box-shadow:0 9px 24px rgba(9,15,35,.22);line-height:0}
+#storyApp #storyMonthSummary #v184Canvas{width:100%!important;max-width:100%!important;height:auto!important;display:block!important;aspect-ratio:2/3;background:#fff6ed}
+#storyApp #storyMonthSummary .v184-top-tools{display:flex;justify-content:center;align-items:center;gap:9px;margin:0 0 12px;padding:7px 10px;border:1px solid rgba(236,202,155,.6);border-radius:15px;background:#fff8e9!important;color:#563a2b!important;box-shadow:0 3px 9px #0001}
+#storyApp #storyMonthSummary .v184-top-tools label{display:flex;align-items:center;justify-content:center;gap:5px;min-width:0;color:#563a2b!important;white-space:nowrap;font-size:13px}
+#storyApp #storyMonthSummary .v184-top-tools input{box-sizing:border-box;width:150px;max-width:100%;background:#fffdfa!important;color:#423127!important;border:1px solid #debe8d!important;border-radius:9px;padding:7px 8px!important;font-size:13px!important;height:38px}
+#storyApp #storyMonthSummary .v184-top-tools button{flex:0 0 37px;width:37px;height:38px;border:1px solid #dec697!important;border-radius:10px;background:#fff8e8!important;color:#583e2d!important;font-size:25px!important;line-height:28px!important}
+#storyApp #storyMonthSummary .v184-buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:13px 0 10px}
+#storyApp #storyMonthSummary .v184-buttons button{flex:1 1 116px;border:1px solid #dbc397!important;border-radius:12px!important;background:#fff5de!important;color:#503829!important;min-height:39px;padding:8px!important;font-size:12px!important;font-weight:700!important;box-shadow:0 2px 5px #0001}
+#storyApp #storyMonthSummary .v184-buttons button:disabled{opacity:.5}
+#storyApp #storyMonthSummary .v184-note-editor[hidden]{display:none!important}
+#storyApp #storyMonthSummary .v184-note-editor{margin:12px 0;padding:15px;border:1px solid #ead9bc;background:#fff8e9!important;border-radius:15px;color:#493228!important}
+#storyApp #storyMonthSummary .v184-note-editor label{display:block;margin-bottom:7px;font-size:13px;font-weight:800;color:#493228!important}
+#storyApp #storyMonthSummary .v184-note-editor textarea{width:100%;min-height:125px;border:1px solid #d7c29f;border-radius:10px;background:#fffdfa!important;color:#3b302d!important;font-size:14px}
+#storyApp #storyMonthSummary .v184-note-editor button{background:#f5d891!important;border:0;border-radius:10px;padding:9px 14px;margin-top:9px;color:#493126!important;font-weight:800}
+#storyApp #storyMonthSummary .v184-note-editor p{font-size:12px;color:#34644b!important;margin-top:8px}
+#storyApp #storyMonthSummary .v171-picker{background:#fff9e9!important;color:#503829!important}
+#storyApp #storyMonthSummary .v171-picker *:not(button){color:#503829!important}
+@media(max-width:380px){#storyApp #storyMonthSummary .v184-top-tools input{width:124px!important;font-size:12px!important}#storyApp #storyMonthSummary .v184-buttons button{flex-basis:100px;font-size:11px!important}}
