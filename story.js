@@ -471,7 +471,61 @@ function conciseStoryPreview(key,main,sub){
  }
  return {title:textOf(main)||fallback,subtitle:textOf(sub).slice(0,70)};
 }
-function discovery(){const host=$('storyDiscoverCards');if(!host)return;const saved=new Set(favoriteItems().map(x=>x.id));host.innerHTML='<button type="button" class="st-fav-open">♡ 마음에 담은 문장 보기 ›</button>'+sections.map(([key,title,main,sub])=>{const canSave=['quote','creative','literature'].includes(key);const current=canSave?favoriteCurrent(key):null;const isSaved=current&&saved.has(current.id);return `<div class="st-discovery-wrap"><button type="button" class="st-discovery st-story-item" data-content="${key}"><b>${title}</b><span>${esc(conciseStoryPreview(key,main,sub).title)}</span>${conciseStoryPreview(key,main,sub).subtitle?`<small>${esc(conciseStoryPreview(key,main,sub).subtitle)}</small>`:''}<em>자세히 보기 ›</em></button>${canSave&&current?`<button type="button" class="st-fav-save ${isSaved?'is-saved':''}" data-favorite="${key}" aria-pressed="${isSaved?'true':'false'}">${isSaved?'♥ 담았어요':'♡ 담기'}</button>`:''}</div>`}).join('');host.querySelector('.st-fav-open').onclick=openFavorites;host.querySelectorAll('[data-content]').forEach(b=>b.onclick=()=>showContent(b.dataset.content));host.querySelectorAll('[data-favorite]').forEach(b=>b.onclick=()=>toggleFavorite(b.dataset.favorite))}
+// V188: all nine daily themes in one screen; concise previews use the original dated data.
+// Favorites remain a separate, prominent banner, not a duplicate menu tile.
+function storyV188Snippet(text,max=86){
+ const clean=String(text||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').replace(/^[\s“”"']+|[\s“”"']+$/g,'').trim();
+ if(clean.length<=max)return clean;
+ const first=clean.slice(0,max).replace(/\s+\S{1,10}$/,'').trim();return (first||clean.slice(0,max))+'…';
+}
+function storyV188Preview(key){
+ const source=sections.find(x=>x[0]===key);
+ const data=conciseStoryPreview(key,source?.[2],source?.[3]);
+ let line=data.title||'오늘의 이야기를 준비하고 있어요.';
+ let sub=data.subtitle||'';
+ if(key==='korea'||key==='world'){
+  const date=selected instanceof Date?selected:new Date();
+  const events=(historyEvents(date)[key]||[]);
+  if(events.length){
+   const e=events[0];
+   line=(e.year?e.year+'년 · ':'')+(e.title||'역사 이야기');
+   // A genuine excerpt of the verified record; do not generate a fictional event.
+   sub=storyV188Snippet(e.description||e.detail||e.why||'',75);
+   if(!sub&&events.length>1)sub='오늘의 사건 '+events.length+'건';
+  }
+ }else if(key==='literature')sub=storyV188Snippet(textOf('litBy')||'',48);
+ else if(key==='nature')sub=storyV188Snippet(textOf('natureText')||textOf('natureSeason'),55);
+ else if(key==='sky')sub=storyV188Snippet(textOf('skyDescription')||'',55);
+ else if(key==='anniv')sub=storyV188Snippet(data.subtitle,55);
+ return {title:storyV188Snippet(line,96),subtitle:storyV188Snippet(sub,80)};
+}
+function discovery(){
+ const host=$('storyDiscoverCards');if(!host)return;
+ const tiles=[
+  ['quote','⭐','오늘의 명언'],['creative','🌍','오늘의 영어'],['literature','📖','오늘의 명작'],
+  ['korea','🏛️','오늘의 한국사'],['world','🌐','오늘의 세계사'],['nature','🌱','자연의 달력'],
+  ['sky','🌙','오늘의 하늘'],['stars','✨','오늘의 별하늘'],['anniv','🎂','기념일·24절기']
+ ];
+ const saved=favoriteItems();
+ const favorite=saved.length?saved[0].text:'마음에 담은 문장을 이곳에서 다시 만나보세요.';
+ host.innerHTML=`<div class="st-v188-first">
+  <button type="button" class="st-v188-favorite" aria-label="마음에 담은 문장 목록 열기">
+   <span class="st-v188-fav-art" aria-hidden="true"></span>
+   <span class="st-v188-fav-copy"><strong>♡ 마음에 담은 문장 <span aria-hidden="true">›</span></strong><span class="st-v188-fav-preview">${esc(storyV188Snippet(favorite,85))}</span></span>
+  </button>
+  <div class="st-v188-grid">${tiles.map(([key,icon,title])=>{
+   const preview=storyV188Preview(key);
+   return `<button type="button" class="st-v188-tile st-v188-${key}" data-content="${key}" aria-label="${title}: ${esc(storyV188Snippet(preview.title,70))}. 자세히 보기">
+    <span class="st-v188-title"><span class="st-v188-title-icon" aria-hidden="true">${icon}</span><strong>${title}</strong><span class="st-v188-arrow" aria-hidden="true">›</span></span>
+    <span class="st-v188-text">${esc(preview.title)}</span>
+    ${preview.subtitle?`<span class="st-v188-sub">${esc(preview.subtitle)}</span>`:''}
+    <span class="st-v188-art" aria-hidden="true"></span>
+   </button>`;
+  }).join('')}</div>
+ </div>`;
+ host.querySelectorAll('[data-content]').forEach(b=>b.onclick=()=>showContent(b.dataset.content));
+ host.querySelector('.st-v188-favorite').onclick=openFavorites;
+}
 function explainStory(key){
  const plain=(id)=>textOf(id).replace(/\s+/g,' ').trim();
  if(key==='quote'){
