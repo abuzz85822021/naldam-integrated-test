@@ -1,0 +1,221 @@
+/* 날담 V185 — 홈 화면 한 장 배치 + 9개 일러스트 타일.
+   모든 규칙은 Story 홈에만 적용하며 기록/달력/건강 데이터 로직은 변경하지 않습니다. */
+#storyApp{--nd-nav-height:clamp(60px,8.5dvh,75px)}
+
+/* 공통 5개 하단 메뉴: 다른 페이지의 내용은 바꾸지 않습니다. */
+#storyApp .st-tabs{
+  height:var(--nd-nav-height)!important;
+  min-height:0!important;
+  box-sizing:border-box!important;
+  position:fixed!important;bottom:0!important;left:50%!important;right:auto!important;
+  transform:translateX(-50%)!important;width:min(100%,580px)!important;
+  display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;
+  align-items:stretch!important;gap:2px!important;
+  padding:5px 7px max(5px,env(safe-area-inset-bottom,0px))!important;
+  background:linear-gradient(155deg,#142d53f7,#091b3afc)!important;
+  border:1px solid #a7d7ff!important;border-bottom:0!important;
+  border-radius:23px 23px 0 0!important;
+  box-shadow:0 -7px 24px #06142b77,inset 0 1px 0 #ffffff35!important;
+  z-index:5010!important;
+}
+#storyApp .st-tabs button{
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  justify-content:center!important;gap:1px!important;min-width:0!important;width:100%!important;
+  height:100%!important;margin:0!important;padding:2px 1px!important;
+  color:#f1f5ff!important;background:transparent!important;border:1px solid transparent!important;
+  border-radius:17px!important;font-weight:750!important;font-size:clamp(9px,2.55vw,12px)!important;
+  letter-spacing:-.055em!important;line-height:1.12!important;white-space:nowrap!important;
+}
+#storyApp .st-tabs button>span:not(.st-character-nav-wrap){font-size:clamp(20px,5.6vw,27px)!important;line-height:1.08!important;margin:0 0 2px!important;filter:drop-shadow(0 2px 4px #061a3bbb)}
+#storyApp .st-tabs button.active{
+  color:#16284a!important;background:linear-gradient(160deg,#fff9d9,#ffdf86)!important;
+  border-color:#fff3c8!important;box-shadow:0 0 13px #ffe39460!important;text-shadow:none!important;
+}
+#storyApp .st-tabs .st-character-nav-wrap{height:27px!important;margin-bottom:2px!important}
+#storyApp .st-tabs .st-character-nav-icon{height:27px!important;width:31px!important;object-fit:contain!important}
+
+/* 홈만 스크롤 없이 화면 높이를 꽉 사용하도록 비율 재배치합니다. */
+#storyApp[data-page="home"]{overflow:hidden!important;overscroll-behavior:none;background:linear-gradient(180deg,#08213e,#17456d 64%,#0b294e)!important}
+#storyApp[data-page="home"] > .st-top{display:none!important}
+#storyApp[data-page="home"] .st-content{
+  height:calc(100dvh - var(--nd-nav-height))!important;
+  max-width:580px!important;box-sizing:border-box!important;
+  margin:0 auto!important;padding:4px 9px 5px!important;
+  overflow:hidden!important;
+}
+#storyApp[data-page="home"] .st-view[data-view="home"]{height:100%!important;min-height:0!important;margin:0!important;padding:0!important;overflow:hidden!important}
+#storyApp[data-page="home"] #todayAtlas{
+  display:grid!important;grid-template-rows:minmax(0,clamp(145px,26dvh,220px)) auto auto minmax(0,1fr) auto!important;
+  gap:clamp(4px,.85dvh,8px)!important;
+  height:100%!important;min-height:0!important;padding:0!important;margin:0!important;
+  align-items:stretch!important;box-sizing:border-box!important;
+}
+#storyApp[data-page="home"] .st-home-cards,
+#storyApp[data-page="home"] .st-home-foot{display:none!important}
+
+/* 상단 배너는 기존 캐릭터별 이미지를 그대로 유지합니다. */
+#storyApp[data-page="home"] #todayAtlas .ta-hero{
+  width:100%!important;height:100%!important;min-height:0!important;margin:0!important;
+  border:1px solid #94c7e8!important;border-radius:18px!important;
+  background-size:100% 100%!important;background-position:center center!important;
+  overflow:hidden!important;box-shadow:0 7px 20px #0004!important;
+}
+#storyApp[data-page="home"] #todayAtlas .ta-hero-content{
+  top:clamp(9px,1.8dvh,16px)!important;left:clamp(12px,3vw,18px)!important;
+  right:auto!important;width:54%!important;max-width:54%!important;
+  display:block!important;text-align:left!important;
+}
+#storyApp[data-page="home"] #todayAtlas .ta-kicker{font-size:clamp(19px,5.2vw,26px)!important;line-height:1.1!important}
+#storyApp[data-page="home"] #todayAtlas .ta-home-date{font-size:clamp(9px,2.55vw,12px)!important;margin:clamp(4px,.8dvh,9px) 0 0!important;white-space:nowrap!important}
+#storyApp[data-page="home"] #todayAtlas .ta-hero h1{
+  margin:clamp(7px,1.2dvh,12px) 0 clamp(6px,1dvh,9px)!important;
+  font-size:clamp(23px,6.25vw,31px)!important;line-height:1.09!important;
+  letter-spacing:-.055em!important;color:#ffe7a9!important;
+}
+#storyApp[data-page="home"] #todayAtlas .ta-motto{margin:0!important;padding:0!important;max-width:100%!important}
+#storyApp[data-page="home"] #todayAtlas .ta-motto strong{font-size:clamp(9px,2.5vw,12px)!important;line-height:1.32!important;font-weight:700!important}
+#storyApp[data-page="home"] #todayAtlas .ta-motto span{display:block!important;font-size:clamp(8px,1.9vw,10px)!important;line-height:1.2!important;margin-top:clamp(3px,.65dvh,6px)!important}
+
+/* 연간 진행률: 기존 실시간 날짜 계산 유지 */
+#storyApp[data-page="home"] #todayAtlas .ta-year-summary{
+  display:flex!important;align-content:center!important;align-items:center!important;
+  justify-content:space-between!important;flex-wrap:wrap!important;
+  margin:0 3px!important;padding:0!important;gap:3px 6px!important;
+  font-size:clamp(10px,2.75vw,13px)!important;line-height:1.2!important;
+}
+#storyApp[data-page="home"] #todayAtlas .ta-year-summary .ta-daycount{font-size:inherit!important}
+#storyApp[data-page="home"] #todayAtlas .ta-year-summary .ta-progress{
+  flex-basis:100%!important;max-width:none!important;width:100%!important;
+  height:5px!important;margin:2px 0 0!important;
+  border-radius:20px!important;background:#52677b!important;
+}
+#storyApp[data-page="home"] #todayAtlas .ta-year-summary #taYearBar{background:linear-gradient(90deg,#fff0a1,#ffbd57)!important}
+
+/* 오늘의 흐름 카드: 기존 시계와 키/체중 버튼을 그대로 사용 */
+#storyApp[data-page="home"] #todayAtlas .v100-time-card{
+  box-sizing:border-box!important;display:block!important;height:auto!important;min-height:0!important;
+  padding:clamp(7px,1dvh,11px) clamp(10px,2.8vw,14px)!important;
+  margin:0!important;border:1.5px solid #9dd5f5!important;border-radius:17px!important;
+  background:linear-gradient(125deg,#244766,#173552)!important;color:#fff!important;
+  box-shadow:0 5px 17px #031d3e44!important;
+}
+#storyApp[data-page="home"] #todayAtlas .v103-flow-row{grid-template-columns:1.04fr 1fr!important;gap:7px!important}
+#storyApp[data-page="home"] #todayAtlas .v103-flow-title{font-size:clamp(14px,3.75vw,19px)!important;line-height:1.1!important;white-space:nowrap!important}
+#storyApp[data-page="home"] #todayAtlas .v103-flow-left small{font-size:clamp(9px,2.25vw,11px)!important;margin-top:4px!important;line-height:1.25!important}
+#storyApp[data-page="home"] #todayAtlas .v103-stats{padding-left:7px!important;min-width:0!important;border-left-color:#97b9d5!important}
+#storyApp[data-page="home"] #todayAtlas .v103-stats b{font-size:clamp(9px,2.5vw,12px)!important;margin-bottom:4px!important}
+#storyApp[data-page="home"] #todayAtlas .v103-stats span{font-size:clamp(9px,2.3vw,12px)!important;padding:5px 2px!important;background:#ffe496!important;color:#18314d!important}
+#storyApp[data-page="home"] #todayAtlas .v103-flow-bottom{margin-top:7px!important;gap:7px!important}
+#storyApp[data-page="home"] #todayAtlas .v103-flow-bottom .ta-progress{height:7px!important;margin:0!important;background:#756e86!important}
+#storyApp[data-page="home"] #todayAtlas .v102-time-values{gap:6px!important}
+#storyApp[data-page="home"] #todayAtlas .v102-time-values time{font-size:clamp(10px,2.55vw,12px)!important;color:#fff6e8!important}
+#storyApp[data-page="home"] #todayAtlas .v102-time-values strong{font-size:clamp(11px,2.8vw,13px)!important;color:#b9ebff!important}
+
+/* 9개 메뉴: 내용은 DOM 텍스트라 실시간 값과 카드 클릭이 그대로 동작합니다. */
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards{
+  display:block!important;min-width:0!important;min-height:0!important;
+  width:100%!important;height:100%!important;margin:0!important;padding:0!important;
+}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid{
+  display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  grid-template-rows:repeat(3,minmax(0,1fr))!important;
+  width:100%!important;height:100%!important;min-height:0!important;
+  margin:0!important;gap:clamp(4px,.8dvh,8px)!important;
+}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card{
+  box-sizing:border-box!important;position:relative!important;min-width:0!important;
+  width:100%!important;height:100%!important;min-height:0!important;
+  margin:0!important;padding:clamp(28px,5.2dvh,43px) 3px 4px!important;
+  display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:center!important;
+  gap:clamp(1px,.3dvh,3px)!important;text-align:center!important;
+  border:1.4px solid #c5e6ff!important;border-radius:17px!important;
+  box-shadow:0 3px 10px #061e3e55,inset 0 1px 0 #ffffff55!important;
+  background-position:center!important;background-repeat:no-repeat!important;
+  background-size:100% 100%!important;overflow:hidden!important;
+  transition:transform .12s ease,filter .12s ease!important;
+}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card:active{transform:scale(.97)!important;filter:brightness(1.12)!important}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card::after{content:''!important;display:none!important}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card h3{
+  display:block!important;width:100%!important;margin:0!important;
+  color:#fff9ef!important;text-align:center!important;text-shadow:0 2px 4px #071c3bbf!important;
+  font-weight:800!important;font-size:clamp(10px,2.95vw,15px)!important;
+  letter-spacing:-.06em!important;line-height:1.13!important;
+  white-space:normal!important;word-break:keep-all!important;
+}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card strong{
+  display:-webkit-box!important;max-width:100%!important;margin:0!important;
+  color:#fff9e9!important;text-align:center!important;text-shadow:0 2px 4px #071c3bdf!important;
+  font-size:clamp(9px,2.54vw,13px)!important;line-height:1.16!important;font-weight:700!important;
+  overflow:hidden!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:2!important;
+  white-space:pre-line!important;word-break:keep-all!important;
+}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card p,
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card button{display:none!important}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card .v103-arrow{display:none!important}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card[data-home-tile="health"]{background-image:url('./assets/home-tile-health-v185.webp')!important}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card[data-home-tile="weather"]{background-image:url('./assets/home-tile-weather-v185.webp')!important}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card[data-home-tile="moon"]{background-image:url('./assets/home-tile-moon-v185.webp')!important}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card[data-home-tile="season"]{background-image:url('./assets/home-tile-season-v185.webp')!important}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card[data-home-tile="zodiac"]{background-image:url('./assets/home-tile-zodiac-v185.webp')!important}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card[data-home-tile="sun"]{background-image:url('./assets/home-tile-sun-v185.webp')!important}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card[data-home-tile="lunar"]{background-image:url('./assets/home-tile-lunar-v185.webp')!important}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card[data-home-tile="flower"]{background-image:url('./assets/home-tile-flower-v185.webp')!important}
+#storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card[data-home-tile="memory"]{background-image:url('./assets/home-tile-memory-v185.webp')!important}
+
+#storyApp[data-page="home"] #todayAtlas .ta-record{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  position:relative!important;min-height:0!important;height:clamp(43px,6.65dvh,57px)!important;
+  width:100%!important;box-sizing:border-box!important;
+  margin:0!important;padding:8px 35px 8px 10px!important;
+  border:1.5px solid #f7f8fb!important;border-radius:99px!important;
+  color:#132e50!important;background:linear-gradient(105deg,#fff0b8 10%,#fff8d9 44%,#b0e7fa 100%)!important;
+  box-shadow:0 5px 18px #03254750,inset 0 1px 0 #ffffffb7!important;
+  font-size:clamp(14px,4vw,19px)!important;font-weight:850!important;letter-spacing:-.04em!important;
+}
+#storyApp[data-page="home"] #todayAtlas .ta-record::after{
+  content:'🐈'!important;display:block!important;position:absolute!important;
+  right:12px!important;top:50%!important;transform:translateY(-50%)!important;
+  font-size:clamp(22px,5.5vw,32px)!important;
+}
+
+@media(max-width:365px){
+ #storyApp[data-page="home"] .st-content{padding-left:5px!important;padding-right:5px!important}
+ #storyApp[data-page="home"] #todayAtlas .ta-hero-content{width:57%!important;max-width:57%!important}
+ #storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card{border-radius:13px!important;padding-top:clamp(22px,4.5dvh,35px)!important}
+ #storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card h3{font-size:clamp(9px,2.8vw,12px)!important}
+ #storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card strong{font-size:clamp(8px,2.5vw,11px)!important}
+}
+@media(max-height:690px) and (orientation:portrait){
+ #storyApp{--nd-nav-height:63px}
+ #storyApp[data-page="home"] #todayAtlas{grid-template-rows:minmax(0,23dvh) auto auto minmax(0,1fr) auto!important;gap:4px!important}
+ #storyApp[data-page="home"] #todayAtlas .ta-hero h1{font-size:clamp(19px,5.7vw,25px)!important;margin:4px 0!important}
+ #storyApp[data-page="home"] #todayAtlas .ta-motto span{display:none!important}
+ #storyApp[data-page="home"] #todayAtlas .v100-time-card{padding:6px 10px!important}
+ #storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card{padding-top:clamp(18px,4.1dvh,28px)!important}
+ #storyApp[data-page="home"] #todayAtlas .ta-record{height:41px!important}
+}
+/* 짧은 화면과 가로 모드에서는 버튼을 숨기는 대신 안전하게 스크롤합니다. */
+@media(max-height:550px), (orientation:landscape){
+ #storyApp[data-page="home"]{overflow-y:auto!important}
+ #storyApp[data-page="home"] .st-content{height:auto!important;min-height:calc(100dvh - var(--nd-nav-height))!important;overflow:visible!important}
+ #storyApp[data-page="home"] .st-view[data-view="home"]{height:auto!important;overflow:visible!important}
+ #storyApp[data-page="home"] #todayAtlas{height:auto!important;grid-template-rows:170px auto auto auto auto!important}
+ #storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid{height:auto!important;grid-template-rows:repeat(3,90px)!important}
+ #storyApp[data-page="home"] .st-content{padding-bottom:calc(var(--nd-nav-height) + 14px)!important}
+}
+/* Highest-specificity override for legacy V68/V72 banner heights: the original
+   68vw minimum must not extend into the year summary on compact phones. */
+#storyApp[data-character][data-page="home"] #todayAtlas .ta-hero{
+ height:100%!important;min-height:0!important;background-size:100% 100%!important;
+ background-position:center!important;
+}
+#storyApp[data-character][data-page="home"] #todayAtlas .ta-hero-content{
+ top:clamp(9px,1.8dvh,16px)!important;left:clamp(12px,3vw,18px)!important;
+ width:54%!important;max-width:54%!important;right:auto!important;
+}
+/* Reuse the actual V184 seasonal mug-and-scarf artwork in the smaller banner. */
+#storyApp[data-page="home"][data-character="sheep"] #todayAtlas .ta-hero{background-image:url('./assets/v99-sheep-home.webp')!important}
+#storyApp[data-page="home"][data-character="dragon"] #todayAtlas .ta-hero{background-image:url('./assets/v99-dragon-home.webp')!important}
+#storyApp[data-page="home"][data-character="cat"] #todayAtlas .ta-hero{background-image:url('./assets/v99-cat-home.webp')!important}
+#storyApp[data-page="home"][data-character="penguin"] #todayAtlas .ta-hero{background-image:url('./assets/v99-penguin-home.webp')!important}
