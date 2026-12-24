@@ -1450,3 +1450,118 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
  #storyApp[data-page="discover"] .st-v188-title-icon{font-size:11px!important}
 }
 
+
+
+/* V191: restore the V188 design with a readable live title and clean 9 cards.
+ * For the penguin winter banner, use the original text-free art, so the heading
+ * is live text and cannot be masked by a cached image or appear twice.
+ * Other pages and the other characters' seasonal banners are unchanged. */
+#storyApp#storyApp[data-page="discover"][data-character="penguin"]:not([hidden]) > .st-top{
+ background-image:linear-gradient(90deg,rgba(4,15,44,.36) 0%,rgba(4,15,44,.12) 52%,transparent 76%),url('./assets/season-penguin-inner.webp')!important;
+ background-size:cover!important;
+ background-position:center center!important;
+ height:clamp(155px,25dvh,232px)!important;
+ margin:4px auto 8px!important;
+ border:1px solid #b7dfff!important;
+ border-radius:23px!important;
+}
+#storyApp[data-page="discover"] .season-header-copy,
+#storyApp[data-page="discover"][data-character="penguin"] .season-header-copy{
+ display:flex!important;flex-direction:column!important;align-items:flex-start!important;
+ position:absolute!important;top:clamp(13px,2.6dvh,23px)!important;left:clamp(17px,4vw,24px)!important;
+ z-index:10!important;width:59%!important;max-width:59%!important;height:auto!important;
+ margin:0!important;padding:0!important;overflow:visible!important;clip:auto!important;
+ clip-path:none!important;white-space:normal!important;opacity:1!important;visibility:visible!important;
+ pointer-events:none!important;color:#fff2d9!important;text-shadow:0 2px 4px rgba(0,10,37,.85)!important;
+}
+#storyApp[data-page="discover"] .season-header-copy .season-logo{
+ display:block!important;position:relative!important;font-weight:900!important;
+ font-size:clamp(17px,4.5vw,25px)!important;line-height:1.12!important;
+ color:#fff0ca!important;margin:0 0 clamp(10px,2dvh,21px)!important;
+}
+#storyApp[data-page="discover"] #seasonPageHeading{
+ display:block!important;position:relative!important;font-weight:900!important;
+ font-size:clamp(24px,6.6vw,35px)!important;line-height:1.13!important;
+ letter-spacing:-.055em!important;color:#fff1cd!important;
+ max-width:100%!important;margin:0 0 8px!important;padding:0!important;
+ opacity:1!important;visibility:visible!important;white-space:normal!important;
+}
+#storyApp[data-page="discover"] #seasonPageHeading::before,
+#storyApp[data-page="discover"] #seasonPageHeading::after{
+ content:none!important;display:none!important;
+}
+#storyApp[data-page="discover"] #seasonPageSubtitle{
+ display:block!important;position:relative!important;font-weight:700!important;
+ font-size:clamp(11px,3vw,15px)!important;line-height:1.4!important;
+ color:#fff6e4!important;max-width:100%!important;margin:0!important;
+ opacity:1!important;visibility:visible!important;
+ overflow-wrap:keep-all!important;word-break:keep-all!important;
+}
+/* One clean label row; remove every preview from the grid but not from the
+   larger saved-sentence banner. There are no tinted pseudo-element overlays. */
+#storyApp[data-page="discover"] .st-v188-tile{
+ display:flex!important;flex-direction:column!important;justify-content:flex-start!important;
+ padding:clamp(7px,1.2dvh,11px) 3px 2px!important;
+ background-image:none!important;filter:none!important;
+ box-shadow:0 3px 10px rgba(0,21,58,.16)!important;
+ border:1.5px solid rgba(255,250,246,.97)!important;
+}
+#storyApp[data-page="discover"] .st-v188-tile::before,
+#storyApp[data-page="discover"] .st-v188-tile::after,
+#storyApp[data-page="discover"] .st-v188-title::before,
+#storyApp[data-page="discover"] .st-v188-title::after{
+ content:none!important;display:none!important;
+}
+#storyApp[data-page="discover"] .st-v188-title{
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ position:relative!important;z-index:3!important;isolation:isolate!important;
+ width:100%!important;height:auto!important;min-height:24px!important;
+ padding:0!important;margin:0!important;overflow:visible!important;
+ font-size:clamp(11px,3.35vw,15px)!important;line-height:1.2!important;
+ letter-spacing:-.05em!important;color:#142441!important;white-space:nowrap!important;
+ text-shadow:none!important;filter:none!important;
+}
+#storyApp[data-page="discover"] .st-v188-title-icon{font-size:clamp(11px,3.7vw,18px)!important;line-height:1!important}
+#storyApp[data-page="discover"] .st-v188-arrow{font-size:clamp(12px,3.5vw,17px)!important;line-height:1!important}
+#storyApp[data-page="discover"] .st-v188-text,
+#storyApp[data-page="discover"] .st-v188-sub{display:none!important}
+#storyApp[data-page="discover"] .st-v188-art{
+ display:block!important;z-index:0!important;position:absolute!important;
+ left:0!important;right:0!important;bottom:0!important;
+ width:100%!important;height:75%!important;
+ background-size:100% auto!important;background-position:center bottom!important;
+ background-repeat:no-repeat!important;opacity:1!important;filter:none!important;
+ transform:none!important;mix-blend-mode:normal!important;pointer-events:none!important;
+}
+#storyApp[data-page="discover"] .st-v188-favorite{filter:none!important;isolation:isolate!important}
+/* Keep the three rows on screen without vertically stretching the paintings. */
+#storyApp[data-page="discover"] .st-v188-first{gap:8px!important}
+#storyApp[data-page="discover"] .st-v188-grid{
+ flex:0 0 auto!important;min-height:0!important;
+ height:clamp(239px,42dvh,380px)!important;
+ grid-template-columns:repeat(3,minmax(0,1fr))!important;
+ grid-template-rows:repeat(3,minmax(0,1fr))!important;
+ gap:7px!important;
+}
+#storyApp[data-page="discover"] .st-v188-favorite{
+ flex:0 0 clamp(61px,10.4dvh,89px)!important;
+}
+@media(max-height:720px){
+ #storyApp#storyApp[data-page="discover"][data-character="penguin"]:not([hidden]) > .st-top{
+  height:clamp(142px,24dvh,178px)!important;
+ }
+ #storyApp[data-page="discover"] .season-header-copy{top:10px!important}
+ #storyApp[data-page="discover"] .season-header-copy .season-logo{font-size:17px!important;margin-bottom:8px!important}
+ #storyApp[data-page="discover"] #seasonPageHeading{font-size:clamp(21px,6vw,27px)!important;margin-bottom:5px!important}
+ #storyApp[data-page="discover"] #seasonPageSubtitle{font-size:clamp(10px,2.8vw,12px)!important;line-height:1.32!important}
+ #storyApp[data-page="discover"] .st-v188-favorite{flex-basis:clamp(49px,9.5dvh,66px)!important}
+ #storyApp[data-page="discover"] .st-v188-grid{height:clamp(225px,41dvh,300px)!important;gap:5px!important}
+ #storyApp[data-page="discover"] .st-v188-first{gap:6px!important}
+ #storyApp[data-page="discover"] .st-v188-tile{padding:5px 2px 2px!important}
+ #storyApp[data-page="discover"] .st-v188-title{min-height:18px!important;font-size:clamp(10px,3.05vw,12.5px)!important}
+ #storyApp[data-page="discover"] .st-v188-title-icon{font-size:12px!important}
+}
+@media(max-width:360px){
+ #storyApp[data-page="discover"] .st-v188-title{font-size:10.2px!important;letter-spacing:-.075em!important}
+ #storyApp[data-page="discover"] .st-v188-title-icon{font-size:11px!important}
+}
