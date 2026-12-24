@@ -471,7 +471,7 @@ function conciseStoryPreview(key,main,sub){
  }
  return {title:textOf(main)||fallback,subtitle:textOf(sub).slice(0,70)};
 }
-// V189: nine uncluttered menu titles; full original dated data is shown on card click.
+// V188: all nine daily themes in one screen; concise previews use the original dated data.
 // Favorites remain a separate, prominent banner, not a duplicate menu tile.
 function storyV188Snippet(text,max=86){
  const clean=String(text||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').replace(/^[\s“”"']+|[\s“”"']+$/g,'').trim();
@@ -514,8 +514,11 @@ function discovery(){
    <span class="st-v188-fav-copy"><strong>♡ 마음에 담은 문장 <span aria-hidden="true">›</span></strong><span class="st-v188-fav-preview">${esc(storyV188Snippet(favorite,85))}</span></span>
   </button>
   <div class="st-v188-grid">${tiles.map(([key,icon,title])=>{
-   return `<button type="button" class="st-v188-tile st-v188-${key}" data-content="${key}" aria-label="${title} 자세히 보기">
+   const preview=storyV188Preview(key);
+   return `<button type="button" class="st-v188-tile st-v188-${key}" data-content="${key}" aria-label="${title}: ${esc(storyV188Snippet(preview.title,70))}. 자세히 보기">
     <span class="st-v188-title"><span class="st-v188-title-icon" aria-hidden="true">${icon}</span><strong>${title}</strong><span class="st-v188-arrow" aria-hidden="true">›</span></span>
+    <span class="st-v188-text">${esc(preview.title)}</span>
+    ${preview.subtitle?`<span class="st-v188-sub">${esc(preview.subtitle)}</span>`:''}
     <span class="st-v188-art" aria-hidden="true"></span>
    </button>`;
   }).join('')}</div>
