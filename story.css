@@ -1565,3 +1565,40 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
  #storyApp[data-page="discover"] .st-v188-title{font-size:10.2px!important;letter-spacing:-.075em!important}
  #storyApp[data-page="discover"] .st-v188-title-icon{font-size:11px!important}
 }
+
+
+
+
+/* V192 REBUILD: use the available vertical space, paint the entire lower tile,
+   and do not vertically stretch any source illustration. */
+#storyApp[data-page="discover"] .st-v188-first{
+ justify-content:flex-start!important;gap:clamp(6px,1.1dvh,10px)!important;
+ padding-bottom:clamp(3px,.5dvh,6px)!important;
+}
+#storyApp[data-page="discover"] .st-v188-grid{
+ flex:1 1 0%!important;height:auto!important;max-height:none!important;min-height:0!important;
+ grid-template-rows:repeat(3,minmax(0,1fr))!important;
+ gap:clamp(5px,.9dvh,9px)!important;
+}
+#storyApp[data-page="discover"] .st-v188-tile{
+ border-radius:clamp(15px,4vw,18px)!important;
+ padding:clamp(7px,1.15dvh,11px) 2px 0!important;
+ background:var(--v188-bg)!important;
+}
+#storyApp[data-page="discover"] .st-v188-art{
+ position:absolute!important;inset:auto 0 0!important;height:61%!important;width:100%!important;
+ background-image:var(--v188-art)!important;
+ background-size:auto 100%!important;
+ background-repeat:no-repeat!important;
+ background-position:center bottom!important;
+ opacity:1!important;
+}
+#storyApp[data-page="discover"] .st-v188-title{
+ align-items:center!important;min-height:22px!important;
+ text-shadow:0 1px 0 #ffffff78!important;
+}
+
+/* Shift a few panoramic illustrations so their main subjects stay visible. */
+#storyApp[data-page="discover"] .st-v188-creative .st-v188-art,
+#storyApp[data-page="discover"] .st-v188-literature .st-v188-art,
+#storyApp[data-page="discover"] .st-v188-anniv .st-v188-art {background-position:right bottom!important;}
