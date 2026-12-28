@@ -1602,3 +1602,67 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
 #storyApp[data-page="discover"] .st-v188-creative .st-v188-art,
 #storyApp[data-page="discover"] .st-v188-literature .st-v188-art,
 #storyApp[data-page="discover"] .st-v188-anniv .st-v188-art {background-position:right bottom!important;}
+
+
+/* V193 · full-card illustrated winter scenes. V192 sizes and grid layout are unchanged.
+   Real titles remain in HTML, so each of the nine buttons still opens its detail. */
+#storyApp[data-page="discover"] .st-v188-tile {
+  background-color:transparent!important;
+  background-image:none!important;
+  overflow:hidden!important;
+  isolation:isolate!important;
+}
+#storyApp[data-page="discover"] .st-v188-art {
+  position:absolute!important;
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  background-image:var(--v193-art)!important;
+  background-size:cover!important;
+  background-repeat:no-repeat!important;
+  background-position:center center!important;
+  opacity:1!important;
+  filter:none!important;
+  mix-blend-mode:normal!important;
+  transform:none!important;
+  pointer-events:none!important;
+  z-index:0!important;
+}
+#storyApp[data-page="discover"] .st-v188-title {
+  z-index:2!important;
+  width:calc(100% - 2px)!important;
+  min-height:22px!important;
+  margin:1px auto 0!important;
+  padding:3px 2px!important;
+  border-radius:13px!important;
+  background:rgba(255,250,242,.83)!important;
+  backdrop-filter:blur(3px)!important;
+  -webkit-backdrop-filter:blur(3px)!important;
+  font-size:clamp(9.5px,2.8vw,12.5px)!important;
+  line-height:1.2!important;
+  letter-spacing:-.06em!important;
+  color:#10284c!important;
+  text-shadow:none!important;
+  box-shadow:0 1px 4px #153a5c22!important;
+}
+#storyApp[data-page="discover"] .st-v188-title strong{font-weight:900!important}
+#storyApp[data-page="discover"] .st-v188-title-icon{font-size:clamp(11px,3vw,14px)!important}
+#storyApp[data-page="discover"] .st-v188-arrow{font-size:clamp(11px,3vw,14px)!important}
+#storyApp[data-page="discover"] .st-v188-quote {--v193-art:url('./assets/discover-tile-quote-v193.webp')}
+#storyApp[data-page="discover"] .st-v188-creative {--v193-art:url('./assets/discover-tile-creative-v193.webp')}
+#storyApp[data-page="discover"] .st-v188-literature {--v193-art:url('./assets/discover-tile-literature-v193.webp')}
+#storyApp[data-page="discover"] .st-v188-korea {--v193-art:url('./assets/discover-tile-korea-v193.webp')}
+#storyApp[data-page="discover"] .st-v188-world {--v193-art:url('./assets/discover-tile-world-v193.webp')}
+#storyApp[data-page="discover"] .st-v188-nature {--v193-art:url('./assets/discover-tile-nature-v193.webp')}
+#storyApp[data-page="discover"] .st-v188-sky {--v193-art:url('./assets/discover-tile-sky-v193.webp')}
+#storyApp[data-page="discover"] .st-v188-stars {--v193-art:url('./assets/discover-tile-stars-v193.webp')}
+#storyApp[data-page="discover"] .st-v188-anniv {--v193-art:url('./assets/discover-tile-anniv-v193.webp')}
+@media(max-width:360px){
+  #storyApp[data-page="discover"] .st-v188-title{
+    padding:3px 1px!important;
+    font-size:clamp(9px,2.66vw,10.3px)!important;
+    letter-spacing:-.075em!important;
+  }
+  #storyApp[data-page="discover"] .st-v188-title-icon{font-size:11px!important}
+  #storyApp[data-page="discover"] .st-v188-arrow{font-size:11px!important}
+}
