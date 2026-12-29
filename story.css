@@ -1666,3 +1666,142 @@ body:has(#storyApp:not([hidden])) #v24BottomNav{display:none!important}
   #storyApp[data-page="discover"] .st-v188-title-icon{font-size:11px!important}
   #storyApp[data-page="discover"] .st-v188-arrow{font-size:11px!important}
 }
+
+
+/* V194 — ONE-SCREEN DIARY. Only affects diary tab. Existing modal, storage, data and click IDs intact. */
+#storyApp[data-page="diary"]{--d194-ink:#183250;--d194-cream:#fff1d7;--d194-gold:#ffdb88;--d194-line:#98c9ee;}
+#storyApp[data-character][data-page="diary"]>.st-top,
+#storyApp[data-page="diary"]>.st-top{
+ height:clamp(114px,20.5dvh,182px)!important; min-height:0!important;
+ max-width:520px!important; margin:0 auto 3px!important;
+ border:1px solid #9bceef!important; border-radius:0 0 21px 21px!important;
+ background-size:cover!important; background-position:center 48%!important;
+ box-shadow:0 5px 14px #010b2577!important;
+}
+#storyApp[data-page="diary"] .season-header-copy{
+ top:clamp(8px,1.45dvh,13px)!important;left:15px!important;max-width:63%!important;
+}
+#storyApp[data-page="diary"] .season-logo{font-size:clamp(16px,4.3vw,22px)!important;margin-bottom:clamp(3px,1dvh,8px)!important}
+#storyApp[data-page="diary"] #seasonPageHeading{font-size:clamp(22px,5.6vw,29px)!important;margin:0 0 5px!important;color:#fff2cf!important;text-shadow:0 1px 6px #00152a!important}
+#storyApp[data-page="diary"] #seasonPageSubtitle{font-size:clamp(10px,2.7vw,13px)!important;line-height:1.3!important;color:#fff4df!important;white-space:normal!important;max-width:95%!important}
+#storyApp[data-character][data-page="diary"]>.st-content,
+#storyApp[data-page="diary"]>.st-content{padding:2px 9px 78px!important; margin:0 auto!important;max-width:520px!important;}
+#storyApp[data-page="diary"] .st-v194-diary{display:flex;flex-direction:column;gap:clamp(5px,.75dvh,8px);margin:0;padding:0;}
+#storyApp[data-page="diary"] .st-v194-diary>.st-card{
+ margin:0!important; padding:clamp(8px,1.15dvh,12px) 12px!important;
+ border:1px solid #8dc4ea!important;border-radius:17px!important;
+ box-shadow:0 2px 9px #071b3750,inset 0 1px 0 #fff2!important;
+ min-width:0;
+}
+/* DATE STRIP */
+#storyApp[data-page="diary"] .st-diary-date-card{background:linear-gradient(135deg,#1b3c62,#0d2848)!important;}
+#storyApp[data-page="diary"] .st-diary-date-bar{gap:8px!important}
+#storyApp[data-page="diary"] .st-diary-date-bar>button{flex:0 0 31px!important;width:31px!important;height:32px!important;font-size:21px!important;color:#fff1d1!important;border:1px solid #a4c9df!important;background:#173753!important}
+#storyApp[data-page="diary"] .st-diary-date-label{padding:6px 3px!important;min-height:34px!important;background:#fff0d7!important;border:1px solid #f4d28f!important;color:#203855!important;border-radius:12px!important}
+#storyApp[data-page="diary"] .st-diary-date-label strong{font-size:clamp(12px,3.55vw,15px)!important;color:#183451!important}
+#storyApp[data-page="diary"] .st-diary-date-hint{display:none!important}
+/* MEAL / ACTIVITY SHORTCUTS */
+#storyApp[data-page="diary"] .st-diary-card{
+ display:grid!important;grid-template-columns:minmax(0,1fr) auto;column-gap:8px;row-gap:7px;
+ background:linear-gradient(155deg,#203b61,#142f4d)!important;
+}
+#storyApp[data-page="diary"] .st-diary-card>h2{grid-column:1;align-self:center;margin:0!important;font-size:clamp(13px,3.6vw,16px)!important;color:#fff0ce!important;white-space:nowrap;letter-spacing:-.04em}
+#storyApp[data-page="diary"] .st-diary-card>.st-muted{display:none!important}
+#storyApp[data-page="diary"] .st-v194-multi{grid-column:2;align-self:center;min-width:0}
+#storyApp[data-page="diary"] #ndFoodOpen{display:block!important;margin:0!important;width:auto!important;padding:6px 8px!important;border-radius:10px!important;border:1px solid #eac57d!important;background:#ffdf93!important;color:#493711!important;font-size:clamp(10px,2.8vw,12px)!important;white-space:nowrap;line-height:1.2!important}
+#storyApp[data-page="diary"] .st-diary-card>.st-grid{grid-column:1/-1;gap:7px!important}
+#storyApp[data-page="diary"] .st-diary-card>.st-grid button{
+ min-width:0!important;min-height:clamp(43px,6.7dvh,63px)!important;padding:5px 2px!important;
+ background:linear-gradient(145deg,#fff6e4,#dbeaff)!important;
+ border:1px solid #d8e3f2!important;border-radius:13px!important;
+ color:#1b3653!important;font-weight:800!important;font-size:clamp(10px,2.8vw,13px)!important;
+ box-shadow:inset 0 1px 4px #fff9!important;
+}
+#storyApp[data-page="diary"] .st-diary-card>.st-grid button:nth-child(2){background:linear-gradient(145deg,#e7f7ff,#d0e4fb)!important}
+#storyApp[data-page="diary"] .st-diary-card>.st-grid button:nth-child(3){background:linear-gradient(145deg,#f3e8ff,#d9d6fd)!important}
+#storyApp[data-page="diary"] .st-diary-card>.st-grid button span{font-size:clamp(16px,4.4vw,22px)!important;margin-bottom:0!important;line-height:1.12!important}
+#storyApp[data-page="diary"] .st-diary-card>.st-row{grid-column:1/-1;margin:0!important;gap:7px!important}
+#storyApp[data-page="diary"] .st-diary-card>.st-row button{flex:1!important;min-width:0!important;padding:5px 8px!important;border-radius:11px!important;color:#ffeaca!important;border:1px solid #6897b9!important;background:#1c4063!important;font-size:clamp(10px,2.8vw,12px)!important;line-height:1.3!important}
+/* MOOD & REPORT INLINE */
+#storyApp[data-page="diary"] .st-mood-panel{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:5px 7px;align-items:center;background:linear-gradient(135deg,#1c3454,#18294d)!important}
+#storyApp[data-page="diary"] .st-mood-heading{grid-column:1/-1;flex-wrap:nowrap!important;align-items:center!important;gap:8px!important}
+#storyApp[data-page="diary"] .st-mood-heading h2{font-size:clamp(14px,3.65vw,17px)!important;margin:0!important;color:#ffedc5!important}
+#storyApp[data-page="diary"] #storyMoodAdd{font-size:clamp(10px,2.8vw,12px)!important;border-radius:13px!important;padding:7px 9px!important;background:#ffdea0!important;color:#3d2b15!important;border:1px solid #f0c673!important;white-space:nowrap}
+#storyApp[data-page="diary"] .st-mood-panel>.st-muted{display:none!important}
+#storyApp[data-page="diary"] .st-v194-mood-history{min-width:0;grid-column:1;align-self:center}
+#storyApp[data-page="diary"] .st-v194-mood-history>summary{cursor:pointer;color:#cbe3fb;font-size:clamp(10px,2.75vw,12px);white-space:nowrap;list-style:none}
+#storyApp[data-page="diary"] .st-v194-mood-history>summary::-webkit-details-marker{display:none}
+#storyApp[data-page="diary"] #storyReportOpen{grid-column:2;width:auto!important;margin:0!important;padding:5px 8px!important;min-height:0!important;font-size:clamp(10px,2.7vw,12px)!important;border-radius:11px!important;background:#243e61!important;color:#f9e0a6!important;border:1px solid #8db4d0!important}
+#storyApp[data-page="diary"] #storyMoodSaved{grid-column:1/-1;margin:0!important;min-height:0!important;font-size:11px!important}
+#storyApp[data-page="diary"] #storyMoodSaved:empty{display:none!important}
+#storyApp[data-page="diary"] .st-v194-mood-history[open]{grid-column:1/-1;padding-top:3px}
+#storyApp[data-page="diary"] .st-v194-mood-history[open]+#storyMoodSaved{grid-column:1/-1}
+#storyApp[data-page="diary"] .st-mood-timeline{margin-top:6px!important;gap:6px!important}
+#storyApp[data-page="diary"] .st-mood-entry{padding:8px!important}
+/* JOURNAL WRITING */
+#storyApp[data-page="diary"] .st-v194-writing{background:linear-gradient(160deg,#fff9ec,#fce7d6)!important;color:#1b3555!important;border:1px solid #ffe7b1!important}
+#storyApp[data-page="diary"] .st-v194-writing h2{color:#283d5d!important;margin:0 0 6px!important;font-size:clamp(14px,3.65vw,17px)!important}
+#storyApp[data-page="diary"] #storyDiaryText{display:block;width:100%!important;min-height:clamp(60px,9dvh,92px)!important;height:clamp(60px,9dvh,92px)!important;resize:vertical!important;padding:8px 10px!important;background:#ffffffed!important;color:#263a54!important;font-size:clamp(11px,3vw,13px)!important;line-height:1.45!important;border:1px solid #ead7bc!important;border-radius:12px!important}
+#storyApp[data-page="diary"] .st-v194-writing>.st-row{margin-top:6px!important}
+#storyApp[data-page="diary"] .st-v194-writing>.st-row .st-muted{font-size:10px!important;color:#786f68!important}
+#storyApp[data-page="diary"] #storySaveDiary{padding:6px 16px!important;font-size:12px!important;border-radius:11px!important;white-space:nowrap}
+#storyApp[data-page="diary"] #storyDiaryStatus{min-height:0!important;margin:2px 0 0!important;font-size:11px!important;color:#416944!important}
+#storyApp[data-page="diary"] #storyDiaryStatus:empty{display:none!important}
+/* COLLAPSIBLE SAVED RECORDS: stays reachable, not a permanently tall list */
+#storyApp[data-page="diary"] .st-record-manage{background:linear-gradient(135deg,#1d3b5f,#132b48)!important;padding:0 12px!important}
+#storyApp[data-page="diary"] .st-v194-manage-fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;min-height:37px;font-weight:800;color:#ffdfa0!important;font-size:clamp(11px,3vw,13px)}
+#storyApp[data-page="diary"] .st-v194-manage-fold>summary::-webkit-details-marker{display:none}
+#storyApp[data-page="diary"] .st-v194-manage-fold[open]{padding:3px 0 10px}
+#storyApp[data-page="diary"] .st-v194-manage-fold>h2{display:none!important}
+#storyApp[data-page="diary"] .st-v194-manage-fold>p{font-size:11px!important;margin:1px 0 5px!important}
+#storyApp[data-page="diary"] .st-v194-manage-fold #storyManageEntries{max-height:45dvh;overflow-y:auto}
+/* Keep full dashboard and bottom tab visible; intentional expansion / keyboard may scroll. */
+#storyApp[data-page="diary"]{padding-bottom:0!important;overflow-y:auto!important;}
+#storyApp[data-page="diary"] .st-tabs{height:clamp(57px,9dvh,73px)!important}
+#storyApp[data-page="diary"] .st-tabs button{padding:4px 2px 7px!important;font-size:clamp(10px,2.7vw,12px)!important}
+#storyApp[data-page="diary"] .st-tabs button span{font-size:clamp(19px,5vw,23px)!important;margin-bottom:1px!important}
+@media(max-height:680px){
+ #storyApp[data-character][data-page="diary"]>.st-top,#storyApp[data-page="diary"]>.st-top{height:clamp(102px,17dvh,123px)!important}
+ #storyApp[data-page="diary"] .st-v194-diary>.st-card{padding:6px 10px!important}
+ #storyApp[data-page="diary"] .st-diary-card{row-gap:4px!important}
+ #storyApp[data-page="diary"] .st-diary-card>.st-grid button{min-height:41px!important;padding:4px 2px!important}
+ #storyApp[data-page="diary"] #storyDiaryText{height:58px!important;min-height:58px!important}
+ #storyApp[data-page="diary"] .st-v194-manage-fold>summary{min-height:32px!important}
+}
+
+/* V194 final viewport and contrast fixes: override legacy high-specificity hero/photo rules. */
+#storyApp#storyApp[data-page="diary"]>header.st-top{
+  height:clamp(112px,20dvh,180px)!important;max-height:180px!important;
+  min-height:0!important;background-position:center 48%!important;
+}
+#storyApp#storyApp[data-page="diary"] .st-diary-card>.st-grid>button{
+ color:#172f4e!important;text-shadow:none!important;
+}
+#storyApp#storyApp[data-page="diary"] .st-diary-card>.st-grid>button span{color:#172f4e!important}
+@media(max-height:700px){
+ #storyApp#storyApp[data-page="diary"]>header.st-top{height:clamp(98px,16dvh,112px)!important}
+}
+@media(min-height:850px){
+ #storyApp[data-page="diary"] .st-v194-diary{gap:clamp(10px,1.6dvh,16px)!important}
+ #storyApp[data-page="diary"] .st-diary-card>.st-grid button{min-height:72px!important}
+ #storyApp[data-page="diary"] #storyDiaryText{height:105px!important;min-height:105px!important}
+}
+/* V194 final polish: prevent old theme colors from darkening the breakfast button;
+   keep short diary heading and subtitle readable on narrow phones. */
+#storyApp#storyApp[data-page="diary"] .st-diary-card>.st-grid>button:nth-child(1){
+ background:linear-gradient(145deg,#fff3d7 0%,#ffdfa0 100%)!important;
+ border-color:#f0d18e!important;color:#213750!important;
+}
+#storyApp#storyApp[data-page="diary"] .st-diary-card>.st-grid>button:nth-child(2){
+ background:linear-gradient(145deg,#eefaff,#c9e7ff)!important;
+ border-color:#bddff8!important;color:#213750!important;
+}
+#storyApp#storyApp[data-page="diary"] .st-diary-card>.st-grid>button:nth-child(3){
+ background:linear-gradient(145deg,#f7f0ff,#dcd9fa)!important;
+ border-color:#dcd7f5!important;color:#213750!important;
+}
+#storyApp#storyApp[data-page="diary"] .season-header-copy{max-width:72%!important}
+#storyApp#storyApp[data-page="diary"] #seasonPageSubtitle{
+ display:block!important;max-width:none!important;width:max-content!important;
+ white-space:nowrap!important;font-size:clamp(10px,2.8vw,13px)!important;
+}
