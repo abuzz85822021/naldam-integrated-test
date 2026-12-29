@@ -1,0 +1,215 @@
+/* V198 · 추억달력. The calendar shares the story banner and navigation proportions. */
+#storyApp[data-character][data-page="calendar"]:not([hidden]) {
+ --cal-gap:clamp(5px,1dvh,10px);
+ --cal-nav:calc(70px + env(safe-area-inset-bottom,0px));
+ --cal-gold:linear-gradient(155deg,#fff4cf,#ffe2a0 70%,#ffcc73);
+ display:flex!important;flex-direction:column;
+ height:100dvh!important;min-height:0!important;
+ padding:0 0 var(--cal-nav)!important;
+ background:linear-gradient(#071d38,#071a34 58%,#06192f)!important;
+ overflow-y:auto!important;overscroll-behavior:contain;
+}
+#storyApp[data-character][data-page="calendar"]:not([hidden])>.st-top{
+ flex:none;width:100%!important;height:clamp(155px,25dvh,232px)!important;
+ min-height:0!important;margin:4px auto 8px!important;border-radius:23px!important;
+ border:1px solid #b7dfff!important;outline:0!important;background-size:cover!important;
+ background-position:center!important;box-shadow:0 6px 20px #03152b7a!important;
+}
+#storyApp[data-character="penguin"][data-page="calendar"]:not([hidden])>.st-top{
+ background-image:linear-gradient(90deg,#040f2c5c,#040f2c1e 52%,transparent 76%),url('./assets/season-penguin-inner.webp')!important;
+}
+#storyApp[data-character][data-page="calendar"] .season-header-copy{
+ color:#fff3d5!important;text-shadow:0 2px 4px #000a25dc!important;
+}
+#storyApp[data-character][data-page="calendar"] .season-header-copy :is(.season-logo,#seasonPageHeading,#seasonPageSubtitle){
+ color:#fff1d3!important;
+}
+#storyApp[data-page="calendar"][data-character]:not([hidden])>.st-content{
+ flex:1 0 auto!important;width:100%!important;margin:0 auto!important;padding:0 4px 5px!important;
+ display:flex;flex-direction:column;
+}
+#storyApp[data-page="calendar"] .st-view[data-view="calendar"]:not([hidden]),
+#storyApp #storyMemoryCalendar:not([hidden]),
+#storyApp #storyMemoryCalendarContent:not([hidden]){
+ display:flex!important;flex:1 0 auto;flex-direction:column;gap:var(--cal-gap);
+}
+#storyApp[data-page="calendar"] :is(#storyMemoryCalendar,#storyMemoryCalendarContent,#storyMemoryAlbumContent,#storyHistoryCalendar)[hidden]{display:none!important}
+#storyApp[data-character][data-page="calendar"] .st-history-tabs{
+ flex:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;
+ margin:0!important;background:#0b203f!important;border:1px solid #6687af!important;
+ padding:3px!important;border-radius:17px!important;
+}
+#storyApp[data-character][data-page="calendar"] .st-history-tabs button{
+ display:flex;align-items:center;justify-content:center;gap:5px;
+ min-height:clamp(32px,4.8dvh,43px)!important;padding:2px!important;letter-spacing:-.035em;
+ border:0!important;border-radius:13px!important;background:transparent!important;
+ color:#e4edff!important;box-shadow:none!important;font-size:clamp(12px,3.45vw,16px)!important;font-weight:700;
+}
+#storyApp[data-character][data-page="calendar"] .st-history-tabs button.active{
+ background:var(--cal-gold)!important;color:#112543!important;box-shadow:0 1px 7px #ffd78b45!important;
+}
+#storyApp #storyMemoryCalendarContent .st-calendar-card {
+ flex:1 0 auto;display:flex;flex-direction:column;gap:clamp(2px,.55dvh,6px);
+ margin:0!important;padding:clamp(5px,1dvh,11px) clamp(7px,2vw,12px)!important;
+ background:radial-gradient(ellipse at 50% -50%,#274f82,transparent 62%),linear-gradient(#102647,#0b1d39)!important;
+ border:1px solid #83a8d5!important;border-radius:20px!important;
+ box-shadow:inset 0 1px 1px #afd5ff33,0 4px 12px #0003!important;
+}
+#storyApp #storyMemoryCalendarContent .st-month-nav{
+ display:flex;justify-content:space-between;align-items:center;
+ border:0!important;background:none!important;box-shadow:none!important;
+ min-height:0!important;margin:0!important;padding:0 2px!important;
+}
+#storyApp #storyCalendarTitle{
+ display:flex;align-items:center;justify-content:center;gap:.55em;
+ color:#fff1cc!important;font-size:clamp(17px,4.95vw,24px)!important;letter-spacing:-.04em;
+}
+#storyApp #storyCalendarTitle::before,#storyApp #storyCalendarTitle::after{
+ content:"✦";font-size:.55em;color:#fcd799;text-shadow:0 0 9px #faae43;
+}
+#storyApp #storyMemoryCalendarContent .st-month-nav button{
+ height:clamp(32px,4.7dvh,42px)!important;width:clamp(32px,4.7dvh,42px)!important;
+ display:grid;place-items:center;padding:0!important;border-radius:50%!important;
+ color:#ffe4ad!important;border:1px solid #7898bb9e!important;background:#08182e91!important;
+ font:400 23px/1 system-ui!important;
+}
+#storyApp #storyMemoryCalendarContent .st-week{
+ display:grid;grid-template-columns:repeat(7,1fr);gap:4px;
+ margin:0!important;color:#e0eaff!important;text-align:center;
+ font-size:clamp(11px,3.1vw,14px)!important;line-height:1.6;
+}
+#storyApp #storyMemoryCalendarContent .st-week span:first-child,#storyApp #storyCalendarGrid button:nth-child(7n+1) b{color:#ffaaa7!important}
+#storyApp #storyMemoryCalendarContent .st-week span:last-child,#storyApp #storyCalendarGrid button:nth-child(7n) b{color:#a2d6ff!important}
+#storyApp #storyCalendarGrid{
+ display:grid;flex:1 0 auto;grid-template-columns:repeat(7,minmax(0,1fr));
+ grid-template-rows:repeat(var(--weeks),minmax(29px,1fr));gap:4px!important;
+}
+#storyApp #storyCalendarGrid button{
+ position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column;
+ height:auto!important;min-width:0;min-height:0!important;gap:1px!important;margin:0!important;padding:0!important;
+ background:linear-gradient(155deg,#193457,#102644)!important;border:1px solid #7195bf54!important;
+ border-radius:clamp(8px,2.5vw,13px)!important;box-shadow:inset 0 1px 1px #c5ddff0c!important;
+ overflow:hidden;isolation:isolate;outline:none!important;color:#fff7e8!important;
+}
+#storyApp #storyCalendarGrid button.marked{background:linear-gradient(140deg,#284972,#162d4e)!important;border-color:#86afd7!important}
+#storyApp #storyCalendarGrid button.selected,#storyApp #storyCalendarGrid button:focus-visible {
+ background:linear-gradient(135deg,#785931,#392f32)!important;
+ border-color:#ffdc88!important;outline:1px solid #ffda85!important;box-shadow:0 0 10px #ffcc6438!important;
+}
+#storyApp #storyCalendarGrid button[aria-current="date"]:not(.selected){border-color:#ffd07b!important}
+#storyApp #storyCalendarGrid button b{font:650 clamp(12px,3.4vw,16px)/1.12 system-ui!important;letter-spacing:-.02em}
+#storyApp #storyCalendarGrid button small{font-size:clamp(12px,1.7dvh,16px)!important;line-height:1.1!important}
+#storyApp #storyCalendarGrid button:not(.marked) small{display:none!important}
+#storyApp #storyCalendarGrid button .st-day-photo:not([hidden]){
+ position:absolute;inset:0;z-index:-2;width:100%!important;height:100%!important;object-fit:cover!important;border-radius:0!important;
+}
+#storyApp #storyCalendarGrid button.has-picture:has(img:not([hidden]))::before{
+ content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(145deg,#010921da,transparent 68%);
+}
+#storyApp #storyCalendarGrid button.has-picture:has(img:not([hidden])) b{
+ position:absolute;top:3px;left:5px;color:#fff!important;text-shadow:0 1px 3px #01071c,0 0 3px #000;font-weight:750!important;
+}
+#storyApp #storyMemoryCalendarContent .st-note{
+ margin:2px 0 0!important;display:flex;justify-content:center;gap:1.4em;
+ font-size:clamp(10px,2.8vw,13px)!important;line-height:1.4!important;color:#c6d7ef!important;
+}
+#storyApp #memoryMonthOpen{
+ flex:none;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+ width:100%;padding:0 4%;height:clamp(66px,10.8dvh,107px);
+ border:1px solid #eac677;border-radius:18px;color:#ffefcf;text-align:left;
+ background:linear-gradient(90deg,#102547 0%,#132848 35%,#102443da 50%,transparent 75%),url('./assets/memory-night-v304.webp') right 72%/65% auto no-repeat,#122543;
+ box-shadow:inset 0 0 0 2px #f9d38426,0 2px 7px #0004;
+ text-shadow:0 1px 3px #07112e;gap:clamp(4px,.85dvh,9px);
+}
+#storyApp #memoryMonthOpen strong{display:flex;align-items:center;gap:.36em;font-size:clamp(15px,4.2vw,21px);letter-spacing:-.045em}
+#storyApp #memoryMonthOpen strong svg{width:1.22em;height:1.22em;color:#ffd585}
+#storyApp #memoryMonthOpen strong span{color:#ffcf80;font-size:1.22em;line-height:1}
+#storyApp #memoryMonthLine{font-size:clamp(11px,3.05vw,14px);letter-spacing:-.04em;font-weight:550;color:#fff8e5}
+#storyApp #memoryMonthOpen:active,#storyApp #storyCalendarGrid button:active{filter:brightness(1.24)}
+#storyApp .memory-reader {
+ width:min(100vw,520px);height:100dvh;max-width:100vw;max-height:100dvh;
+ border:0;margin:auto;box-sizing:border-box;overflow-y:auto;overscroll-behavior:contain;
+ color:#fff0d2;background:linear-gradient(#102749,#061631);
+ padding:0 9px calc(18px + env(safe-area-inset-bottom,0px));scrollbar-width:none;
+}
+#storyApp .memory-reader::backdrop{background:#020a1ec9}
+#storyApp .memory-reader:not([open]){display:none!important}
+#storyApp .memory-reader-bar{
+ display:flex;align-items:center;justify-content:space-between;position:sticky;
+ top:0;background:#102748;z-index:8;padding:calc(9px + env(safe-area-inset-top,0px)) 6px 9px;
+ margin:0 -2px 9px;border-bottom:1px solid #54749b;
+}
+#storyApp .memory-reader-bar h2{font-size:clamp(18px,5vw,23px)!important;margin:0!important;color:#fff0cd!important}
+#storyApp .memory-reader-bar button{
+ display:grid;place-items:center;background:#1b375c;color:#ffebc0;
+ font:400 26px/1 system-ui;width:39px;height:39px;border-radius:50%;border:1px solid #7795bb;
+}
+#storyApp #storyWriteSelected{width:100%;border:0;background:var(--cal-gold);color:#112644;font-weight:750;min-height:46px;border-radius:15px;margin:12px 0}
+#storyApp #storyMemoryDetail .st-page-writing p{white-space:pre-wrap;overflow-wrap:anywhere}
+#storyApp #storyMemoryDetail .st-one-page{margin-top:0!important}
+#storyApp #storyMemoryDetail .st-memory-empty{margin:18px 0 5px;padding:150px 8px 25px;background:linear-gradient(transparent 0%,#0b203f5c 49%,#0b203f 70%),url('./assets/memory-night-v304.webp') center 70%/cover}
+#storyApp #storyMonthSummary .v184-art{max-width:min(100%,calc((100dvh - 212px) * .6667));min-width:min(100%,290px);margin:auto}
+#storyApp #storyMonthSummary .v184-buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+#storyApp #storyMonthSummary .v184-buttons button{font-size:clamp(11px,3vw,14px)!important;padding:7px 1px!important;min-height:41px}
+#storyApp #storyMonthSummary .v184-top-tools{margin-bottom:8px}
+#storyApp #storyMonthSummary #v171Picker{scroll-margin-top:70px}
+#storyApp[data-page="calendar"]:has(.memory-reader[open]){overflow:hidden!important}
+@media(max-height:720px){
+ #storyApp[data-character][data-page="calendar"]:not([hidden])>.st-top{height:clamp(142px,24dvh,178px)!important}
+ #storyApp #storyCalendarGrid{gap:3px!important}
+}
+@media(max-height:610px){
+ #storyApp[data-character][data-page="calendar"]{--cal-gap:4px;--cal-nav:calc(58px + env(safe-area-inset-bottom,0px))}
+ #storyApp[data-character][data-page="calendar"]:not([hidden])>.st-top{height:22dvh!important;margin:3px auto 5px!important}
+ #storyApp #storyMemoryCalendarContent .st-calendar-card{gap:2px;padding:4px 6px!important}
+ #storyApp #memoryMonthOpen{height:56px}
+}
+#storyApp[data-page="calendar"] .st-tabs{
+  height:var(--cal-nav)!important;
+  max-height:var(--cal-nav)!important;
+  width:min(100%,520px)!important;
+  background:linear-gradient(180deg,#0a1d3a,#061329)!important;
+  border:1px solid #a6c7ee!important;
+  border-radius:23px 23px 0 0!important;
+  box-shadow:0 -5px 17px #010b2399!important;
+}
+#storyApp[data-page="calendar"] .st-tabs button{
+  padding:5px 1px 7px!important;
+  color:#fff0de!important;
+  text-shadow:none!important;
+}
+#storyApp[data-page="calendar"] .st-tabs button.active{
+  margin:5px 1px!important;
+  height:calc(100% - 10px)!important;
+  padding:3px 1px!important;
+  background:linear-gradient(160deg,#fff5d0,#ffe2a0 65%,#ffc86d)!important;
+  color:#10243e!important;
+  border:1px solid #ffe7ba!important;
+  border-radius:17px!important;
+  box-shadow:0 0 12px #f3cc7988!important;
+  text-shadow:none!important;
+}
+#storyApp[data-page="calendar"] .st-tabs button.active span{filter:none!important;}
+#storyApp #storyMemoryDetail .st-one-page .st-page-meal,
+#storyApp #storyMemoryDetail .st-one-page .st-page-section{
+ background:linear-gradient(140deg,#19365b,#0f2548)!important;border-color:#6084ad!important;
+}
+#storyApp #storyMemoryDetail .st-one-page :is(.st-page-meal,.st-page-section):has(.st-page-blank),
+#storyApp #storyMemoryDetail .st-page-kicker,#storyApp #storyMemoryDetail .st-page-divider,
+#storyApp #storyMemoryDetail .st-page-footer{display:none}
+#storyApp #storyMemoryDetail .st-page-meal:not(:has(.st-page-blank)):nth-child(odd of .st-page-meal:not(:has(.st-page-blank))):nth-last-child(1 of .st-page-meal:not(:has(.st-page-blank))){grid-column:1/-1}
+#storyApp #storyMemoryDetail .st-one-page{
+ background:linear-gradient(160deg,#142f54,#0b203e)!important;
+ border-color:#84a7cd!important;
+}
+#storyApp #storyMemoryDetail .st-one-page .st-page-subtitle{margin:3px 0 16px}
+#storyApp #storyMemoryDetail #storyOnThisDay>h3{margin:12px 0;color:#ffe9bc}
+#storyApp #storyMemoryDetail .st-page-section:has(.st-mood-history-line) p:empty{display:none}
+#storyApp #storyMemoryDetail .st-page-section .st-mood-history-line{margin-bottom:0}
+#storyApp #storyMonthSummary .v184-monthly #v171Picker:not([hidden]){padding:12px;border-radius:15px}
+#storyApp #storyMonthSummary .v184-monthly #v180NoteEditor{scroll-margin-top:70px}
+@media(max-height:665px){
+ #storyApp #storyMemoryCalendarContent .st-calendar-card{gap:2px!important}
+ #storyApp #storyCalendarGrid{grid-template-rows:repeat(var(--weeks),minmax(26px,1fr))}
+ #storyApp #storyCalendarGrid button small{font-size:10px!important}
+}
