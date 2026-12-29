@@ -1,0 +1,160 @@
+/* V196 — user-approved dark navy Today's Story, preserving V195 diary and app behavior.
+   The nine card visuals are slices of the user-provided approved reference screen.
+   Native clickable buttons, aria labels, content dialogs, favorite quote text remain live. */
+#storyApp[data-page="discover"]{
+  --v196-navbar:calc(70px + env(safe-area-inset-bottom, 0px));
+  background:linear-gradient(180deg,#071d38 0%,#071a34 60%,#06192f 100%)!important;
+  height:100dvh!important;min-height:0!important;overflow:hidden!important;
+  padding:0 0 var(--v196-navbar)!important;
+}
+#storyApp[data-page="discover"]>.st-top{
+  flex:0 0 auto!important;
+  width:calc(100% - 6px)!important;
+  height:clamp(142px,25.5dvh,232px)!important;
+  margin:3px auto clamp(8px,1.5dvh,14px)!important;
+  max-width:520px!important;
+  border-radius:clamp(20px,5vw,26px)!important;
+  border:1.4px solid #abd6f5!important;
+  background-size:cover!important;
+  background-position:center center!important;
+  box-shadow:0 6px 20px #03152b7a!important;
+}
+#storyApp[data-page="discover"] .season-header-copy {
+  top:clamp(14px,2.65dvh,23px)!important;
+  left:clamp(16px,4.2vw,24px)!important;
+  width:62%!important;max-width:62%!important;
+  color:#fff3d5!important;
+}
+#storyApp[data-page="discover"] .season-header-copy .season-logo {
+  color:#fff0c8!important;font-size:clamp(16px,4.7vw,23px)!important;
+  margin-bottom:clamp(8px,1.7dvh,18px)!important;
+}
+#storyApp[data-page="discover"] #seasonPageHeading {
+  color:#fff0cf!important;font-size:clamp(23px,6.4vw,34px)!important;
+  margin-bottom:clamp(5px,.75dvh,9px)!important;
+}
+#storyApp[data-page="discover"] #seasonPageSubtitle {
+  color:#fff4e2!important;font-size:clamp(10px,2.85vw,14px)!important;
+  text-shadow:0 2px 5px #00122f!important;
+  white-space:normal!important;
+}
+#storyApp[data-page="discover"]>.st-content{
+  flex:1 1 auto!important;min-height:0!important;overflow:hidden!important;
+  width:100%!important;max-width:520px!important;
+  margin:0 auto!important;padding:0 clamp(7px,1.9vw,11px) 0!important;
+}
+#storyApp[data-page="discover"] .st-view[data-view="discover"],
+#storyApp[data-page="discover"] .st-discover-card,
+#storyApp[data-page="discover"] #storyDiscoverCards,
+#storyApp[data-page="discover"] .st-v188-first{height:100%!important;min-height:0!important;}
+#storyApp[data-page="discover"] .st-v188-first{
+  display:flex!important;flex-direction:column!important;
+  gap:clamp(7px,1.35dvh,12px)!important;padding:0 0 3px!important;
+}
+#storyApp[data-page="discover"] .st-v188-favorite{
+  flex:0 0 clamp(64px,10.2dvh,92px)!important;
+  min-height:0!important;max-height:none!important;
+  width:100%!important;
+  border:1.5px solid #f2d17f!important;
+  border-radius:clamp(16px,4.6vw,22px)!important;
+  padding:7px 10px 7px clamp(77px,20vw,119px)!important;
+  background:linear-gradient(111deg,#1b293e 0%,#35343a 48%,#5f4d42 100%)!important;
+  color:#fff3dc!important;
+  box-shadow:inset 0 0 0 2px #f6d47c52,0 4px 13px #0005!important;
+}
+#storyApp[data-page="discover"] .st-v188-fav-art{
+  left:4px!important;top:2px!important;bottom:2px!important;
+  width:clamp(75px,22vw,122px)!important;
+  background:url('./assets/v196-favorite-book.png') left center/auto 100% no-repeat!important;
+  opacity:1!important;
+}
+#storyApp[data-page="discover"] .st-v188-fav-copy{gap:clamp(3px,.6dvh,6px)!important;}
+#storyApp[data-page="discover"] .st-v188-fav-copy strong{
+  font-size:clamp(13px,4vw,20px)!important;color:#fff3d9!important;
+  text-shadow:0 1px 3px #031326!important;white-space:nowrap!important;
+}
+#storyApp[data-page="discover"] .st-v188-fav-copy strong span{color:#f7c681!important;}
+#storyApp[data-page="discover"] .st-v188-fav-preview{
+  font-size:clamp(9.5px,2.8vw,13px)!important;line-height:1.4!important;
+  color:#fff4e3!important;font-weight:650!important;opacity:1!important;
+}
+#storyApp[data-page="discover"] .st-v188-grid{
+  flex:1 1 0%!important;min-height:0!important;max-height:none!important;
+  height:auto!important;
+  display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  grid-template-rows:repeat(3,minmax(0,1fr))!important;
+  gap:clamp(6px,1dvh,10px)!important;
+}
+#storyApp[data-page="discover"] .st-v188-tile{
+  overflow:hidden!important;
+  min-width:0!important;min-height:0!important;
+  width:100%!important;height:100%!important;
+  padding:0!important;
+  border:0!important;
+  border-radius:clamp(13px,3.8vw,18px)!important;
+  background-color:#102845!important;
+  background-image:var(--v196-image)!important;
+  background-position:center center!important;
+  background-repeat:no-repeat!important;
+  background-size:100% 100%!important;
+  box-shadow:0 2px 6px #0008!important;
+  filter:none!important;transform:none!important;
+}
+#storyApp[data-page="discover"] .st-v188-art{display:none!important;}
+/* The source artwork includes the legible visual titles; keep the HTML title and
+   the button's accessible name intact without drawing duplicate characters. */
+#storyApp[data-page="discover"] .st-v188-tile .st-v188-title{
+  opacity:0!important;pointer-events:none!important;
+}
+#storyApp[data-page="discover"] .st-v188-tile:focus-visible,
+#storyApp[data-page="discover"] .st-v188-favorite:focus-visible{
+  outline:3px solid #ffdb83!important;outline-offset:-3px!important;
+}
+#storyApp[data-page="discover"] .st-v188-quote{--v196-image:url('./assets/v196-story-quote.webp')}
+#storyApp[data-page="discover"] .st-v188-creative{--v196-image:url('./assets/v196-story-creative.webp')}
+#storyApp[data-page="discover"] .st-v188-literature{--v196-image:url('./assets/v196-story-literature.webp')}
+#storyApp[data-page="discover"] .st-v188-korea{--v196-image:url('./assets/v196-story-korea.webp')}
+#storyApp[data-page="discover"] .st-v188-world{--v196-image:url('./assets/v196-story-world.webp')}
+#storyApp[data-page="discover"] .st-v188-nature{--v196-image:url('./assets/v196-story-nature.webp')}
+#storyApp[data-page="discover"] .st-v188-sky{--v196-image:url('./assets/v196-story-sky.webp')}
+#storyApp[data-page="discover"] .st-v188-stars{--v196-image:url('./assets/v196-story-stars.webp')}
+#storyApp[data-page="discover"] .st-v188-anniv{--v196-image:url('./assets/v196-story-anniv.webp')}
+/* Match the approved highlighted bottom tab, without altering tab navigation logic. */
+#storyApp[data-page="discover"] .st-tabs{
+  height:var(--v196-navbar)!important;
+  max-height:var(--v196-navbar)!important;
+  width:min(100%,520px)!important;
+  background:linear-gradient(180deg,#0a1d3a,#061329)!important;
+  border:1px solid #a6c7ee!important;
+  border-radius:23px 23px 0 0!important;
+  box-shadow:0 -5px 17px #010b2399!important;
+}
+#storyApp[data-page="discover"] .st-tabs button{
+  padding:5px 1px 7px!important;
+  color:#fff0de!important;
+  text-shadow:none!important;
+}
+#storyApp[data-page="discover"] .st-tabs button.active{
+  margin:5px 1px!important;
+  height:calc(100% - 10px)!important;
+  padding:3px 1px!important;
+  background:linear-gradient(160deg,#fff5d0,#ffe2a0 65%,#ffc86d)!important;
+  color:#10243e!important;
+  border:1px solid #ffe7ba!important;
+  border-radius:17px!important;
+  box-shadow:0 0 12px #f3cc7988!important;
+  text-shadow:none!important;
+}
+#storyApp[data-page="discover"] .st-tabs button.active span{filter:none!important;}
+/* Leave dialogs and the underlying stories functional and scrollable. */
+#storyApp[data-page="discover"] dialog{overflow-y:auto!important;}
+@media(max-height:690px){
+ #storyApp[data-page="discover"]>.st-top{height:clamp(118px,24dvh,162px)!important;margin-bottom:7px!important;}
+ #storyApp[data-page="discover"] .st-v188-favorite{flex-basis:clamp(54px,9dvh,64px)!important;}
+ #storyApp[data-page="discover"] .st-v188-first{gap:5px!important;}
+ #storyApp[data-page="discover"] .st-v188-grid{gap:5px!important;}
+ #storyApp[data-page="discover"] .st-v188-fav-copy strong{font-size:clamp(12px,3.55vw,15px)!important;}
+}
+@media(min-width:650px){
+ #storyApp[data-page="discover"] .st-v188-grid{max-height:580px!important;}
+}
