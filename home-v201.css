@@ -1,4 +1,4 @@
-/* 날담 V200 — 홈 한 화면 구성 유지 + 9개 메뉴 선명도 개선.
+/* 날담 V201 — 홈 한 화면 구성 유지 + 9개 메뉴 선명도 개선.
    모든 규칙은 Story 홈에만 적용하며 기록/달력/건강 데이터 로직은 변경하지 않습니다. */
 #storyApp{--nd-nav-height:clamp(60px,8.5dvh,75px)}
 
@@ -40,19 +40,23 @@
 #storyApp[data-page="home"] .st-content{
   height:calc(100dvh - var(--nd-nav-height))!important;
   max-width:580px!important;box-sizing:border-box!important;
-  margin:0 auto!important;padding:4px 9px 5px!important;
+  width:100%!important;margin:0 auto!important;padding:4px 0 5px!important;
   overflow:hidden!important;
 }
 #storyApp[data-page="home"] .st-view[data-view="home"]{height:100%!important;min-height:0!important;margin:0!important;padding:0!important;overflow:hidden!important}
 #storyApp[data-page="home"] #todayAtlas{
+  /* V201 · 배너는 화면 전체 폭, 본문은 오늘의 이야기와 같은 좌우 3px. */
+  grid-template-columns:3px minmax(0,1fr) 3px!important;
   display:grid!important;grid-template-rows:minmax(0,clamp(145px,26dvh,220px)) auto auto minmax(0,1fr) auto!important;
-  gap:clamp(4px,.85dvh,8px)!important;
+  gap:clamp(4px,.85dvh,8px) 0!important;
   height:100%!important;min-height:0!important;padding:0!important;margin:0!important;
   align-items:stretch!important;box-sizing:border-box!important;
 }
 #storyApp[data-page="home"] .st-home-cards,
 #storyApp[data-page="home"] .st-home-foot{display:none!important}
 
+#storyApp[data-page="home"] #todayAtlas > :not(.ta-hero){grid-column:2}
+#storyApp[data-page="home"] #todayAtlas > .ta-hero{grid-column:1/-1}
 /* 상단 배너는 기존 캐릭터별 이미지를 그대로 유지합니다. */
 #storyApp[data-page="home"] #todayAtlas .ta-hero{
   width:100%!important;height:100%!important;min-height:0!important;margin:0!important;
@@ -180,7 +184,6 @@
 }
 
 @media(max-width:365px){
- #storyApp[data-page="home"] .st-content{padding-left:5px!important;padding-right:5px!important}
  #storyApp[data-page="home"] #todayAtlas .ta-hero-content{width:57%!important;max-width:57%!important}
  #storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card{border-radius:13px!important;padding-top:clamp(22px,4.5dvh,35px)!important}
  #storyApp[data-page="home"] #todayAtlas .v37-home-cards>.ta-grid>.ta-card h3{font-size:clamp(9px,2.8vw,12px)!important}
@@ -188,7 +191,7 @@
 }
 @media(max-height:690px) and (orientation:portrait){
  #storyApp{--nd-nav-height:63px}
- #storyApp[data-page="home"] #todayAtlas{grid-template-rows:minmax(0,23dvh) auto auto minmax(0,1fr) auto!important;gap:4px!important}
+ #storyApp[data-page="home"] #todayAtlas{grid-template-rows:minmax(0,23dvh) auto auto minmax(0,1fr) auto!important;gap:4px 0!important}
  #storyApp[data-page="home"] #todayAtlas .ta-hero h1{font-size:clamp(19px,5.7vw,25px)!important;margin:4px 0!important}
  #storyApp[data-page="home"] #todayAtlas .ta-motto span{display:none!important}
  #storyApp[data-page="home"] #todayAtlas .v100-time-card{padding:6px 10px!important}
