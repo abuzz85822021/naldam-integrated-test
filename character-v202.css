@@ -1,0 +1,118 @@
+/* V202 · 내 캐릭터 */
+#storyApp[data-character][data-page="sheep"]:not([hidden]){
+ --friend-nav:calc(70px + env(safe-area-inset-bottom,0px));
+ --friend-gap:clamp(6px,1.12dvh,11px);
+ display:flex!important;flex-direction:column;align-items:center;box-sizing:border-box;
+ height:100dvh!important;min-height:0!important;overflow-y:auto!important;
+ padding:0 0 var(--friend-nav)!important;
+ background:linear-gradient(#06162d,#07294a 60%,#04182e)!important;
+}
+#storyApp[data-character][data-page="sheep"]:not([hidden])>header.st-top{
+ flex:none;width:100%!important;max-width:520px!important;height:clamp(155px,25dvh,232px)!important;
+ min-height:0!important;margin:4px auto 8px!important;border-radius:23px!important;
+ overflow:hidden!important;border:1px solid #b7dfff!important;outline:none!important;
+ background-image:linear-gradient(90deg,#040f2c5c,#040f2c1e 52%,transparent 76%),var(--s-banner)!important;
+ background-size:cover!important;background-position:center!important;box-shadow:0 6px 20px #03152b7a!important;
+}
+#storyApp[data-character][data-page="sheep"] .season-header-copy :is(.season-logo,#seasonPageHeading,#seasonPageSubtitle){color:#fff1d3!important;text-shadow:0 2px 4px #000a25dc!important}
+#storyApp[data-character][data-page="sheep"]:not([hidden])>.st-content{
+ display:flex;flex:1 0 auto;box-sizing:border-box;width:100%!important;max-width:520px!important;
+ min-height:0!important;margin:0 auto!important;padding:0 4px var(--friend-gap)!important;
+}
+#storyApp[data-page="sheep"] .st-view[data-view="sheep"]:not([hidden]){
+ display:grid!important;flex:1 1 100%;min-width:0;min-height:340px;max-height:760px;
+ margin:0!important;padding:0!important;gap:var(--friend-gap);
+ grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(180px,1fr) clamp(147px,25dvh,235px);
+}
+#storyApp[data-page="sheep"] :is(.companion-scene,.companion-profile){
+ display:grid;box-sizing:border-box;position:relative;min-width:0;min-height:0;overflow:hidden;
+ border:1px solid #9bddff;border-radius:clamp(17px,5.5vw,25px);color:#fffbef;
+ background:linear-gradient(140deg,#0a294c,#031933 94%);box-shadow:0 3px 12px #0002;
+}
+#storyApp[data-page="sheep"] .companion-scene {
+ background:#051c39 url('./assets/v202-aurora.webp') center/100% 100% no-repeat;
+ grid-template-rows:auto minmax(0,1fr) auto;justify-items:center;
+ padding:clamp(9px,1.55dvh,18px) 0 clamp(8px,1.45dvh,16px);gap:clamp(6px,1.1dvh,12px)
+}
+#storyApp[data-page="sheep"] :is(.companion-profile,.companion-scene) h2{
+ margin:0!important;padding:0!important;line-height:1.24!important;color:#fff9ed!important;
+ font-size:clamp(15px,min(4.65vw,2.45dvh),22px)!important;font-weight:850!important;letter-spacing:-.045em;
+ text-shadow:0 2px 4px #02122f;
+}
+#storyApp #storyCharacterName::before,#storyApp #storyCharacterName::after{
+ content:'✦';color:#ffdc7a;display:inline-block;margin:0 .6em;text-shadow:0 0 8px #ffca4e88;
+}
+#storyApp .companion-art{width:100%;min-height:0;position:relative;isolation:isolate;container-type:size}
+#storyApp .companion-art::before{
+ content:'';position:absolute;left:50%;bottom:6.5%;transform:translate(-50%,50%);
+ box-sizing:border-box;width:min(48%,108cqh);height:12%;border:1.6px solid #fff3b4;border-radius:50%;
+ box-shadow:0 0 5px #ffe09c,0 0 14px #ffb636,inset 0 0 10px #ffc047;background:radial-gradient(ellipse,#482d3277,#ffd66430 70%,#ffd66461);
+}
+#storyApp[data-character][data-page="sheep"] .companion-art #storySheepImage{
+ position:absolute!important;left:50%;top:-4%;transform:translateX(-50%);display:block!important;
+ margin:0!important;padding:0!important;width:100%!important;height:126%!important;max-height:none!important;
+ object-fit:contain!important;object-position:center top!important;
+ filter:drop-shadow(0 3px 4px #13255266) drop-shadow(0 0 9px #bceaff60)!important;
+}
+#storyApp[data-character="sheep"][data-page="sheep"] .companion-art #storySheepImage{height:100%!important;top:0}
+#storyApp[data-page="sheep"] :is(#storyChangeCharacter,#storyEditWeight){
+ position:relative;display:flex;justify-content:center;align-items:center;gap:.4em;margin:0;box-sizing:border-box;
+ border:1px solid #fff3cc!important;border-radius:999px!important;color:#102845!important;
+ background:linear-gradient(115deg,#f5cf86,#ffe8aa 45%,#f5d087)!important;
+ box-shadow:inset 0 1px 4px #fff6daac,0 0 12px #ffc55344!important;
+ font:850 clamp(14px,min(4.25vw,2.22dvh),20px)/1.1 system-ui,sans-serif;letter-spacing:-.045em;
+ height:clamp(35px,5.5dvh,50px);padding:0 1.55em;cursor:pointer;text-shadow:none;
+}
+#storyApp #storyChangeCharacter svg{width:1.13em;height:1.13em}
+#storyApp[data-page="sheep"] :is(#storyChangeCharacter,#storyEditWeight):active{transform:translateY(1px);filter:brightness(.94)}
+#storyApp[data-page="sheep"] .companion-profile{
+ padding:clamp(9px,1.35dvh,15px) clamp(13px,4.2vw,22px);
+ grid-template-rows:auto 1fr auto auto;text-align:left;align-items:center;gap:clamp(4px,.9dvh,10px)
+}
+#storyApp[data-character][data-page="sheep"] .companion-profile #storySheepInfo{
+ display:grid;grid-template-columns:repeat(3,1fr);align-items:center;
+ background:none!important;border:none!important;box-shadow:none!important;margin:0;padding:0;text-align:center;
+}
+#storyApp #storySheepInfo div+div{border-left:1px solid #8dcaeb}
+#storyApp #storySheepInfo dt{font-size:clamp(11px,3.25vw,15px);color:#b4e6ff;line-height:1.2;font-weight:700}
+#storyApp #storySheepInfo dd{margin:.2em 0 0;font-weight:850;color:#fff3d2;font-size:clamp(17px,min(5.9vw,3.1dvh),26px);line-height:1.2;letter-spacing:-.04em;white-space:nowrap}
+#storyApp[data-page="sheep"] #storyEditWeight{width:100%;height:clamp(36px,5.85dvh,54px)}
+#storyApp[data-page="sheep"] .companion-profile p{margin:0!important;font-size:clamp(9px,3vw,13px)!important;line-height:1.3;color:#cde9fb!important;text-align:center;letter-spacing:-.035em;word-break:keep-all}
+@media(max-height:720px){
+ #storyApp[data-character][data-page="sheep"]:not([hidden])>header.st-top{height:clamp(142px,24dvh,178px)!important}
+}
+@media(max-height:610px){
+ #storyApp[data-character][data-page="sheep"]:not([hidden])>header.st-top{height:22dvh!important;margin:3px auto 5px!important}
+}
+#storyApp[data-page="sheep"] #storyCharacterDialog{max-height:86dvh!important;overflow:auto;overscroll-behavior:contain}
+#storyApp[data-page="sheep"] #storyCharacterChoices button img{height:clamp(65px,14dvh,140px)!important}
+#storyApp[data-page="sheep"] .st-tabs{
+  height:var(--friend-nav)!important;
+  max-height:var(--friend-nav)!important;
+  width:min(100%,520px)!important;
+  background:linear-gradient(180deg,#0a1d3a,#061329)!important;
+  border:1px solid #a6c7ee!important;
+  border-radius:23px 23px 0 0!important;
+  box-shadow:0 -5px 17px #010b2399!important;
+}
+#storyApp[data-page="sheep"] .st-tabs button{
+  padding:5px 1px 7px!important;
+  color:#fff0de!important;
+  text-shadow:none!important;
+}
+#storyApp[data-page="sheep"] .st-tabs button.active{
+  margin:5px 1px!important;
+  height:calc(100% - 10px)!important;
+  padding:3px 1px!important;
+  background:linear-gradient(160deg,#fff5d0,#ffe2a0 65%,#ffc86d)!important;
+  color:#10243e!important;
+  border:1px solid #ffe7ba!important;
+  border-radius:17px!important;
+  box-shadow:0 0 12px #f3cc7988!important;
+  text-shadow:none!important;
+}
+#storyApp[data-page="sheep"] .st-tabs button.active span{filter:none!important;}
+
+#storyApp[data-character][data-page="sheep"]:not([hidden]) #seasonPageSubtitle{white-space:nowrap!important;font-size:clamp(11px,3vw,14px)!important}
+#storyApp[data-page="sheep"] #companionProfileName{display:flex;align-items:center;gap:.45em}
+#storyApp[data-page="sheep"] #companionProfileName svg{width:1.18em;height:1.18em;color:#ffd16d}
