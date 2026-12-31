@@ -140,98 +140,57 @@ function openMonthlyPicker(photos,chosen,key){
  function finish(reset){const draft=$('v168Note').value;try{if(reset)localStorage.removeItem(key);else localStorage.setItem(key,JSON.stringify(selected))}catch{status.textContent='선택을 저장하지 못했어요.';return}render();$('v168Note').value=draft;$('v171Choose').focus({preventScroll:true});window.naldamSaveToast?.('✓ 대표 사진이 변경되었습니다!')}
  $('v171Reset').onclick=()=>finish(true);$('v171Apply').onclick=()=>{if(selected.length===limit)finish(false)};$('v171Cancel').onclick=()=>{root.hidden=true;root.replaceChildren();$('v171Choose').setAttribute('aria-expanded','false');$('v171Choose').focus()};refresh();
 }
-async function exportMonthlyImageLegacy(report,button){
- button.disabled=true;button.textContent='추억 앨범 만드는 중…';
- const loaded=[];
- try{
-  for(const rec of report.chosenPhotos){const blob=await photo(rec.photoLocalId);if(!blob)throw Error('대표 사진을 불러오지 못했어요. 사진 백업·복원 상태를 확인해 주세요.');const u=URL.createObjectURL(blob);try{const img=new Image();img.src=u;await img.decode();loaded.push({img,rec,u})}catch(e){URL.revokeObjectURL(u);throw e}}
-  const cv=document.createElement('canvas'),c=cv.getContext('2d');if(!c)throw Error('이미지 생성이 지원되지 않습니다.');
-  let winterArt=null; if(Number(report.monthKey.split('-')[1])===12||[1,2].includes(Number(report.monthKey.split('-')[1]))){try{winterArt=new Image();winterArt.src='./assets/v176-winter-banner.webp';await winterArt.decode()}catch(e){console.warn('겨울 앨범 배경 로드 실패',e);winterArt=null}}
-  cv.width=1080;
-  const month=Number(report.monthKey.split('-')[1]);
-  const season=month>=3&&month<=5?'spring':month>=6&&month<=8?'summer':month>=9&&month<=11?'autumn':'winter';
-  const palette={spring:{paper:'#fff9f5',accent:'#bc7188',soft:'#f8e5e8',ink:'#594452',decor:'#e8a4b8'},summer:{paper:'#f8fcf4',accent:'#578c78',soft:'#e2f2e5',ink:'#345c50',decor:'#8ac9a3'},autumn:{paper:'#fff8ed',accent:'#a56c42',soft:'#f5e7d2',ink:'#624a37',decor:'#d6a56b'},winter:{paper:'#f9f6ee',accent:'#71879a',soft:'#e7eef0',ink:'#394b5b',decor:'#a9c5d2'}}[season];
-  const ink=season==='winter'?'#4a2b23':palette.ink,accent=season==='winter'?'#c9953b':palette.accent;
-  const font=(size,bold=false,serif=false)=>`${bold?'700':'400'} ${size}px ${serif?'Georgia, "Nanum Myeongjo", "Batang", serif':'"Malgun Gothic", "Apple SD Gothic Neo", sans-serif'}`;
-  function wrap(str,size,width,bold=false){c.font=font(size,bold);const out=[];for(const p of String(str||'').split('\n')){let line='';for(const ch of Array.from(p)){if(line&&c.measureText(line+ch).width>width){out.push(line);line=ch}else line+=ch}out.push(line)}return out}
-  const note=report.note||report.diary||'평범한 하루들이 모여 소중한 한 달이 되었어요.';
-  const noteLines=wrap(note,30,790).slice(0,9),summaryLines=wrap(report.summary,27,820).slice(0,4);
-  const photoHeight=loaded.length?(loaded.length===1?565:loaded.length<=2?480:680):195;
-  const noteHeight=Math.max(235,125+noteLines.length*46);
-  cv.height=440+photoHeight+255+240+noteHeight+160;
-  function fill(x,y,w,h,color){c.fillStyle=color;c.fillRect(x,y,w,h)}
-  function rounded(x,y,w,h,r,color){c.beginPath();c.roundRect(x,y,w,h,r);c.fillStyle=color;c.fill()}
-  function text(t,x,y,size=28,bold=false,color=ink,align='left',serif=false){c.font=font(size,bold,serif);c.textAlign=align;c.fillStyle=color;c.fillText(String(t),x,y)}
-  function line(x1,y1,x2,y2,color=accent,width=2){c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.lineWidth=width;c.strokeStyle=color;c.stroke()}
-  function blossom(x,y,r,color){c.save();c.translate(x,y);c.fillStyle=color;for(let i=0;i<5;i++){c.rotate(Math.PI*2/5);c.beginPath();c.ellipse(0,-r*.7,r*.43,r*.7,0,0,Math.PI*2);c.fill()}c.beginPath();c.arc(0,0,r*.22,0,Math.PI*2);c.fillStyle='#eac779';c.fill();c.restore()}
-  function leaf(x,y,r,color,rot=0){c.save();c.translate(x,y);c.rotate(rot);c.fillStyle=color;c.beginPath();c.moveTo(0,0);c.quadraticCurveTo(-r,-r,r*.4,-r*1.8);c.quadraticCurveTo(r*1.2,-r*.5,0,0);c.fill();c.restore()}
-  function snow(x,y,r){c.save();c.translate(x,y);for(let i=0;i<3;i++){c.rotate(Math.PI/3);line(-r,0,r,0,palette.decor,2)}c.restore()}
-  function seasonal(x,y,i){if(season==='winter')snow(x,y,8+i%3*4);else if(season==='spring')blossom(x,y,9+i%3*3,palette.decor);else if(season==='autumn')leaf(x,y,19,palette.decor,i*.85);else{leaf(x,y,16,palette.decor,i*.8);c.beginPath();c.arc(x+13,y-10,3,0,7);c.fillStyle='#f2cf83';c.fill()}}
-  // Paper texture, soft vignette and restrained seasonal decoration.
-  fill(0,0,1080,cv.height,palette.paper);
-  for(let i=0;i<200;i++){const x=(i*271+89)%1080,y=(i*617+37)%cv.height;c.fillStyle=i%2?'rgba(119,93,67,.035)':'rgba(255,255,255,.45)';c.fillRect(x,y,3,3)}
-  rounded(26,26,1028,cv.height-52,35,'#ffffff');rounded(39,39,1002,cv.height-78,30,palette.paper);
-  // The same real winter penguin artwork used by the in-app album is painted into the PNG.
-  if(winterArt){c.save();c.beginPath();c.roundRect(40,40,1000,320,[28,28,0,0]);c.clip();c.drawImage(winterArt,40,40,1000,320);c.restore()}
-  if(season==='winter'){try{const art=new Image();art.src='./assets/v179-penguin.webp';await art.decode();c.drawImage(art,740,38,300,280)}catch(e){console.warn('V179 illustration',e)}}
-  for(let i=0;i<19;i++){const x=80+(i*193)%925;const y=i%2?cv.height-105-(i%4)*14:95+(i%4)*20;seasonal(x,y,i)}
-  text('날담  ·  MONTHLY MEMORIES',370,115,22,true,ink,'center');
-  line(230,160,560,160,palette.decor,2);
-  text(report.title,370,192,48,true,ink,'center',true);
-  text(({spring:'꽃피는 계절, 마음에 남은 우리의 날들',summer:'햇살처럼 반짝인 우리의 날들',autumn:'차곡차곡 물든 우리의 날들',winter:'포근하게 쌓인 우리의 날들'})[season],370,243,23,false,accent,'center');
-  let y=290;
-  summaryLines.forEach((t,i)=>text(t,370,y+i*34,25,false,ink,'center'));
-  y=445;
-  // A large hero Polaroid and up to three smaller keepsakes. The original image pixels are used.
-  function polaroid(item,x,yy,w,h,angle=0){
-   c.save();c.translate(x+w/2,yy+h/2);c.rotate(angle);const left=-w/2,top=-h/2;
-   c.shadowColor='rgba(66,48,30,.20)';c.shadowBlur=21;c.shadowOffsetY=12;rounded(left,top,w,h,9,'#fffdf9');c.shadowColor='transparent';
-   const pad=17,photoH=h-78;
-   c.save();c.beginPath();c.rect(left+pad,top+pad,w-2*pad,photoH);c.clip();const img=item.img,ww=w-2*pad,hh=photoH,scale=Math.max(ww/img.naturalWidth,hh/img.naturalHeight),sw=ww/scale,sh=hh/scale;c.drawImage(img,(img.naturalWidth-sw)/2,(img.naturalHeight-sh)/2,sw,sh,left+pad,top+pad,ww,hh);c.restore();
-   rounded(-89,top+h-58,178,44,20,'#fff0d6');text('♡ '+item.rec.date.slice(5).replace('-','월 ')+'일',0,top+h-29,22,true,'#604631','center');
-   c.save();c.globalAlpha=.7;rounded(-42,top-12,84,30,3,'#e9d5ae');c.restore();c.restore();
-  }
-  if(loaded.length===1){polaroid(loaded[0],170,y+8,740,515,-.012)}
-  else if(loaded.length){
-   // Four equal keepsake photos like the approved scrapbook reference.
-   const w=415,h=loaded.length<=2?420:295;
-   loaded.slice(0,4).forEach((item,i)=>{const x=i%2?552:112,yy=y+Math.floor(i/2)*(h+22)+10;polaroid(item,x,yy,w,h,i%2?.025:-.025)});
-  }
-  else{rounded(100,y+20,880,145,25,palette.soft);text('📷 이 달에 남긴 사진이 아직 없어요.',540,y+102,29,false,ink,'center')}
-  y+=photoHeight+20;
-  // V179: approved design proportions, coordinated with the live scrapbook cards.
-  const stats=[[report.days+'일','기록한 날'],[report.photoCount+'장','남긴 사진'],[report.moodCount+'개','감정 기록']];
-  stats.forEach(([num,label],i)=>{const x=80+i*313;c.shadowColor='rgba(134,98,49,.15)';c.shadowBlur=15;c.shadowOffsetY=6;rounded(x,y,295,150,28,'#fff7e7');c.shadowColor='transparent';c.strokeStyle='#e8bd69';c.lineWidth=3;c.beginPath();c.roundRect(x+5,y+5,285,140,24);c.stroke();text(['▦','▧','♡'][i],x+147,y+39,33,true,'#d79521','center');text(num,x+147,y+94,46,true,'#4a261d','center',true);text(label,x+147,y+130,24,true,'#50352c','center')});
-  y+=181;
-  c.shadowColor='rgba(122,78,41,.13)';c.shadowBlur=14;c.shadowOffsetY=6;rounded(80,y,450,186,34,'#fffaf0');rounded(550,y,450,186,34,'#fffaf0');c.shadowColor='transparent';
-  c.strokeStyle='#edd9bb';c.lineWidth=2;for(const xx of [80,550]){c.beginPath();c.roundRect(xx+4,y+4,442,178,30);c.stroke()}
-  text('♡  이번 달의 마음',105,y+47,31,true,'#4b3026');text('▤  이번 달의 일상',575,y+47,31,true,'#4b3026');
-  rounded(109,y+71,78,78,39,'#ffdc70');text('☺',148,y+128,60,true,'#95671e','center');
-  const mood=report.topMood?String(report.topMood[0]):'기록 없음';
-  text(mood,211,y+112,Math.min(30,Math.max(22,380/(mood.length||1)*2)),true,'#654021');text(report.topMood?`(${report.topMood[1]}회 기록)`:'',211,y+145,22,false,'#745743');
-  text(`일기 ${report.diaryCount}편 · 식사 ${report.mealCount}회`,575,y+95,24,true,'#4d3329');text(`활동 ${report.activityCount}회`,575,y+132,24,false,'#5c4636');
-  y+=218;
-  c.shadowColor='rgba(97,65,40,.19)';c.shadowBlur=20;c.shadowOffsetY=10;rounded(126,y,828,noteHeight,8,'#fff9ee');c.shadowColor='transparent';for(let j=1;j<Math.floor(noteHeight/44);j++)line(160,y+90+j*44,916,y+90+j*44,'#ead9cc',1);
-  c.save();c.translate(150,y-12);c.rotate(-.13);rounded(0,0,138,30,3,'#e9d3a8');c.restore();
-  text('♡   한 달의 한마디',540,y+61,36,true,'#56362b','center');
-  let ny=y+118;noteLines.forEach(t=>{text(t,180,ny,30,false,ink);ny+=46});
-  y+=noteHeight+70;
-  line(390,y,690,y,palette.decor,2);y+=42;
-  text('날담  ·  우리의 평범하고 소중한 날들',540,y,25,false,accent,'center');
-  const blob=await new Promise(resolve=>cv.toBlob(resolve,'image/png'));if(!blob)throw Error('이미지 생성에 실패했어요.');
-  const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=`날담_추억앨범_${report.monthKey}.png`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);window.naldamSaveToast?.('✓ 추억 앨범 이미지 저장을 시작했어요!');
- }catch(e){alert(e.message||'이미지 저장에 실패했어요. 다시 시도해 주세요.')}finally{for(const item of loaded)URL.revokeObjectURL(item.u);button.disabled=false;button.textContent='⬇ 이미지 저장'}
+// All months use the same 1024 × 1536 album, including the downloaded PNG.
+// Art follows the month on the calendar, independently of the current mascot.
+const albumSeasons=[
+ {id:'winter',name:'겨울'},
+ {id:'spring',name:'봄',friend:'sheep',column:0,accent:'#b04c68'},
+ {id:'summer',name:'여름',friend:'dragon',column:1,accent:'#147573'},
+ {id:'autumn',name:'가을',friend:'cat',column:2,accent:'#a95323'}
+];
+function albumSeason(date){return albumSeasons[Math.floor(((date.getMonth()+1)%12)/3)]}
+async function drawAlbumPaper(c,season){
+ const template=v184LoadImage(V184_TEMPLATE);
+ const ornaments=season.friend?Promise.all([
+  v184LoadImage('./assets/month-seasons-v205.webp'),v184LoadImage(characterArt(season.friend,3))
+ ]).catch(()=>null):null;
+ const art=await template;
+ const extra=await ornaments;
+ if(!extra){c.drawImage(art,0,0);return}
+ const [sheet,friend]=extra;
+ const w=sheet.naturalWidth/3;
+ c.drawImage(sheet,Math.round(w*season.column)+2,0,Math.floor(w)-4,sheet.naturalHeight,0,0,1024,1536);
+ c.save();
+ // A soft ivory wash keeps the month and summary legible over the branches.
+ c.translate(495,136);c.scale(1,.56);
+ const light=c.createRadialGradient(0,0,90,0,0,440);
+ light.addColorStop(0,'#fffaf1fa');light.addColorStop(.55,'#fffaf1e8');light.addColorStop(1,'#fffaf100');
+ c.fillStyle=light;c.fillRect(-450,-300,900,600);c.restore();
+ const fh=season.friend==='sheep'?222:276;
+ const fw=fh*friend.naturalWidth/friend.naturalHeight;
+ c.drawImage(friend,902-fw/2,season.friend==='sheep'?37:14,fw,fh);
+ v184Type(c,'날담  ·  MONTHLY MEMORIES',490,62,25,500,'#534339');
+ c.save();c.strokeStyle=season.accent;c.lineWidth=1.8;c.beginPath();
+ c.moveTo(329,180);c.quadraticCurveTo(393,173,465,174);
+ c.moveTo(515,174);c.quadraticCurveTo(587,173,651,180);c.stroke();c.restore();
+ v184Type(c,'♡',490,183,28,600,season.accent);
+ // Reuse the December paper, photo mats, statistics and taped memo at their native coordinates.
+ const insert=path=>{
+  c.save();c.shadowColor='#75421a29';c.shadowBlur=16;c.shadowOffsetY=7;
+  c.fillStyle='#fff7ec';c.fill(path);c.restore();
+  c.save();c.clip(path);c.drawImage(art,0,0);c.restore()
+ };
+ const paper=new Path2D();paper.roundRect(40,284,944,922,50);insert(paper);
+ const memo=new Path2D();memo.moveTo(225,1238);memo.lineTo(784,1212);memo.lineTo(807,1459);
+ memo.lineTo(245,1481);memo.closePath();insert(memo);
+ c.save();c.translate(195,1248);c.rotate(-.31);c.fillStyle='#f5d291ae';c.fillRect(0,0,146,28);c.restore();
 }
-
-
-// V184 — one canvas is the live month album AND the exported PNG.
-// The approved painting is used as the actual background, not approximated CSS cards.
 const V184_TEMPLATE='./assets/v184-approved-clean.png';
 const V184_QUADS=[
- [[117,322],[480,290],[500,535],[136,549]],
- [[548,305],[921,330],[903,561],[527,533]],
- [[108,602],[481,577],[492,815],[126,832]],
- [[543,584],[920,605],[900,836],[523,814]]
+ [[117,321],[482,290],[500,535],[132,554]],
+ [[548,304],[921,330],[902,562],[527,535]],
+ [[108,598],[481,574],[493,815],[124,832]],
+ [[541,575],[920,602],[900,836],[522,815]]
 ];
 const v184LoadImage=url=>new Promise((resolve,reject)=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=()=>reject(Error('이미지 배경을 불러오지 못했어요.'));im.src=url;});
 function v184Rounded(ctx,x,y,w,h,r,fill){ctx.fillStyle=fill;ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fill()}
@@ -245,36 +204,50 @@ function v184DrawPhoto(ctx,img,quad){
  const [a,b,c,d]=quad,ww=Math.hypot(b[0]-a[0],b[1]-a[1]),hh=Math.hypot(d[0]-a[0],d[1]-a[1]);
  ctx.save();ctx.beginPath();ctx.moveTo(...a);ctx.lineTo(...b);ctx.lineTo(...c);ctx.lineTo(...d);ctx.closePath();ctx.clip();
  ctx.transform((b[0]-a[0])/ww,(b[1]-a[1])/ww,(d[0]-a[0])/hh,(d[1]-a[1])/hh,a[0],a[1]);
- if(img){const iw=img.naturalWidth,ih=img.naturalHeight,aspect=ww/hh;let sw=iw,sh=ih,sx=0,sy=0;if(iw/ih>aspect){sw=ih*aspect;sx=(iw-sw)/2}else{sh=iw/aspect;sy=(ih-sh)/2}ctx.drawImage(img,sx,sy,sw,sh,0,0,ww,hh)}
- else {v184Rounded(ctx,0,0,ww,hh,0,'#f4e9d8');v184Type(ctx,'♡  사진을 기다리고 있어요',ww/2,hh/2,21,500,'#a48c7b')}
+ if(img){const iw=img.naturalWidth,ih=img.naturalHeight,aspect=ww/hh;let sw=iw,sh=ih,sx=0,sy=0;if(iw/ih>aspect){sw=ih*aspect;sx=(iw-sw)/2}else{sh=iw/aspect;sy=(ih-sh)/2}ctx.drawImage(img,sx,sy,sw,sh,-3,-3,ww+12,hh+22)}
+ else {v184Rounded(ctx,-3,-3,ww+12,hh+22,0,'#f4e9d8');v184Type(ctx,'♡  사진을 기다리고 있어요',ww/2,hh/2,21,500,'#a48c7b')}
  ctx.restore();
 }
 function v184DrawPill(ctx,rec,i){
  const specs=[[227,548,-.055],[806,548,.055],[244,815,-.04],[796,818,.045]];
  const [x,y,rot]=specs[i];ctx.save();ctx.translate(x,y);ctx.rotate(rot);
  ctx.shadowColor='rgba(96,62,27,.20)';ctx.shadowBlur=6;ctx.shadowOffsetY=3;
- v184Rounded(ctx,-82,-27,164,49,24,'#fff4d9');ctx.shadowColor='transparent';ctx.strokeStyle='#e6d3b7';ctx.lineWidth=1;ctx.stroke();
+ v184Rounded(ctx,-87,-27,174,51,24,'#fff4d9');ctx.shadowColor='transparent';ctx.strokeStyle='#e6d3b7';ctx.lineWidth=1;ctx.stroke();
  const date=rec?.date ? rec.date.slice(5).replace('-','월 ')+'일' : '추억 사진';
  v184Type(ctx,['♡','♧','▤','♧'][i],-55,9,25,600,'#c18a35');v184Type(ctx,date,18,9,22,500,'#3d291e','center','"Malgun Gothic",sans-serif',112);ctx.restore();
 }
 async function drawMonthlyPoster(report,canvas){
  if(!canvas?.isConnected)return;
  canvas.dataset.ready='0';canvas.width=1024;canvas.height=1536;
- const c=canvas.getContext('2d',{alpha:false});
+ const draft=document.createElement('canvas');
+ draft.width=canvas.width;draft.height=canvas.height;
+ const c=draft.getContext('2d',{alpha:false});
+ const ticket=Symbol();canvas.albumDraw=ticket;
+ const stale=()=>!canvas.isConnected||canvas.albumDraw!==ticket;
+ const save=$('v171Export');save.disabled=true;
+ canvas.setAttribute('aria-busy','true');
  if(!c)return;
- let art;try{art=await v184LoadImage(V184_TEMPLATE)}catch(e){console.error(e);return}
- if(!canvas.isConnected)return;
+ try{await drawAlbumPaper(c,report.season)}catch(e){
+  if(!stale()){
+   canvas.removeAttribute('aria-busy');
+   const retry=document.createElement('button');retry.type='button';
+   retry.textContent='앨범을 불러오지 못했어요. 다시 시도';
+   retry.onclick=()=>{retry.remove();void drawMonthlyPoster(report,canvas)};
+   canvas.before(retry);
+  }
+  return
+ }
+ if(stale())return;
  try{if(document.fonts?.ready)await document.fonts.ready}catch{}
- c.drawImage(art,0,0,1024,1536);
+ if(stale())return;
  // These positions follow the user-approved reference painting (1024 × 1536).
  v184Type(c,report.title,490,145,52,700,'#48281d','center','"UnPen","Nanum Myeongjo","Batang",serif',590);
  v184Type(c,report.summary,508,229,23,500,'#29251f','center','"Malgun Gothic",sans-serif',610);
  if(report.moodLine)v184Type(c,report.moodLine,508,263,23,500,'#29251f','center','"Malgun Gothic",sans-serif',610);
- const imgs=[];
  for(let i=0;i<4;i++){
   const rec=report.chosenPhotos[i];let img=null;
   if(rec){let u=null;try{const blob=await photo(rec.photoLocalId);if(blob){u=URL.createObjectURL(blob);img=await v184LoadImage(u)}}catch(err){console.warn('사진을 불러오지 못했어요.',err)}finally{if(u)URL.revokeObjectURL(u)}}
-  if(!canvas.isConnected)return;
+  if(stale())return;
   v184DrawPhoto(c,img,V184_QUADS[i]);v184DrawPill(c,rec,i);
  }
  const ink='#43251b';
@@ -288,7 +261,12 @@ async function drawMonthlyPoster(report,canvas){
  c.save();const noteSize=25;const font=`500 ${noteSize}px "UnPen", "Malgun Gothic", sans-serif`;const lines=v184Wrap(c,note||'이 달의 소중한 이야기를 남겨 보세요.',455,font);
  const maxLines=4,shown=lines.slice(0,maxLines);if(lines.length>maxLines)shown[maxLines-1]=shown[maxLines-1].slice(0,-2)+'…';
  shown.forEach((line,i)=>v184Type(c,line,287,1341+i*39,noteSize,500,note?'#422c22':'#9d8a7f','left','"UnPen", "Malgun Gothic", sans-serif',475));c.restore();
- canvas.dataset.ready='1';
+ if(stale())return;
+ canvas.getContext('2d').drawImage(draft,0,0);
+ canvas.setAttribute('aria-label',[report.title,report.season.name+' 추억 앨범',report.summary,report.moodLine,
+  '기록한 날 '+report.days+'일, 사진 '+report.photoCount+'장, 감정 기록 '+report.moodCount+'개',
+  '일기 '+report.diaryCount+'편, 식사 '+report.mealCount+'회, 활동 '+report.activityCount+'회',note].filter(Boolean).join(' '));
+ canvas.removeAttribute('aria-busy');canvas.dataset.ready='1';save.disabled=false;
 }
 async function exportMonthlyImage(report,button){
  const cv=document.getElementById('v184Canvas');
@@ -347,8 +325,8 @@ $('memoryMonthLine').textContent=days.size
  :`${monthDate.getMonth()+1}월의 추억을 한 장에 모아 보세요`;
 if($('memoryMonthDialog').open){
 $('memoryMonthDialog').scrollTop=0;
-const v184IsWinter=[12,1,2].includes(monthDate.getMonth()+1);
-$('storyMonthSummary').innerHTML=v184IsWinter?`<div class="v184-monthly" data-season="${[12,1,2].includes(monthDate.getMonth()+1)?'winter':[3,4,5].includes(monthDate.getMonth()+1)?'spring':[6,7,8].includes(monthDate.getMonth()+1)?'summer':'autumn'}"><div class="v184-top-tools"><button type="button" id="v168Prev" aria-label="이전 달">‹</button><label for="v169MonthPicker">🗓️ <input id="v169MonthPicker" type="month" value="${monthKey}" aria-label="조회할 연도와 월 선택"></label><button type="button" id="v168Next" aria-label="다음 달">›</button></div><div class="v184-art"><canvas id="v184Canvas" width="1024" height="1536" role="img" aria-label="${esc(monthDate.getFullYear()+'년 '+(monthDate.getMonth()+1)+'월의 이야기')} 겨울 추억 앨범"></canvas></div><div class="v184-buttons"><button type="button" id="v171Choose" aria-expanded="false" aria-controls="v171Picker" ${candidates.length?'':'disabled'}>🖼 대표 사진 변경</button><button type="button" id="v171Export">⬇ 이미지 저장</button><button type="button" id="v180EditNote" aria-expanded="false">✎ 한마디 ${note?'수정':'작성'}</button></div><div id="v171Picker" class="v171-picker" hidden></div><div class="v184-note-editor" id="v180NoteEditor" hidden><label for="v168Note">💌 이달의 한마디</label><textarea id="v168Note" maxlength="500" placeholder="이 달을 떠올리며 남기고 싶은 한마디를 적어 보세요.">${esc(note)}</textarea><button type="button" id="v168Save">💛 한마디 저장</button><p id="v168Status" role="status" aria-live="polite"></p></div></div>`:`<div class="v168-report v173-seasonal v183-album" data-season="${[12,1,2].includes(monthDate.getMonth()+1)?'winter':[3,4,5].includes(monthDate.getMonth()+1)?'spring':[6,7,8].includes(monthDate.getMonth()+1)?'summer':'autumn'}"><div class="v173-illustration" aria-hidden="true"></div><div class="v168-head"><button type="button" id="v168Prev" aria-label="이전 달">‹</button><div><small>🌷 MONTHLY MEMORIES</small><h3>${monthDate.getFullYear()}년 ${monthDate.getMonth()+1}월의 이야기</h3></div><button type="button" id="v168Next" aria-label="다음 달">›</button></div><div class="v169-month-select"><label for="v169MonthPicker">📅 원하는 달 바로 선택</label><input type="month" id="v169MonthPicker" value="${monthKey}" aria-label="조회할 연도와 월 선택"></div><p class="v168-intro">${esc(summary)}${moodLine?`<br><span class="v171-mood-line">${esc(moodLine)}</span>`: ''}</p><div class="v168-photos">${chosenPhotos.length?chosenPhotos.map(r=>`<figure><img data-photo="${esc(r.photoLocalId)}" alt="${esc(r.date)}의 추억 사진" hidden><figcaption>♡ ${esc(r.date.slice(5).replace('-','월 '))}일</figcaption></figure>`).join(''):'<div class="v168-empty">📷 이 달에 저장한 사진이 없어요.<br><small>다른 달의 사진은 대신 표시하지 않아요.</small></div>'}</div><div class="v171-actions"><button type="button" id="v171Choose" aria-expanded="false" aria-controls="v171Picker" ${candidates.length?'':'disabled'}>🖼️ 대표 사진 변경</button><button type="button" id="v171Export">⬇ 이미지 저장</button></div><div id="v171Picker" class="v171-picker" hidden></div><div class="v168-stats v179-stats"><div><span class="v177-stat-icon">▦</span><strong>${days.size}일</strong><small>기록한 날</small></div><div><span class="v177-stat-icon">▧</span><strong>${photos.length}장</strong><small>남긴 사진</small></div><div><span class="v177-stat-icon">♡</span><strong>${moods.length}개</strong><small>감정 기록</small></div></div><div class="v178-paired"><section class="v178-mood"><h4>💛 이번 달의 마음</h4><p>${topMood?`<span class="v177-mood-face">☺</span> <b>${esc(topMood[0])}</b> <small>(${topMood[1]}회 기록)</small>`:'이 달에 기록된 감정이 아직 없어요.'}</p></section><section class="v178-life"><h4>📋 이번 달의 일상</h4><p>일기 ${diaries.length}편 · 식사 ${mealCount}회 · 활동 ${activityCount}회</p>${diaries.length?`<blockquote>${esc(diaries[diaries.length-1].memo.slice(0,130))}</blockquote>`:''}<small>지난달 기록한 날 ${prevDays}일 · 이번 달 ${days.size}일</small></section></div><section class="v178-letter"><h4>♡ 한 달의 한마디</h4><div class="v180-note-preview" id="v180NotePreview"></div><button type="button" id="v180EditNote" class="v180-edit-note">✎ 한마디 ${note?'수정':'작성'}</button><div class="v180-note-editor" id="v180NoteEditor" hidden><textarea id="v168Note" maxlength="500" placeholder="이 달을 떠올리며 남기고 싶은 한마디를 적어 보세요.">${esc(note)}</textarea><button type="button" id="v168Save" class="st-primary">💛 한마디 저장</button><p id="v168Status" role="status" aria-live="polite"></p></div></section></div>`;
+const season=albumSeason(monthDate);
+$('storyMonthSummary').innerHTML=`<div class="v184-monthly" data-season="${season.id}"><div class="v184-top-tools"><button type="button" id="v168Prev" aria-label="이전 달">‹</button><label for="v169MonthPicker">🗓️ <input id="v169MonthPicker" type="month" value="${monthKey}" aria-label="조회할 연도와 월 선택"></label><button type="button" id="v168Next" aria-label="다음 달">›</button></div><div class="v184-art"><canvas id="v184Canvas" width="1024" height="1536" role="img" aria-label="${esc(monthDate.getFullYear()+'년 '+(monthDate.getMonth()+1)+'월의 이야기')} ${season.name} 추억 앨범"></canvas></div><div class="v184-buttons"><button type="button" id="v171Choose" aria-expanded="false" aria-controls="v171Picker" ${candidates.length?'':'disabled'}>🖼 대표 사진 변경</button><button type="button" id="v171Export">⬇ 이미지 저장</button><button type="button" id="v180EditNote" aria-expanded="false">✎ 한마디 ${note?'수정':'작성'}</button></div><div id="v171Picker" class="v171-picker" hidden></div><div class="v184-note-editor" id="v180NoteEditor" hidden><label for="v168Note">💌 이달의 한마디</label><textarea id="v168Note" maxlength="500" placeholder="이 달을 떠올리며 남기고 싶은 한마디를 적어 보세요.">${esc(note)}</textarea><button type="button" id="v168Save">💛 한마디 저장</button><p id="v168Status" role="status" aria-live="polite"></p></div></div>`;
 $('v168Prev').onclick=()=>{monthDate=new Date(monthDate.getFullYear(),monthDate.getMonth()-1,1);render()};
 $('v168Next').onclick=()=>{monthDate=new Date(monthDate.getFullYear(),monthDate.getMonth()+1,1);render()};
 $('v169MonthPicker').onchange=e=>{if(!/^\d{4}-(0[1-9]|1[0-2])$/.test(e.target.value))return;const [y,m]=e.target.value.split('-').map(Number);monthDate=new Date(y,m-1,1);render()};
@@ -356,14 +334,12 @@ $('v171Choose').onclick=()=>{
  openMonthlyPicker(candidates,chosenPhotos,selectionKey);
  if(!$('v171Picker').hidden)$('v171Picker').scrollIntoView({block:'start'});
 };
-const posterReport={monthKey,title:`${monthDate.getFullYear()}년 ${monthDate.getMonth()+1}월의 이야기`,summary,moodLine,chosenPhotos,days:days.size,photoCount:photos.length,moodCount:moods.length,topMood,diaryCount:diaries.length,mealCount,activityCount,prevDays,note};
-if(v184IsWinter)void drawMonthlyPoster(posterReport,$('v184Canvas'));
-$('v171Export').onclick=()=>v184IsWinter?exportMonthlyImage(posterReport,$('v171Export')):exportMonthlyImageLegacy({...posterReport,diary:diaries.length?diaries[diaries.length-1].memo.slice(0,130):''},$('v171Export'));
+const posterReport={season,monthKey,title:`${monthDate.getFullYear()}년 ${monthDate.getMonth()+1}월의 이야기`,summary,moodLine,chosenPhotos,days:days.size,photoCount:photos.length,moodCount:moods.length,topMood,diaryCount:diaries.length,mealCount,activityCount,prevDays,note};
+void drawMonthlyPoster(posterReport,$('v184Canvas'));
+$('v171Export').onclick=()=>exportMonthlyImage(posterReport,$('v171Export'));
 const noteEditor=$('v180NoteEditor'),noteEdit=$('v180EditNote');
-const notePreview=$('v180NotePreview');
-const updateOldNote=()=>{if(notePreview){const v=$('v168Note').value.trim();notePreview.textContent=v||'이 달의 소중한 이야기를 남겨보세요.';notePreview.classList.toggle('is-empty',!v)}};updateOldNote();
 noteEdit.onclick=()=>{noteEditor.hidden=!noteEditor.hidden;noteEdit.setAttribute('aria-expanded',String(!noteEditor.hidden));if(!noteEditor.hidden){$('v168Note').focus();noteEditor.scrollIntoView({block:'nearest'})}};
-$('v168Save').onclick=()=>{try{const v=$('v168Note').value.trim();localStorage.setItem(noteKey,v);posterReport.note=v;if(v184IsWinter)void drawMonthlyPoster(posterReport,$('v184Canvas'));else updateOldNote();noteEditor.hidden=true;noteEdit.textContent=v?'✎ 한마디 수정':'✎ 한마디 작성';noteEdit.setAttribute('aria-expanded','false');$('v168Status').textContent='✓ 이 달의 한마디가 저장되었습니다.';window.naldamSaveToast?.('✓ 한 달의 한마디가 저장되었습니다!')}catch(e){$('v168Status').textContent='저장에 실패했어요. 저장 공간을 확인해 주세요.'}};
+$('v168Save').onclick=()=>{try{const v=$('v168Note').value.trim();localStorage.setItem(noteKey,v);posterReport.note=v;void drawMonthlyPoster(posterReport,$('v184Canvas'));noteEditor.hidden=true;noteEdit.textContent=v?'✎ 한마디 수정':'✎ 한마디 작성';noteEdit.setAttribute('aria-expanded','false');$('v168Status').textContent='✓ 이 달의 한마디가 저장되었습니다.';window.naldamSaveToast?.('✓ 한 달의 한마디가 저장되었습니다!')}catch(e){$('v168Status').textContent='저장에 실패했어요. 저장 공간을 확인해 주세요.'}};
 }
 renderHistoryCalendar();if(memoryViewMode!=='album'||calendarMode!=='memory')photoFill();}
 
